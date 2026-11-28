@@ -453,6 +453,11 @@ export interface SampleRow {
   file_size_bytes?: number | null;
   dst_iptc?: string | null;
   dst_c2pa?: string[];
+  /** digitalSourceType URIs from every manifest in the C2PA provenance tree
+   * (crawls from 2026-12 on). */
+  dst_c2pa_tree?: string[] | null;
+  /** Strongest AI level declared anywhere in the tree (crawls from 2026-12 on). */
+  c2pa_ai_level?: C2paAiLevel | null;
   /** Field labels (from scoring.yaml) that ARE present on this image.
    * Anything absent from this list is missing — the page diffs against the
    * full ScoringConfig.scored_fields + tracked_fields lists. */
@@ -461,6 +466,72 @@ export interface SampleRow {
    * Values may be strings, numbers, or lists; the page stringifies them for
    * display. {} when the image carried nothing. */
   metadata?: Record<string, unknown>;
+}
+
+export type C2paAiLevel = 'generated' | 'contains' | 'algorithmic' | 'none-declared';
+
+export const C2PA_AI_LEVEL_LABEL: Record<C2paAiLevel, string> = {
+  generated: 'AI-generated',
+  contains: 'Contains AI',
+  algorithmic: 'Algorithmic',
+  'none-declared': 'None declared',
+};
+
+/**
+ * Source types to show for a C2PA image: the whole provenance tree when the
+ * crawl recorded it, else the active manifest only (runs before 2026-12).
+ */
+export function c2paSourceTypes(s: SampleRow): string[] {
+  return s.dst_c2pa_tree ?? s.dst_c2pa ?? [];
+}
+
+/**
+ * The image's AI level as the crawler recorded it. Runs before 2026-12 have
+ * none, so it is derived from the active manifest's source types with the
+ * crawler's rules (pmd_crawler.dst.ai_level_for_dst) — without the tree, a
+ * generated element placed as a component can't be told apart.
+ */
+export function c2paAiLevel(s: SampleRow): C2paAiLevel | null {
+  if (!s.has_c2pa) return null;
+  if (s.c2pa_ai_level) return s.c2pa_ai_level;
+  const rank: C2paAiLevel[] = ['none-declared', 'algorithmic', 'contains', 'generated'];
+  let best: C2paAiLevel = 'none-declared';
+  for (const uri of s.dst_c2pa ?? []) {
+    const term = uri.replace(/\/+$/, '').split('/').pop() ?? '';
+    const level: C2paAiLevel =
+      term === 'trainedAlgorithmicMedia' ? 'generated'
+      : term === 'compositeWithTrainedAlgorithmicMedia' || term === 'compositeSynthetic' ? 'contains'
+      : term === 'algorithmicallyEnhanced' || term === 'algorithmicMedia' ? 'algorithmic'
+      : 'none-declared';
+    if (rank.indexOf(level) > rank.indexOf(best)) best = level;
+  }
+  return best;
+}
+
+/**
+ * What the site shows in the "AI declared" column. The crawler's level stops
+ * at `none-declared`, which covers both "no source type at all" and "a source
+ * type we don't classify yet" (digitalCapture, the C2PA `empty` term, film
+ * scans, anything unknown). The page splits those, so a declared
+ * non-AI source type is never shown as if nothing was declared.
+ */
+export type C2paAiDisplay = 'generated' | 'contains' | 'algorithmic' | 'other' | 'none';
+
+export const C2PA_AI_DISPLAY_ORDER: C2paAiDisplay[] = ['generated', 'contains', 'algorithmic', 'other', 'none'];
+
+export const C2PA_AI_DISPLAY_LABEL: Record<C2paAiDisplay, string> = {
+  generated: 'AI-generated',
+  contains: 'Contains AI',
+  algorithmic: 'Algorithmic',
+  other: 'Other source type',
+  none: 'None declared',
+};
+
+export function c2paAiDisplay(s: SampleRow): C2paAiDisplay | null {
+  const level = c2paAiLevel(s);
+  if (level === null) return null;
+  if (level !== 'none-declared') return level;
+  return c2paSourceTypes(s).length > 0 ? 'other' : 'none';
 }
 
 export function getSiteSamples(siteId: string): SampleRow[] {

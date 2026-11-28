@@ -1,7 +1,10 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import TimeSeriesChart from '../components/TimeSeriesChart.astro';
-import { getC2pa, getHistory, getSites, getSiteSamples, countryName } from '../lib/data';
+import {
+  getC2pa, getHistory, getSites, getSiteSamples, countryName,
+  c2paAiDisplay, c2paSourceTypes, C2PA_AI_DISPLAY_LABEL, C2PA_AI_DISPLAY_ORDER,
+} from '../lib/data';
 
 const data = getC2pa();
 const history = getHistory();
@@ -14,6 +17,11 @@ const c2paImages = getSites()
   .filter(({ s }) => s.has_c2pa)
   .sort((a, b) => a.site.site_name.localeCompare(b.site.site_name) || a.row - b.row);
 const dstTerm = (uri: string) => uri.replace(/\/+$/, '').split('/').pop() ?? uri;
+const aiLevelCounts = C2PA_AI_DISPLAY_ORDER
+  .map(level => ({ level, images: c2paImages.filter(({ s }) => c2paAiDisplay(s) === level).length }))
+  .filter(r => r.images > 0);
+// Older runs only recorded the active manifest's source types.
+const treeRecorded = c2paImages.some(({ s }) => s.dst_c2pa_tree != null);
 
 const c2paCountPoints = history.map(h => ({
   x: h.started_at,
@@ -171,11 +179,29 @@ const c2paPctPoints = history.map(h => ({
             run. Click an image (or <strong>View</strong>) to open the image's row on its publisher page, with the full metadata
             details expanded.
           </p>
+          <div class="card-row ai-levels">
+            {aiLevelCounts.map(r => (
+              <div class="stat">
+                <span class="stat-label">{C2PA_AI_DISPLAY_LABEL[r.level]}</span>
+                <span class="stat-value">{r.images}</span>
+              </div>
+            ))}
+          </div>
+          <p class="ai-note">
+            <strong>AI declared</strong> is the strongest IPTC digital source type declared
+            {treeRecorded ? ' anywhere in the image\'s C2PA provenance tree, including the manifests of its ingredients' : ' in the image\'s active C2PA manifest'}.
+            A generated element placed into an image counts as <em>contains AI</em>.
+            <em>Other source type</em> means a source type was declared that we don't classify yet —
+            for example <code>digitalCapture</code>, film scans, or C2PA's <code>empty</code>; the term
+            itself is listed in the last column.
+            <em>None declared</em> means no source type was declared at all. Neither means no AI was used.
+            {!treeRecorded && ' This run predates provenance-tree reading, so AI declared only by an ingredient is not counted yet.'}
+          </p>
           <table class="sortable c2pa-images">
             <thead>
               <tr>
                 <th>Image</th><th>Site</th><th>Article</th><th>Signer</th><th>State</th>
-                <th>Declared source type</th>
+                <th>AI declared</th><th>Declared source type</th>
               </tr>
             </thead>
             <tbody>
@@ -196,9 +222,12 @@ const c2paPctPoints = history.map(h => ({
                   </td>
                   <td><code>{s.c2pa_signer ?? '—'}</code></td>
                   <td><code>{s.c2pa_validation_status ?? '—'}</code></td>
+                  <td data-sort={C2PA_AI_DISPLAY_ORDER.indexOf(c2paAiDisplay(s) ?? 'none')}>
+                    <span class={`ai-level ai-${c2paAiDisplay(s) ?? 'none'}`}>{C2PA_AI_DISPLAY_LABEL[c2paAiDisplay(s) ?? 'none']}</span>
+                  </td>
                   <td>
-                    {s.dst_c2pa && s.dst_c2pa.length > 0
-                      ? s.dst_c2pa.map(uri => <div><a href={uri} target="_blank" rel="noopener"><code>{dstTerm(uri)}</code></a></div>)
+                    {c2paSourceTypes(s).length > 0
+                      ? c2paSourceTypes(s).map(uri => <div><a href={uri} target="_blank" rel="noopener"><code>{dstTerm(uri)}</code></a></div>)
                       : <span style="color:var(--iptc-muted)">none declared</span>}
                   </td>
                 </tr>
@@ -235,6 +264,22 @@ const c2paPctPoints = history.map(h => ({
     gap: 0.2rem;
     font-size: 0.85rem;
   }
+  .ai-note {
+    font-size: 0.9rem;
+    color: var(--iptc-muted);
+  }
+  .ai-level {
+    display: inline-block;
+    padding: 0.1rem 0.5rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    background: var(--iptc-bar-bg, #eaecef);
+  }
+  .ai-generated { background: #f6d5d1; color: #7a1d12; }
+  .ai-contains { background: #fbe6c8; color: #6b3e00; }
+  .ai-algorithmic { background: #dde8f6; color: #1d3e6b; }
+  .ai-other { background: transparent; border: 1px dashed currentColor; color: var(--iptc-muted); }
   .c2pa-images .article-cell {
     max-width: 22rem;
   }

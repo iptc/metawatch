@@ -13,6 +13,9 @@ import {
   scoreClass,
   countryName,
   categoryLabel,
+  c2paAiDisplay,
+  c2paSourceTypes,
+  C2PA_AI_DISPLAY_LABEL,
 } from '../../lib/data';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -311,9 +314,17 @@ const displayUrl = site.url ? site.url.replace(/\/+$/, '') : '';
                           {s.dst_iptc && (
                             <><dt>DST (XMP)</dt><dd><a href={s.dst_iptc} target="_blank" rel="noopener"><code>{s.dst_iptc}</code></a></dd></>
                           )}
-                          {s.dst_c2pa && s.dst_c2pa.length > 0 && (
-                            <><dt>DST (C2PA)</dt><dd>
-                              {s.dst_c2pa.map((uri) => (
+                          {s.has_c2pa && (
+                            <><dt>AI declared</dt><dd>
+                              {C2PA_AI_DISPLAY_LABEL[c2paAiDisplay(s) ?? 'none']}
+                              {c2paAiDisplay(s) === 'other' && (
+                                <span style="color:var(--iptc-muted)"> — not a term we classify yet</span>
+                              )}
+                            </dd></>
+                          )}
+                          {c2paSourceTypes(s).length > 0 && (
+                            <><dt>{s.dst_c2pa_tree ? 'DST (C2PA tree)' : 'DST (C2PA)'}</dt><dd>
+                              {c2paSourceTypes(s).map((uri) => (
                                 <div><a href={uri} target="_blank" rel="noopener"><code>{uri}</code></a></div>
                               ))}
                             </dd></>
