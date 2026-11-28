@@ -16,6 +16,8 @@ import {
   c2paAiDisplay,
   c2paSourceTypes,
   C2PA_AI_DISPLAY_LABEL,
+  c2paRemoteManifestUrl,
+  c2paRemoteFetchErrorLabel,
 } from '../../lib/data';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -305,31 +307,64 @@ const displayUrl = site.url ? site.url.replace(/\/+$/, '') : '';
                               <> · optimiser: <code>{s.cdn_optimizer_active}</code></>
                             )}
                           </dd>
-                          {s.has_c2pa && (
-                            <>
-                              <dt>C2PA signer</dt><dd><code>{s.c2pa_signer ?? '—'}</code></dd>
-                              <dt>C2PA state</dt><dd><code>{s.c2pa_validation_status ?? '—'}</code></dd>
-                            </>
-                          )}
                           {s.dst_iptc && (
                             <><dt>DST (XMP)</dt><dd><a href={s.dst_iptc} target="_blank" rel="noopener"><code>{s.dst_iptc}</code></a></dd></>
                           )}
-                          {s.has_c2pa && (
-                            <><dt>AI declared</dt><dd>
-                              {C2PA_AI_DISPLAY_LABEL[c2paAiDisplay(s) ?? 'none']}
-                              {c2paAiDisplay(s) === 'other' && (
-                                <span style="color:var(--iptc-muted)"> — not a term we classify yet</span>
-                              )}
-                            </dd></>
-                          )}
-                          {c2paSourceTypes(s).length > 0 && (
-                            <><dt>{s.dst_c2pa_tree ? 'DST (C2PA tree)' : 'DST (C2PA)'}</dt><dd>
-                              {c2paSourceTypes(s).map((uri) => (
-                                <div><a href={uri} target="_blank" rel="noopener"><code>{uri}</code></a></div>
-                              ))}
-                            </dd></>
-                          )}
                         </dl>
+                        {(s.has_c2pa || c2paRemoteManifestUrl(s)) && (() => {
+                          const remoteUrl = c2paRemoteManifestUrl(s);
+                          const display = c2paAiDisplay(s);
+                          return (
+                            <>
+                              <h4 class="c2pa-heading">Content Credentials (C2PA)</h4>
+                              <dl class="image-facts">
+                                <dt>Manifest</dt>
+                                <dd>
+                                  {s.has_c2pa
+                                    ? (s.c2pa_manifest_location === 'remote' ? 'Remote — fetched via XMP dcterms:provenance'
+                                      : s.c2pa_manifest_location === 'embedded' ? 'Embedded in the file'
+                                      : "Read (this run didn't record whether it was embedded or remote)")
+                                    : <span class="c2pa-warn">Referenced but not read
+                                        {s.c2pa_remote_fetch_error && <> — {c2paRemoteFetchErrorLabel(s.c2pa_remote_fetch_error)}</>}
+                                      </span>}
+                                </dd>
+                                {remoteUrl && (
+                                  <><dt>Remote URL</dt><dd><a href={remoteUrl} target="_blank" rel="noopener"><code>{remoteUrl}</code></a></dd></>
+                                )}
+                                {s.has_c2pa && (
+                                  <>
+                                    <dt>Signer</dt><dd><code>{s.c2pa_signer ?? '—'}</code></dd>
+                                    <dt>Validation</dt>
+                                    <dd>
+                                      <code>{s.c2pa_validation_status ?? '—'}</code>
+                                      {(s.c2pa_failure_codes ?? []).map(code => <div><code class="c2pa-code">{code}</code></div>)}
+                                    </dd>
+                                    <dt>AI declared</dt>
+                                    <dd>
+                                      <span class={`ai-level ai-${display ?? 'none'}`}>{C2PA_AI_DISPLAY_LABEL[display ?? 'none']}</span>
+                                      {display === 'other' && (
+                                        <span style="color:var(--iptc-muted)"> — not a term we classify yet</span>
+                                      )}
+                                    </dd>
+                                    <dt>Source types</dt>
+                                    <dd>
+                                      {c2paSourceTypes(s).length > 0
+                                        ? c2paSourceTypes(s).map((uri) => (
+                                            <div><a href={uri} target="_blank" rel="noopener"><code>{uri}</code></a></div>
+                                          ))
+                                        : <span style="color:var(--iptc-muted)">none declared</span>}
+                                      <div class="c2pa-scope">
+                                        {s.dst_c2pa_tree != null
+                                          ? 'From every manifest in the provenance tree, including ingredients.'
+                                          : 'From the active manifest only — this image was crawled before ingredients were read.'}
+                                      </div>
+                                    </dd>
+                                  </>
+                                )}
+                              </dl>
+                            </>
+                          );
+                        })()}
                       </div>
                     </div>
                   </td>
@@ -696,6 +731,33 @@ const displayUrl = site.url ? site.url.replace(/\/+$/, '') : '';
     margin: 0;
     overflow-wrap: anywhere;
   }
+  .detail-grid h4.c2pa-heading {
+    margin-top: 1.5rem;
+  }
+  .c2pa-warn {
+    color: #8a4b00;
+  }
+  .c2pa-code {
+    font-size: 0.8em;
+    color: var(--iptc-muted, #6b7280);
+  }
+  .c2pa-scope {
+    margin-top: 0.25rem;
+    font-size: 0.8em;
+    color: var(--iptc-muted, #6b7280);
+  }
+  .ai-level {
+    display: inline-block;
+    padding: 0.05rem 0.5rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    background: var(--iptc-bar-bg, #eaecef);
+  }
+  .ai-generated { background: #f6d5d1; color: #7a1d12; }
+  .ai-contains { background: #fbe6c8; color: #6b3e00; }
+  .ai-algorithmic { background: #dde8f6; color: #1d3e6b; }
+  .ai-other { background: transparent; border: 1px dashed currentColor; color: var(--iptc-muted); }
   .sample-filter {
     background: var(--iptc-bar-bg, #eaecef);
     padding: 0.5rem 0.75rem;

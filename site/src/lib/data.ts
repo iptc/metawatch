@@ -445,6 +445,13 @@ export interface SampleRow {
   has_c2pa?: boolean;
   c2pa_signer?: string | null;
   c2pa_validation_status?: string | null;
+  c2pa_failure_codes?: string[];
+  /** "embedded" | "remote" (crawls from 2026-12 on). */
+  c2pa_manifest_location?: 'embedded' | 'remote' | null;
+  /** XMP dcterms:provenance URL, recorded even when fetching it failed. */
+  c2pa_remote_manifest_url?: string | null;
+  /** Why a referenced remote manifest wasn't read (http_403, timeout, …). */
+  c2pa_remote_fetch_error?: string | null;
   cdn_provider?: string;
   cdn_optimizer_active?: string | null;
   mime_type?: string | null;
@@ -532,6 +539,29 @@ export function c2paAiDisplay(s: SampleRow): C2paAiDisplay | null {
   if (level === null) return null;
   if (level !== 'none-declared') return level;
   return c2paSourceTypes(s).length > 0 ? 'other' : 'none';
+}
+
+/**
+ * The remote C2PA manifest an image points at, if any: as recorded by the
+ * crawler, or (older runs) straight from the stored XMP dcterms:provenance tag.
+ */
+export function c2paRemoteManifestUrl(s: SampleRow): string | null {
+  if (s.c2pa_remote_manifest_url) return s.c2pa_remote_manifest_url;
+  const v = s.metadata?.['XMP-dcterms:Provenance'];
+  return typeof v === 'string' && v.trim() ? v.trim() : null;
+}
+
+const REMOTE_FETCH_ERROR_LABEL: Record<string, string> = {
+  timeout: 'timed out',
+  network: 'network error',
+  too_large: 'manifest too large',
+  not_https: 'not an HTTPS URL, so not fetched',
+  unreadable: 'fetched, but not a readable manifest for this image',
+};
+
+export function c2paRemoteFetchErrorLabel(code: string): string {
+  const http = /^http_(\d{3})$/.exec(code);
+  return http ? `server returned HTTP ${http[1]}` : REMOTE_FETCH_ERROR_LABEL[code] ?? code;
 }
 
 export function getSiteSamples(siteId: string): SampleRow[] {

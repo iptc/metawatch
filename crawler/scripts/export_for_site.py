@@ -1035,6 +1035,12 @@ def export_run(run_dir: Path, out_dir: Path, all_runs: list[Path]) -> None:
                 "has_c2pa": bool(img.get("has_c2pa")),
                 "c2pa_signer": img.get("c2pa_manifest_signer"),
                 "c2pa_validation_status": img.get("c2pa_validation_status"),
+                "c2pa_failure_codes": list(img.get("c2pa_failure_codes") or []),
+                # Remote manifests (XMP dcterms:provenance). Absent (null) for
+                # runs crawled before they were recorded (#10).
+                "c2pa_manifest_location": img.get("c2pa_manifest_location"),
+                "c2pa_remote_manifest_url": img.get("c2pa_remote_manifest_url"),
+                "c2pa_remote_fetch_error": img.get("c2pa_remote_fetch_error"),
                 "cdn_provider": img.get("cdn_provider") or "unknown",
                 "cdn_optimizer_active": img.get("cdn_optimizer_active"),
                 "mime_type": img.get("mime_type"),
