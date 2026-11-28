@@ -1035,6 +1035,12 @@ def export_run(run_dir: Path, out_dir: Path, all_runs: list[Path]) -> None:
                 "has_c2pa": bool(img.get("has_c2pa")),
                 "c2pa_signer": img.get("c2pa_manifest_signer"),
                 "c2pa_validation_status": img.get("c2pa_validation_status"),
+                "c2pa_failure_codes": list(img.get("c2pa_failure_codes") or []),
+                # Remote manifests (XMP dcterms:provenance). Absent (null) for
+                # runs crawled before they were recorded (#10).
+                "c2pa_manifest_location": img.get("c2pa_manifest_location"),
+                "c2pa_remote_manifest_url": img.get("c2pa_remote_manifest_url"),
+                "c2pa_remote_fetch_error": img.get("c2pa_remote_fetch_error"),
                 "cdn_provider": img.get("cdn_provider") or "unknown",
                 "cdn_optimizer_active": img.get("cdn_optimizer_active"),
                 "mime_type": img.get("mime_type"),
@@ -1043,7 +1049,11 @@ def export_run(run_dir: Path, out_dir: Path, all_runs: list[Path]) -> None:
                 "file_size_bytes": img.get("file_size_bytes"),
                 "dst_iptc": img.get("dst_iptc"),
                 "dst_c2pa": list(img.get("dst_c2pa") or []),
-                "dst_c2pa_tree": list(img.get("dst_c2pa_tree") or []),
+                # null (not []) for runs crawled before the tree was read, so
+                # the site can fall back to the active manifest's dst_c2pa.
+                "dst_c2pa_tree": (
+                    list(img["dst_c2pa_tree"]) if img.get("dst_c2pa_tree") is not None else None
+                ),
                 "c2pa_ai_level": img.get("c2pa_ai_level"),
                 # Compact: only fields that ARE present are listed. The full
                 # set (scored + tracked) comes from scoring.yaml; anything

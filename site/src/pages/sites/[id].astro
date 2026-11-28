@@ -13,6 +13,11 @@ import {
   scoreClass,
   countryName,
   categoryLabel,
+  c2paAiDisplay,
+  c2paSourceTypes,
+  C2PA_AI_DISPLAY_LABEL,
+  c2paRemoteManifestUrl,
+  c2paRemoteFetchErrorLabel,
 } from '../../lib/data';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -160,12 +165,16 @@ const displayUrl = site.url ? site.url.replace(/\/+$/, '') : '';
   )}
 
   {samples.length > 0 && (
-    <section>
+    <section id="sample">
       <h2>This run's sample</h2>
       <p>
         The articles we picked up from {site.site_name}'s feed in this run,
         plus the lead image we extracted from each. Thumbnails load lazily as
         you scroll. Click an article or image to open it directly.
+      </p>
+      <p class="sample-filter" id="sample-filter" hidden>
+        Showing only the {samples.filter(s => s.has_c2pa).length} image{samples.filter(s => s.has_c2pa).length === 1 ? '' : 's'}
+        with a C2PA manifest. <a href="#sample">Show all {samples.length}</a>
       </p>
       <table class="samples">
         <thead>
@@ -201,7 +210,8 @@ const displayUrl = site.url ? site.url.replace(/\/+$/, '') : '';
               && scoredFieldLabels.some(l => presentSet.has(l));
             return (
               <>
-                <tr class="summary-row" data-detail={detailId}>
+                <tr class="summary-row" id={`image-${i + 1}`} data-detail={detailId}
+                    data-c2pa={s.has_c2pa ? '1' : '0'}>
                   <td class="num">
                     <button class="samples-toggle"
                             aria-controls={detailId}
@@ -297,23 +307,64 @@ const displayUrl = site.url ? site.url.replace(/\/+$/, '') : '';
                               <> · optimiser: <code>{s.cdn_optimizer_active}</code></>
                             )}
                           </dd>
-                          {s.has_c2pa && (
-                            <>
-                              <dt>C2PA signer</dt><dd><code>{s.c2pa_signer ?? '—'}</code></dd>
-                              <dt>C2PA state</dt><dd><code>{s.c2pa_validation_status ?? '—'}</code></dd>
-                            </>
-                          )}
                           {s.dst_iptc && (
                             <><dt>DST (XMP)</dt><dd><a href={s.dst_iptc} target="_blank" rel="noopener"><code>{s.dst_iptc}</code></a></dd></>
                           )}
-                          {s.dst_c2pa && s.dst_c2pa.length > 0 && (
-                            <><dt>DST (C2PA)</dt><dd>
-                              {s.dst_c2pa.map((uri) => (
-                                <div><a href={uri} target="_blank" rel="noopener"><code>{uri}</code></a></div>
-                              ))}
-                            </dd></>
-                          )}
                         </dl>
+                        {(s.has_c2pa || c2paRemoteManifestUrl(s)) && (() => {
+                          const remoteUrl = c2paRemoteManifestUrl(s);
+                          const display = c2paAiDisplay(s);
+                          return (
+                            <>
+                              <h4 class="c2pa-heading">Content Credentials (C2PA)</h4>
+                              <dl class="image-facts">
+                                <dt>Manifest</dt>
+                                <dd>
+                                  {s.has_c2pa
+                                    ? (s.c2pa_manifest_location === 'remote' ? 'Remote — fetched via XMP dcterms:provenance'
+                                      : s.c2pa_manifest_location === 'embedded' ? 'Embedded in the file'
+                                      : "Read (this run didn't record whether it was embedded or remote)")
+                                    : <span class="c2pa-warn">Referenced but not read
+                                        {s.c2pa_remote_fetch_error && <> — {c2paRemoteFetchErrorLabel(s.c2pa_remote_fetch_error)}</>}
+                                      </span>}
+                                </dd>
+                                {remoteUrl && (
+                                  <><dt>Remote URL</dt><dd><a href={remoteUrl} target="_blank" rel="noopener"><code>{remoteUrl}</code></a></dd></>
+                                )}
+                                {s.has_c2pa && (
+                                  <>
+                                    <dt>Signer</dt><dd><code>{s.c2pa_signer ?? '—'}</code></dd>
+                                    <dt>Validation</dt>
+                                    <dd>
+                                      <code>{s.c2pa_validation_status ?? '—'}</code>
+                                      {(s.c2pa_failure_codes ?? []).map(code => <div><code class="c2pa-code">{code}</code></div>)}
+                                    </dd>
+                                    <dt>AI declared</dt>
+                                    <dd>
+                                      <span class={`ai-level ai-${display ?? 'none'}`}>{C2PA_AI_DISPLAY_LABEL[display ?? 'none']}</span>
+                                      {display === 'other' && (
+                                        <span style="color:var(--iptc-muted)"> — not a term we classify yet</span>
+                                      )}
+                                    </dd>
+                                    <dt>Source types</dt>
+                                    <dd>
+                                      {c2paSourceTypes(s).length > 0
+                                        ? c2paSourceTypes(s).map((uri) => (
+                                            <div><a href={uri} target="_blank" rel="noopener"><code>{uri}</code></a></div>
+                                          ))
+                                        : <span style="color:var(--iptc-muted)">none declared</span>}
+                                      <div class="c2pa-scope">
+                                        {s.dst_c2pa_tree != null
+                                          ? 'From every manifest in the provenance tree, including ingredients.'
+                                          : 'From the active manifest only — this image was crawled before ingredients were read.'}
+                                      </div>
+                                    </dd>
+                                  </>
+                                )}
+                              </dl>
+                            </>
+                          );
+                        })()}
                       </div>
                     </div>
                   </td>
@@ -350,6 +401,42 @@ const displayUrl = site.url ? site.url.replace(/\/+$/, '') : '';
             if (btn) toggleSample(btn);
           });
         });
+        // Deep links from the C2PA page:
+        //   #c2pa     → show only the sample rows whose image has a manifest
+        //   #image-N  → open row N's details and bring it into view
+        function applySampleHash() {
+          var hash = window.location.hash;
+          var onlyC2pa = hash === '#c2pa';
+          var filterNote = document.getElementById('sample-filter');
+          if (filterNote) filterNote.hidden = !onlyC2pa;
+          document.querySelectorAll('tr.summary-row').forEach(function (row) {
+            var hide = onlyC2pa && row.getAttribute('data-c2pa') !== '1';
+            row.hidden = hide;
+            var detail = document.getElementById(row.getAttribute('data-detail'));
+            var btn = row.querySelector('.samples-toggle');
+            if (detail && hide) detail.hidden = true;
+            if (btn && hide) {
+              btn.setAttribute('aria-expanded', 'false');
+              var caret = btn.querySelector('.caret');
+              if (caret) caret.textContent = '▸';
+            }
+          });
+          if (onlyC2pa) {
+            var section = document.getElementById('sample');
+            if (section) section.scrollIntoView({ block: 'start' });
+            return;
+          }
+          var target = /^#image-\d+$/.test(hash) ? document.getElementById(hash.slice(1)) : null;
+          if (!target) return;
+          var tbtn = target.querySelector('.samples-toggle');
+          if (tbtn && tbtn.getAttribute('aria-expanded') !== 'true') toggleSample(tbtn);
+          target.scrollIntoView({ block: 'center' });
+          target.classList.remove('linked');
+          void target.offsetWidth;  // restart the highlight animation
+          target.classList.add('linked');
+        }
+        window.addEventListener('hashchange', applySampleHash);
+        applySampleHash();
       </script>
     </section>
   )}
@@ -390,8 +477,11 @@ const displayUrl = site.url ? site.url.replace(/\/+$/, '') : '';
       <h2>C2PA on this site</h2>
       <p>
         {c2pa.image_count_with_c2pa} image{c2pa.image_count_with_c2pa === 1 ? '' : 's'}
-        carried a <a href="/c2pa/">C2PA</a> manifest in this run. See the
-        <a href="/c2pa/">project-wide C2PA page</a> for what each outcome means.
+        carried a <a href={`${base}/c2pa/`}>C2PA</a> manifest in this run.
+        {samples.some(s => s.has_c2pa) && (
+          <a href="#c2pa">Show {c2pa.image_count_with_c2pa === 1 ? 'it' : 'them'} in this run's sample ↑</a>
+        )}
+        See the <a href={`${base}/c2pa/`}>project-wide C2PA page</a> for what each outcome means.
       </p>
       <div class="grid-2">
         <div>
@@ -640,6 +730,46 @@ const displayUrl = site.url ? site.url.replace(/\/+$/, '') : '';
   dl.image-facts dd {
     margin: 0;
     overflow-wrap: anywhere;
+  }
+  .detail-grid h4.c2pa-heading {
+    margin-top: 1.5rem;
+  }
+  .c2pa-warn {
+    color: #8a4b00;
+  }
+  .c2pa-code {
+    font-size: 0.8em;
+    color: var(--iptc-muted, #6b7280);
+  }
+  .c2pa-scope {
+    margin-top: 0.25rem;
+    font-size: 0.8em;
+    color: var(--iptc-muted, #6b7280);
+  }
+  .ai-level {
+    display: inline-block;
+    padding: 0.05rem 0.5rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    background: var(--iptc-bar-bg, #eaecef);
+  }
+  .ai-generated { background: #f6d5d1; color: #7a1d12; }
+  .ai-contains { background: #fbe6c8; color: #6b3e00; }
+  .ai-algorithmic { background: #dde8f6; color: #1d3e6b; }
+  .ai-other { background: transparent; border: 1px dashed currentColor; color: var(--iptc-muted); }
+  .sample-filter {
+    background: var(--iptc-bar-bg, #eaecef);
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+  }
+  tr.summary-row { scroll-margin-top: 5rem; }
+  tr.summary-row.linked > td {
+    animation: linked-flash 2.5s ease-out;
+  }
+  @keyframes linked-flash {
+    from { background: rgba(255, 200, 0, 0.35); }
+    to { background: transparent; }
   }
   .thumb {
     width: 96px;
