@@ -118,8 +118,13 @@ class ImageRow:
     iptc_score: float
     # Defaults kept last so dataclass field-ordering rules are happy.
     c2pa_failure_codes: list[str] = field(default_factory=list)
+    c2pa_manifest_location: str | None = None  # embedded | remote
+    c2pa_remote_manifest_url: str | None = None
+    c2pa_remote_fetch_error: str | None = None
     dst_iptc: str | None = None
     dst_c2pa: list[str] = field(default_factory=list)
+    dst_c2pa_tree: list[str] = field(default_factory=list)
+    c2pa_ai_level: str | None = None  # generated | contains | algorithmic | none-declared
     iptc_xmp_tags_json: str | None = None  # JSON-encoded filtered tag dict, see scoring.stored_evidence_tags (IPTC/XMP + scored EXIF)
     # AI opt-out image-level signals (Phase 3). `noai_tokens` collects
     # noai/noimageai/noml seen in either the image's X-Robots-Tag header or
@@ -381,8 +386,13 @@ def _images_table(rows: list[ImageRow]) -> pa.Table:
         "c2pa_manifest_signer": [r.c2pa_manifest_signer for r in rows],
         "c2pa_validation_status": [r.c2pa_validation_status for r in rows],
         "c2pa_failure_codes": [r.c2pa_failure_codes for r in rows],
+        "c2pa_manifest_location": pa.array([r.c2pa_manifest_location for r in rows], type=pa.string()),
+        "c2pa_remote_manifest_url": pa.array([r.c2pa_remote_manifest_url for r in rows], type=pa.string()),
+        "c2pa_remote_fetch_error": pa.array([r.c2pa_remote_fetch_error for r in rows], type=pa.string()),
         "dst_iptc": [r.dst_iptc for r in rows],
         "dst_c2pa": [r.dst_c2pa for r in rows],
+        "dst_c2pa_tree": pa.array([r.dst_c2pa_tree for r in rows], type=pa.list_(pa.string())),
+        "c2pa_ai_level": pa.array([r.c2pa_ai_level for r in rows], type=pa.string()),
         "iptc_xmp_tags_json": [r.iptc_xmp_tags_json for r in rows],
         "cdn_provider": [r.cdn_provider for r in rows],
         "cdn_optimizer_active": [r.cdn_optimizer_active for r in rows],
