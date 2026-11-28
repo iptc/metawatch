@@ -1043,7 +1043,11 @@ def export_run(run_dir: Path, out_dir: Path, all_runs: list[Path]) -> None:
                 "file_size_bytes": img.get("file_size_bytes"),
                 "dst_iptc": img.get("dst_iptc"),
                 "dst_c2pa": list(img.get("dst_c2pa") or []),
-                "dst_c2pa_tree": list(img.get("dst_c2pa_tree") or []),
+                # null (not []) for runs crawled before the tree was read, so
+                # the site can fall back to the active manifest's dst_c2pa.
+                "dst_c2pa_tree": (
+                    list(img["dst_c2pa_tree"]) if img.get("dst_c2pa_tree") is not None else None
+                ),
                 "c2pa_ai_level": img.get("c2pa_ai_level"),
                 # Compact: only fields that ARE present are listed. The full
                 # set (scored + tracked) comes from scoring.yaml; anything

@@ -29,6 +29,12 @@
         "bucket": "AI-generated",
         "images": 1
       }
+    ],
+    "by_ai_level_c2pa": [
+      {
+        "level": "generated",
+        "images": 1
+      }
     ]
   },
   "expansao": {
@@ -49,7 +55,8 @@
         "images": 2
       }
     ],
-    "by_uri_c2pa": []
+    "by_uri_c2pa": [],
+    "by_ai_level_c2pa": []
   },
   "die-presse": {
     "images_with_dst_iptc": 1,
@@ -69,7 +76,8 @@
         "images": 1
       }
     ],
-    "by_uri_c2pa": []
+    "by_uri_c2pa": [],
+    "by_ai_level_c2pa": []
   },
   "kleine-zeitung": {
     "images_with_dst_iptc": 2,
@@ -89,7 +97,8 @@
         "images": 2
       }
     ],
-    "by_uri_c2pa": []
+    "by_uri_c2pa": [],
+    "by_ai_level_c2pa": []
   },
   "s-ddeutsche-zeitung": {
     "images_with_dst_iptc": 3,
@@ -119,7 +128,8 @@
         "images": 1
       }
     ],
-    "by_uri_c2pa": []
+    "by_uri_c2pa": [],
+    "by_ai_level_c2pa": []
   },
   "focus-online": {
     "images_with_dst_iptc": 7,
@@ -139,7 +149,8 @@
         "images": 7
       }
     ],
-    "by_uri_c2pa": []
+    "by_uri_c2pa": [],
+    "by_ai_level_c2pa": []
   },
   "heise-online": {
     "images_with_dst_iptc": 0,
@@ -157,6 +168,12 @@
         "uri": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
         "term": "digitalCapture",
         "bucket": "Real-life capture",
+        "images": 1
+      }
+    ],
+    "by_ai_level_c2pa": [
+      {
+        "level": "none-declared",
         "images": 1
       }
     ]
@@ -191,6 +208,12 @@
         "bucket": "Edited with Generative AI",
         "images": 3
       }
+    ],
+    "by_ai_level_c2pa": [
+      {
+        "level": "contains",
+        "images": 3
+      }
     ]
   },
   "gabonactu": {
@@ -209,6 +232,12 @@
         "uri": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
         "term": "trainedAlgorithmicMedia",
         "bucket": "AI-generated",
+        "images": 1
+      }
+    ],
+    "by_ai_level_c2pa": [
+      {
+        "level": "generated",
         "images": 1
       }
     ]
@@ -231,15 +260,29 @@
         "bucket": "Computer-enhanced",
         "images": 1
       }
+    ],
+    "by_ai_level_c2pa": [
+      {
+        "level": "algorithmic",
+        "images": 1
+      },
+      {
+        "level": "none-declared",
+        "images": 3
+      }
     ]
   },
   "kurdistan24": {
     "images_with_dst_iptc": 0,
-    "images_with_dst_c2pa": 4,
+    "images_with_dst_c2pa": 7,
     "by_bucket_iptc": [],
     "by_bucket_c2pa": [
       {
         "bucket": "Other",
+        "images": 3
+      },
+      {
+        "bucket": "Edited with Generative AI",
         "images": 3
       },
       {
@@ -256,10 +299,26 @@
         "images": 3
       },
       {
+        "uri": "http://cv.iptc.org/newscodes/digitalsourcetype/compositeWithTrainedAlgorithmicMedia",
+        "term": "compositeWithTrainedAlgorithmicMedia",
+        "bucket": "Edited with Generative AI",
+        "images": 3
+      },
+      {
         "uri": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
         "term": "trainedAlgorithmicMedia",
         "bucket": "AI-generated",
         "images": 1
+      }
+    ],
+    "by_ai_level_c2pa": [
+      {
+        "level": "generated",
+        "images": 1
+      },
+      {
+        "level": "contains",
+        "images": 3
       }
     ]
   },
@@ -281,7 +340,8 @@
         "bucket": "Edited with Generative AI",
         "images": 1
       }
-    ]
+    ],
+    "by_ai_level_c2pa": []
   },
   "egemen-qazaqstan": {
     "images_with_dst_iptc": 0,
@@ -301,35 +361,47 @@
         "bucket": "AI-generated",
         "images": 2
       }
+    ],
+    "by_ai_level_c2pa": [
+      {
+        "level": "generated",
+        "images": 2
+      }
     ]
   },
   "libya-review": {
     "images_with_dst_iptc": 0,
-    "images_with_dst_c2pa": 3,
+    "images_with_dst_c2pa": 5,
     "by_bucket_iptc": [],
     "by_bucket_c2pa": [
       {
-        "bucket": "Other",
-        "images": 2
+        "bucket": "Edited with Generative AI",
+        "images": 3
       },
       {
-        "bucket": "Edited with Generative AI",
-        "images": 1
+        "bucket": "Other",
+        "images": 2
       }
     ],
     "by_uri_iptc": [],
     "by_uri_c2pa": [
       {
+        "uri": "http://cv.iptc.org/newscodes/digitalsourcetype/compositeWithTrainedAlgorithmicMedia",
+        "term": "compositeWithTrainedAlgorithmicMedia",
+        "bucket": "Edited with Generative AI",
+        "images": 3
+      },
+      {
         "uri": "http://c2pa.org/digitalsourcetype/empty",
         "term": "empty",
         "bucket": "Other",
         "images": 2
-      },
+      }
+    ],
+    "by_ai_level_c2pa": [
       {
-        "uri": "http://cv.iptc.org/newscodes/digitalsourcetype/compositeWithTrainedAlgorithmicMedia",
-        "term": "compositeWithTrainedAlgorithmicMedia",
-        "bucket": "Edited with Generative AI",
-        "images": 1
+        "level": "contains",
+        "images": 3
       }
     ]
   },
@@ -349,6 +421,12 @@
         "uri": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
         "term": "trainedAlgorithmicMedia",
         "bucket": "AI-generated",
+        "images": 4
+      }
+    ],
+    "by_ai_level_c2pa": [
+      {
+        "level": "generated",
         "images": 4
       }
     ]
@@ -371,6 +449,12 @@
         "bucket": "Edited with Generative AI",
         "images": 1
       }
+    ],
+    "by_ai_level_c2pa": [
+      {
+        "level": "contains",
+        "images": 1
+      }
     ]
   },
   "correio-da-manh": {
@@ -391,7 +475,8 @@
         "images": 1
       }
     ],
-    "by_uri_c2pa": []
+    "by_uri_c2pa": [],
+    "by_ai_level_c2pa": []
   },
   "daily-news-tz": {
     "images_with_dst_iptc": 0,
@@ -409,6 +494,12 @@
         "uri": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
         "term": "trainedAlgorithmicMedia",
         "bucket": "AI-generated",
+        "images": 1
+      }
+    ],
+    "by_ai_level_c2pa": [
+      {
+        "level": "generated",
         "images": 1
       }
     ]
@@ -431,7 +522,8 @@
         "bucket": "Computer-enhanced",
         "images": 1
       }
-    ]
+    ],
+    "by_ai_level_c2pa": []
   },
   "npr": {
     "images_with_dst_iptc": 1,
@@ -451,7 +543,8 @@
         "images": 1
       }
     ],
-    "by_uri_c2pa": []
+    "by_uri_c2pa": [],
+    "by_ai_level_c2pa": []
   },
   "la-patilla": {
     "images_with_dst_iptc": 0,
@@ -469,6 +562,12 @@
         "uri": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
         "term": "trainedAlgorithmicMedia",
         "bucket": "AI-generated",
+        "images": 2
+      }
+    ],
+    "by_ai_level_c2pa": [
+      {
+        "level": "generated",
         "images": 2
       }
     ]
@@ -491,6 +590,12 @@
         "bucket": "AI-generated",
         "images": 1
       }
+    ],
+    "by_ai_level_c2pa": [
+      {
+        "level": "generated",
+        "images": 1
+      }
     ]
   },
   "die-republikein": {
@@ -509,6 +614,12 @@
         "uri": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
         "term": "trainedAlgorithmicMedia",
         "bucket": "AI-generated",
+        "images": 9
+      }
+    ],
+    "by_ai_level_c2pa": [
+      {
+        "level": "generated",
         "images": 9
       }
     ]
@@ -531,6 +642,7 @@
         "images": 1
       }
     ],
-    "by_uri_c2pa": []
+    "by_uri_c2pa": [],
+    "by_ai_level_c2pa": []
   }
 }
