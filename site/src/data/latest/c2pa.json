@@ -1,11 +1,11 @@
 {
-  "image_count_total": 10511,
-  "image_count_with_c2pa": 61,
-  "pct_with_c2pa": 0.58,
+  "image_count_total": 10490,
+  "image_count_with_c2pa": 55,
+  "pct_with_c2pa": 0.52,
   "by_outcome": [
     {
       "outcome": "valid",
-      "images": 54
+      "images": 48
     },
     {
       "outcome": "modified",
@@ -26,12 +26,12 @@
   ],
   "by_signer": [
     {
-      "signer": "OpenAI OpCo, LLC",
-      "images": 25
-    },
-    {
       "signer": "Adobe Inc.",
       "images": 24
+    },
+    {
+      "signer": "OpenAI OpCo, LLC",
+      "images": 19
     },
     {
       "signer": "Google LLC",
@@ -61,7 +61,7 @@
   "by_validation_state": [
     {
       "state": "Valid",
-      "images": 54
+      "images": 48
     },
     {
       "state": "Invalid",
@@ -84,14 +84,6 @@
       "images_with_c2pa": 2,
       "images_analysed": 3,
       "pct_with_c2pa": 66.67
-    },
-    {
-      "site_id": "die-republikein",
-      "site_name": "Die Republikein",
-      "country": "NA",
-      "images_with_c2pa": 7,
-      "images_analysed": 20,
-      "pct_with_c2pa": 35.0
     },
     {
       "site_id": "kurdistan24",
@@ -204,6 +196,14 @@
       "images_with_c2pa": 1,
       "images_analysed": 10,
       "pct_with_c2pa": 10.0
+    },
+    {
+      "site_id": "die-republikein",
+      "site_name": "Die Republikein",
+      "country": "NA",
+      "images_with_c2pa": 1,
+      "images_analysed": 12,
+      "pct_with_c2pa": 8.33
     },
     {
       "site_id": "syrian-observer",

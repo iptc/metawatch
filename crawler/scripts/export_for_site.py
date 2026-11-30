@@ -30,6 +30,7 @@ from statistics import mean
 import pyarrow.parquet as pq
 import yaml
 
+from pmd_crawler.dedupe import dedupe_images, rescore_sites
 from pmd_crawler.discovery import _clean_title
 from pmd_crawler.dst import short_term as _dst_short_term
 from pmd_crawler.scoring import ALL_FIELDS, SCORED_FIELDS, TOTAL_WEIGHT, TRACKED_FIELDS
@@ -225,6 +226,16 @@ def export_run(run_dir: Path, out_dir: Path, all_runs: list[Path]) -> None:
     images = read(run_dir / "images.parquet")
     fields = read(run_dir / "metadata_fields.parquet")
 
+    # Every score and count below is over distinct images per site: a file
+    # re-uploaded under several URLs counts once (see pmd_crawler.dedupe).
+    # The per-article sample tables further down still show every article's
+    # own image, so they keep the full lists.
+    images_all, fields_all = images, fields
+    images = dedupe_images(images_all)
+    kept_hashes = {i["image_url_hash"] for i in images}
+    fields = [f for f in fields_all if f["image_url_hash"] in kept_hashes]
+    sites = rescore_sites(sites, images, images_all)
+
     summary = {
         "run_id": runs[0]["run_id"] if runs else None,
         "started_at": fmt_dt(runs[0]["started_at"]) if runs else None,
@@ -329,6 +340,7 @@ def export_run(run_dir: Path, out_dir: Path, all_runs: list[Path]) -> None:
             "articles_sampled": s["articles_sampled"],
             "images_analysed": s["images_analysed"],
             "mean_iptc_score": s["mean_iptc_score"],
+            "duplicate_images": s.get("duplicate_images", 0),
             "pct_with_iptc": (
                 round(100.0 * sum(1 for i in ok_imgs if i["image_url_hash"] in field_hashes) / len(ok_imgs), 1)
                 if ok_imgs else 0.0
@@ -996,7 +1008,7 @@ def export_run(run_dir: Path, out_dir: Path, all_runs: list[Path]) -> None:
     # via that-same image's image_url_hash to assemble the Four-Cs presence
     # checks for the row.
     images_by_article: dict[str, dict] = {}
-    for img in images:
+    for img in images_all:
         # Each article was matched 1:1 to a lead image at crawl time, so we
         # only need the first one we see per article_url_hash.
         images_by_article.setdefault(img["article_url_hash"], img)
@@ -1004,7 +1016,7 @@ def export_run(run_dir: Path, out_dir: Path, all_runs: list[Path]) -> None:
     # Per-image field-presence map. Stored as a set of "label" → True so the
     # exported list is compact (only fields that ARE present are listed).
     presence_by_image: dict[str, set[str]] = defaultdict(set)
-    for f in fields:
+    for f in fields_all:
         if f["has_value"]:
             presence_by_image[f["image_url_hash"]].add(f["field_name"])
 
@@ -1104,7 +1116,8 @@ def export_run(run_dir: Path, out_dir: Path, all_runs: list[Path]) -> None:
         run_field_hashes = images_with_any_field(read(d / "metadata_fields.parquet"))
         run_images: list[dict] = []
         if imgs_path.exists():
-            run_images = read(imgs_path)
+            run_images_all = read(imgs_path)
+            run_images = dedupe_images(run_images_all)
             for r in run_images:
                 if r["http_status"] != 200:
                     continue
@@ -1120,6 +1133,8 @@ def export_run(run_dir: Path, out_dir: Path, all_runs: list[Path]) -> None:
                     )
                     c2pa_outcome_counts[bucket] += 1
         run_sites = read(d / "sites.parquet")
+        if run_images:
+            run_sites = rescore_sites(run_sites, run_images, run_images_all)
         run_articles = read(d / "articles.parquet")
         run_counts = derived_run_counts(run_sites, run_articles, run_images)
         history.append({
@@ -1141,8 +1156,8 @@ def export_run(run_dir: Path, out_dir: Path, all_runs: list[Path]) -> None:
             "c2pa_outcomes": dict(c2pa_outcome_counts),
         })
 
-        # Per-site and per-country series from this run's sites.parquet
-        run_sites = read(d / "sites.parquet")
+        # Per-site and per-country series from this run's sites (rescored
+        # over distinct images above).
         country_buckets: dict[str, list[float]] = defaultdict(list)
         for s in run_sites:
             if s["status"] != "ok" or s["images_analysed"] == 0:

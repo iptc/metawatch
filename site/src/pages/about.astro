@@ -245,6 +245,15 @@ const SPEC = 'https://iptc.org/std/photometadata/specification/IPTC-PhotoMetadat
     <a href="https://exiftool.org/" target="_blank" rel="noopener">ExifTool</a>; the field
     presence and CDN attribution flow into the per-image, per-article and per-site database tables.
   </p>
+  <p>
+    Some publishers re-upload the same file under a new address for every article in a
+    series, such as a recurring banner or a columnist's headshot. Site scores, percentages
+    and rankings count each distinct file once per site, so one reused graphic can't stand
+    in for a publisher's photography. The article tables still list every article's image.
+    We identify identical files by a SHA-256 hash of their bytes; for runs before December
+    2026, which have no hash, by matching file type, exact byte size, dimensions and
+    metadata results.
+  </p>
 
   <h2>What each site status means</h2>
   <ul>

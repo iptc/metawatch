@@ -1,42 +1,42 @@
 {
   "providers": {
-    "cloudflare": 3914,
-    "cloudfront": 1436,
-    "akamai": 1339,
-    "none": 2845,
-    "fastly": 824,
+    "cloudflare": 3908,
+    "cloudfront": 1433,
+    "akamai": 1338,
+    "none": 2835,
+    "fastly": 823,
     "bunny": 65,
     "cloudinary": 20
   },
   "by_provider": [
     {
       "provider": "cloudflare",
-      "images": 3914,
-      "stripped": 3581,
+      "images": 3908,
+      "stripped": 3575,
       "pct_stripped": 91.5
     },
     {
       "provider": "none",
-      "images": 2845,
-      "stripped": 2507,
-      "pct_stripped": 88.1
+      "images": 2835,
+      "stripped": 2503,
+      "pct_stripped": 88.3
     },
     {
       "provider": "cloudfront",
-      "images": 1436,
-      "stripped": 1304,
+      "images": 1433,
+      "stripped": 1301,
       "pct_stripped": 90.8
     },
     {
       "provider": "akamai",
-      "images": 1339,
-      "stripped": 1205,
+      "images": 1338,
+      "stripped": 1204,
       "pct_stripped": 90.0
     },
     {
       "provider": "fastly",
-      "images": 824,
-      "stripped": 782,
+      "images": 823,
+      "stripped": 781,
       "pct_stripped": 94.9
     },
     {

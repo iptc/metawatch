@@ -391,6 +391,7 @@ async def _crawl_site(
     images: list[ImageRow] = []
     fields: list[MetadataFieldRow] = []
     image_scores: list[float] = []
+    seen_content: set[str] = set()
     seen_image_urls: set[str] = set()
     consecutive_failures = 0
     bailed_unreachable = False
@@ -450,6 +451,7 @@ async def _crawl_site(
                 image_url=img.image_url, mime_type=img.mime_type,
                 width=img.width, height=img.height,
                 file_size_bytes=img.file_size_bytes, http_status=img.http_status,
+                content_sha256=img.content_sha256,
                 has_exif=img.has_exif, has_iptc_iim=img.has_iptc_iim,
                 has_iptc_xmp=img.has_iptc_xmp, has_c2pa=img.has_c2pa,
                 c2pa_manifest_signer=img.c2pa_manifest_signer,
@@ -474,8 +476,13 @@ async def _crawl_site(
                 ),
             )
             images.append(image_row)
-            if img.http_status == 200:
+            # A file re-uploaded under another URL scores once (dedupe.py).
+            if img.http_status == 200 and (
+                img.content_sha256 is None or img.content_sha256 not in seen_content
+            ):
                 image_scores.append(img.iptc_score)
+            if img.content_sha256:
+                seen_content.add(img.content_sha256)
 
             for label, present in img.per_field_presence:
                 family = _family_for(label)
