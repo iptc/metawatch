@@ -145,7 +145,7 @@ sites:
       sitemap_urls:                             # optional override; otherwise derived from robots.txt
         - https://apnews.com/news-sitemap-content.xml
       picture_sitemap_url: null                 # if present, preferred for image discovery
-      rss_urls: []                              # fallback only
+      rss_urls: []                              # all listed feeds are fetched and merged round-robin
       js_required: false                        # set true for SPAs (uses Playwright)
     sample:
       max_articles: 20                          # per crawl run
