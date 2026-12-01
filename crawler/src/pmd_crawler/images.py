@@ -324,6 +324,22 @@ def _suffix_for(mime: str | None) -> str:
 
 
 def _extract_dimensions(tags: dict[str, object]) -> tuple[int, int] | None:
+    """Pixel dimensions of the file itself.
+
+    Metadata blocks can describe a different image: Photoshop's "Save a
+    Copy" at a smaller size leaves the master's IFD0:ImageWidth (e.g. 1024)
+    in a 625 px JPEG. ExifTool's Composite:ImageSize is computed from the
+    image data (File:ImageWidth for JPEG, PNG/RIFF/GIF headers otherwise),
+    so it wins; a stray metadata tag is only a last resort.
+    """
+    size = tags.get("Composite:ImageSize")
+    if isinstance(size, str):
+        parts = size.replace("x", " ").split()
+        if len(parts) == 2 and all(p.isdigit() for p in parts):
+            w, h = int(parts[0]), int(parts[1])
+            if w and h:
+                return w, h
+
     width = None
     height = None
     for k, v in tags.items():
