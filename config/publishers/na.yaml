@@ -107,7 +107,7 @@ sites:
   homepage: https://www.republikein.com.na/
   category: newspaper
   language_primary: af
-  notes: 'Afrikaans, NMH. No site-wide feed exists (checked /rss index, 2026-11-19). Using the most active news sections: 163 = landbou (~33 items/30d), fallback 177 = regering (~11 items/30d). 167 = rubrieke is busier but columns/devotionals.'
+  notes: 'Afrikaans, NMH. No site-wide feed or sitemap (checked /rss index, sitemap paths and robots.txt, 2026-11-30). Section feeds, merged round-robin by the crawler: 185 plaaslik, 177 regering, 178 gesondheid, 174 omgewing, 180 infrastruktuur, 182 howe, 163 landbou. Avoid 167 rubrieke (columns/devotionals; ~20 distinct images across 50 items, 18 the same daily banner) and 187 menings (opinion). 163 alone (until 2026-11) gave an all-agriculture sample dominated by one reused AI banner.'
   suggested_by: claude
   active: true
   discovery:
@@ -115,8 +115,13 @@ sites:
     sitemap_urls: []
     picture_sitemap_url: null
     rss_urls:
-    - https://www.republikein.com.na/rssFeed/163
+    - https://www.republikein.com.na/rssFeed/185
     - https://www.republikein.com.na/rssFeed/177
+    - https://www.republikein.com.na/rssFeed/178
+    - https://www.republikein.com.na/rssFeed/174
+    - https://www.republikein.com.na/rssFeed/180
+    - https://www.republikein.com.na/rssFeed/182
+    - https://www.republikein.com.na/rssFeed/163
     js_required: false
   sample:
     max_articles: 20

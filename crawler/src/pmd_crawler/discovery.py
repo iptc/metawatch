@@ -373,6 +373,25 @@ async def fetch_sitemap_articles(
     return filtered[:max_articles], None
 
 
+def interleave_feeds(
+    per_feed: list[list[ArticleCandidate]], max_articles: int
+) -> list[ArticleCandidate]:
+    """Round-robin merge of several feeds' candidates, deduped and capped.
+
+    Each input list is newest-first (as ``fetch_rss_articles`` returns it).
+    Taking one from each feed in turn, rather than sorting the union by date,
+    keeps a busy section from crowding a quieter one out of the sample: the
+    point of configuring several section feeds is topical breadth. A story
+    filed under two sections is kept once, at its first position.
+    """
+    out: list[ArticleCandidate] = []
+    for i in range(max(len(f) for f in per_feed) if per_feed else 0):
+        for feed in per_feed:
+            if i < len(feed):
+                out.append(feed[i])
+    return dedupe_candidates(out)[:max_articles]
+
+
 def dedupe_candidates(candidates: list[ArticleCandidate]) -> list[ArticleCandidate]:
     """Collapse repeated article URLs, merging metadata across the copies.
 
@@ -992,7 +1011,9 @@ async def discover(
     which look identical to the user otherwise.
 
     Source priority — first to yield >=1 article wins:
-      1. config:rss          — RSS URL(s) configured in the site YAML
+      1. config:rss          — RSS URL(s) configured in the site YAML; all of
+                               them are fetched and interleaved (source_url
+                               is the first feed that yielded)
       2. html:rss_link       — RSS URL(s) advertised in homepage <link rel="alternate">
       3. config:sitemap, etc — sitemap chain (config/robots/guessed)
 
@@ -1071,14 +1092,28 @@ async def discover(
     )
     has_explicit_source = rss_configured or sitemap_configured
 
+    # Every configured feed is fetched and the results interleaved, rather
+    # than stopping at the first feed that yields. Publishers with no
+    # site-wide feed are configured with several section feeds, and taking
+    # only the first one skewed the sample to a single desk: Die Republikein's
+    # 2026-11-01 sample was all agriculture, nine of its twenty images the
+    # same reused banner. A dead feed simply contributes nothing, so a list
+    # that was meant as primary + fallback still works.
+    per_feed: list[list[ArticleCandidate]] = []
+    first_yielding_url: str | None = None
     for url in site.discovery.rss_urls:
         attempts += 1
         articles, err = await fetch_rss_articles(client, url, window_days, max_articles)
         if articles:
-            return await _robots_gate(url, "config:rss", articles)
+            per_feed.append(articles)
+            first_yielding_url = first_yielding_url or url
+            continue
         errors.append(err)
         if err == "network_error":
             network_errors += 1
+    if per_feed:
+        merged = interleave_feeds(per_feed, max_articles)
+        return await _robots_gate(first_yielding_url, "config:rss", merged)
 
     # Homepage <link rel="alternate"> scan: useful when the publisher has
     # RSS configured but the configured URL has gone stale, OR when no
