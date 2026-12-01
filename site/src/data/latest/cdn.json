@@ -1,47 +1,54 @@
 {
   "providers": {
-    "cloudflare": 2545,
-    "none": 1772,
-    "akamai": 1222,
-    "fastly": 749,
-    "cloudfront": 1013,
-    "bunny": 32
+    "cloudflare": 3914,
+    "cloudfront": 1436,
+    "akamai": 1339,
+    "none": 2845,
+    "fastly": 824,
+    "bunny": 65,
+    "cloudinary": 20
   },
   "by_provider": [
     {
       "provider": "cloudflare",
-      "images": 2545,
-      "stripped": 2356,
-      "pct_stripped": 92.6
+      "images": 3914,
+      "stripped": 3581,
+      "pct_stripped": 91.5
     },
     {
       "provider": "none",
-      "images": 1772,
-      "stripped": 1545,
-      "pct_stripped": 87.2
-    },
-    {
-      "provider": "akamai",
-      "images": 1222,
-      "stripped": 1076,
+      "images": 2845,
+      "stripped": 2507,
       "pct_stripped": 88.1
     },
     {
       "provider": "cloudfront",
-      "images": 1013,
-      "stripped": 886,
-      "pct_stripped": 87.5
+      "images": 1436,
+      "stripped": 1304,
+      "pct_stripped": 90.8
+    },
+    {
+      "provider": "akamai",
+      "images": 1339,
+      "stripped": 1205,
+      "pct_stripped": 90.0
     },
     {
       "provider": "fastly",
-      "images": 749,
-      "stripped": 713,
-      "pct_stripped": 95.2
+      "images": 824,
+      "stripped": 782,
+      "pct_stripped": 94.9
     },
     {
       "provider": "bunny",
-      "images": 32,
-      "stripped": 32,
+      "images": 65,
+      "stripped": 50,
+      "pct_stripped": 76.9
+    },
+    {
+      "provider": "cloudinary",
+      "images": 20,
+      "stripped": 20,
       "pct_stripped": 100.0
     }
   ]

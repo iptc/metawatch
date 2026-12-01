@@ -1,5 +1,40 @@
 [
   {
+    "run_id": "2026-12-01T021834Z",
+    "started_at": "2026-12-01T02:18:34.364179+00:00",
+    "ended_at": "2026-12-01T04:06:58.230041+00:00",
+    "site_count_attempted": 748,
+    "site_count_succeeded": 645,
+    "image_count": 10511,
+    "directory": "2026-12-01",
+    "files": [
+      {
+        "name": "articles.parquet",
+        "size_bytes": 8191666
+      },
+      {
+        "name": "images.parquet",
+        "size_bytes": 1410999
+      },
+      {
+        "name": "metadata_fields.parquet",
+        "size_bytes": 257245
+      },
+      {
+        "name": "robots_analysis.parquet",
+        "size_bytes": 14049
+      },
+      {
+        "name": "runs.parquet",
+        "size_bytes": 3231
+      },
+      {
+        "name": "sites.parquet",
+        "size_bytes": 45135
+      }
+    ]
+  },
+  {
     "run_id": "2026-11-01T021436Z",
     "started_at": "2026-11-01T02:14:36.345235+00:00",
     "ended_at": "2026-11-01T03:23:50.800993+00:00",

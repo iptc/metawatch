@@ -1,143 +1,152 @@
 {
-  "khaama-press": {
-    "image_count_with_c2pa": 1,
-    "by_outcome": [
-      {
-        "outcome": "valid",
-        "images": 1
-      }
-    ],
-    "by_signer": [
-      {
-        "signer": "Google LLC",
-        "images": 1
-      }
-    ],
-    "by_validation_state": [
-      {
-        "state": "Valid",
-        "images": 1
-      }
-    ]
-  },
-  "heise-online": {
-    "image_count_with_c2pa": 1,
-    "by_outcome": [
-      {
-        "outcome": "valid",
-        "images": 1
-      }
-    ],
-    "by_signer": [
-      {
-        "signer": "vivo Mobile Communication Co., Ltd.",
-        "images": 1
-      }
-    ],
-    "by_validation_state": [
-      {
-        "state": "Valid",
-        "images": 1
-      }
-    ]
-  },
-  "el-comercio-ec": {
+  "ariana-news": {
     "image_count_with_c2pa": 3,
     "by_outcome": [
       {
         "outcome": "valid",
-        "images": 2
-      },
-      {
-        "outcome": "expired",
-        "images": 1
+        "images": 3
       }
     ],
     "by_signer": [
       {
-        "signer": "Canva",
+        "signer": "OpenAI OpCo, LLC",
         "images": 3
       }
     ],
     "by_validation_state": [
       {
         "state": "Valid",
-        "images": 2
-      },
+        "images": 3
+      }
+    ]
+  },
+  "el-mostrador": {
+    "image_count_with_c2pa": 1,
+    "by_outcome": [
       {
-        "state": "Invalid",
+        "outcome": "valid",
+        "images": 1
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "OpenAI OpCo, LLC",
+        "images": 1
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Valid",
         "images": 1
       }
     ]
   },
   "gabonactu": {
-    "image_count_with_c2pa": 1,
+    "image_count_with_c2pa": 2,
     "by_outcome": [
       {
-        "outcome": "other_invalid",
-        "images": 1
+        "outcome": "valid",
+        "images": 2
       }
     ],
     "by_signer": [
       {
         "signer": "OpenAI OpCo, LLC",
-        "images": 1
+        "images": 2
       }
     ],
     "by_validation_state": [
       {
-        "state": "Invalid",
-        "images": 1
+        "state": "Valid",
+        "images": 2
       }
     ]
   },
   "iptc": {
-    "image_count_with_c2pa": 4,
+    "image_count_with_c2pa": 2,
     "by_outcome": [
       {
-        "outcome": "other_invalid",
-        "images": 4
+        "outcome": "valid",
+        "images": 2
       }
     ],
     "by_signer": [
       {
         "signer": "International Press Telecommunications Council",
-        "images": 4
-      }
-    ],
-    "by_validation_state": [
-      {
-        "state": "Invalid",
-        "images": 4
-      }
-    ]
-  },
-  "kurdistan24": {
-    "image_count_with_c2pa": 4,
-    "by_outcome": [
-      {
-        "outcome": "valid",
-        "images": 4
-      }
-    ],
-    "by_signer": [
-      {
-        "signer": "Adobe Inc.",
-        "images": 3
-      },
-      {
-        "signer": "Self-signed ephemeral certificate (Content Authenticity SDK) -- LOCAL USE ONLY",
-        "images": 1
+        "images": 2
       }
     ],
     "by_validation_state": [
       {
         "state": "Valid",
-        "images": 4
+        "images": 2
       }
     ]
   },
-  "nhk-news-web": {
+  "spectator": {
+    "image_count_with_c2pa": 2,
+    "by_outcome": [
+      {
+        "outcome": "valid",
+        "images": 2
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "Adobe Inc.",
+        "images": 2
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Valid",
+        "images": 2
+      }
+    ]
+  },
+  "protothema-gr": {
+    "image_count_with_c2pa": 2,
+    "by_outcome": [
+      {
+        "outcome": "valid",
+        "images": 2
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "Adobe Inc.",
+        "images": 2
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Valid",
+        "images": 2
+      }
+    ]
+  },
+  "kurdistan24": {
+    "image_count_with_c2pa": 6,
+    "by_outcome": [
+      {
+        "outcome": "valid",
+        "images": 6
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "Adobe Inc.",
+        "images": 6
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Valid",
+        "images": 6
+      }
+    ]
+  },
+  "rocketnews24": {
     "image_count_with_c2pa": 1,
     "by_outcome": [
       {
@@ -147,7 +156,7 @@
     ],
     "by_signer": [
       {
-        "signer": "Adobe Inc.",
+        "signer": "OpenAI OpCo, LLC",
         "images": 1
       }
     ],
@@ -158,15 +167,95 @@
       }
     ]
   },
-  "egemen-qazaqstan": {
-    "image_count_with_c2pa": 2,
+  "libya-herald": {
+    "image_count_with_c2pa": 1,
+    "by_outcome": [
+      {
+        "outcome": "valid",
+        "images": 1
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "Google LLC",
+        "images": 1
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Valid",
+        "images": 1
+      }
+    ]
+  },
+  "irrawaddy-burmese": {
+    "image_count_with_c2pa": 10,
+    "by_outcome": [
+      {
+        "outcome": "valid",
+        "images": 10
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "Adobe Inc.",
+        "images": 10
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Valid",
+        "images": 10
+      }
+    ]
+  },
+  "malaysiakini": {
+    "image_count_with_c2pa": 1,
     "by_outcome": [
       {
         "outcome": "modified",
         "images": 1
-      },
+      }
+    ],
+    "by_signer": [
       {
-        "outcome": "other_invalid",
+        "signer": "Adobe Inc.",
+        "images": 1
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Invalid",
+        "images": 1
+      }
+    ]
+  },
+  "new-straits-times": {
+    "image_count_with_c2pa": 1,
+    "by_outcome": [
+      {
+        "outcome": "modified",
+        "images": 1
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "Adobe Inc.",
+        "images": 1
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Invalid",
+        "images": 1
+      }
+    ]
+  },
+  "new-era-na": {
+    "image_count_with_c2pa": 1,
+    "by_outcome": [
+      {
+        "outcome": "valid",
         "images": 1
       }
     ],
@@ -174,6 +263,73 @@
       {
         "signer": "OpenAI OpCo, LLC",
         "images": 1
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Valid",
+        "images": 1
+      }
+    ]
+  },
+  "die-republikein": {
+    "image_count_with_c2pa": 7,
+    "by_outcome": [
+      {
+        "outcome": "valid",
+        "images": 7
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "OpenAI OpCo, LLC",
+        "images": 7
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Valid",
+        "images": 7
+      }
+    ]
+  },
+  "businessday-ng": {
+    "image_count_with_c2pa": 1,
+    "by_outcome": [
+      {
+        "outcome": "valid",
+        "images": 1
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "OpenAI OpCo, LLC",
+        "images": 1
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Valid",
+        "images": 1
+      }
+    ]
+  },
+  "la-prensa-pa": {
+    "image_count_with_c2pa": 3,
+    "by_outcome": [
+      {
+        "outcome": "valid",
+        "images": 2
+      },
+      {
+        "outcome": "modified",
+        "images": 1
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "OpenAI OpCo, LLC",
+        "images": 2
       },
       {
         "signer": "Google LLC",
@@ -182,12 +338,188 @@
     ],
     "by_validation_state": [
       {
+        "state": "Valid",
+        "images": 2
+      },
+      {
         "state": "Invalid",
+        "images": 1
+      }
+    ]
+  },
+  "mi-diario": {
+    "image_count_with_c2pa": 2,
+    "by_outcome": [
+      {
+        "outcome": "valid",
+        "images": 2
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "OpenAI OpCo, LLC",
+        "images": 1
+      },
+      {
+        "signer": "Fynd",
+        "images": 1
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Valid",
         "images": 2
       }
     ]
   },
-  "libya-review": {
+  "kathmandu-post": {
+    "image_count_with_c2pa": 2,
+    "by_outcome": [
+      {
+        "outcome": "valid",
+        "images": 2
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "Google LLC",
+        "images": 2
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Valid",
+        "images": 2
+      }
+    ]
+  },
+  "kt-press": {
+    "image_count_with_c2pa": 1,
+    "by_outcome": [
+      {
+        "outcome": "modified",
+        "images": 1
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "OpenAI OpCo, LLC",
+        "images": 1
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Invalid",
+        "images": 1
+      }
+    ]
+  },
+  "arab-news": {
+    "image_count_with_c2pa": 1,
+    "by_outcome": [
+      {
+        "outcome": "modified",
+        "images": 1
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "Capture One",
+        "images": 1
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Invalid",
+        "images": 1
+      }
+    ]
+  },
+  "le-pays-td": {
+    "image_count_with_c2pa": 1,
+    "by_outcome": [
+      {
+        "outcome": "valid",
+        "images": 1
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "OpenAI OpCo, LLC",
+        "images": 1
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Valid",
+        "images": 1
+      }
+    ]
+  },
+  "syrian-observer": {
+    "image_count_with_c2pa": 1,
+    "by_outcome": [
+      {
+        "outcome": "valid",
+        "images": 1
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "OpenAI OpCo, LLC",
+        "images": 1
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Valid",
+        "images": 1
+      }
+    ]
+  },
+  "al-thawra-sy": {
+    "image_count_with_c2pa": 2,
+    "by_outcome": [
+      {
+        "outcome": "valid",
+        "images": 2
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "OpenAI OpCo, LLC",
+        "images": 2
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Valid",
+        "images": 2
+      }
+    ]
+  },
+  "icilome": {
+    "image_count_with_c2pa": 1,
+    "by_outcome": [
+      {
+        "outcome": "valid",
+        "images": 1
+      }
+    ],
+    "by_signer": [
+      {
+        "signer": "Microsoft Paint app User",
+        "images": 1
+      }
+    ],
+    "by_validation_state": [
+      {
+        "state": "Valid",
+        "images": 1
+      }
+    ]
+  },
+  "the-standard-th": {
     "image_count_with_c2pa": 3,
     "by_outcome": [
       {
@@ -197,55 +529,9 @@
     ],
     "by_signer": [
       {
-        "signer": "Adobe Inc.",
-        "images": 3
-      }
-    ],
-    "by_validation_state": [
-      {
-        "state": "Valid",
-        "images": 3
-      }
-    ]
-  },
-  "mauriactu": {
-    "image_count_with_c2pa": 4,
-    "by_outcome": [
-      {
-        "outcome": "valid",
-        "images": 3
+        "signer": "Self-signed ephemeral certificate (Content Authenticity SDK) -- LOCAL USE ONLY",
+        "images": 2
       },
-      {
-        "outcome": "other_invalid",
-        "images": 1
-      }
-    ],
-    "by_signer": [
-      {
-        "signer": "OpenAI OpCo, LLC",
-        "images": 4
-      }
-    ],
-    "by_validation_state": [
-      {
-        "state": "Valid",
-        "images": 3
-      },
-      {
-        "state": "Invalid",
-        "images": 1
-      }
-    ]
-  },
-  "rappler": {
-    "image_count_with_c2pa": 1,
-    "by_outcome": [
-      {
-        "outcome": "valid",
-        "images": 1
-      }
-    ],
-    "by_signer": [
       {
         "signer": "Adobe Inc.",
         "images": 1
@@ -254,11 +540,11 @@
     "by_validation_state": [
       {
         "state": "Valid",
-        "images": 1
+        "images": 3
       }
     ]
   },
-  "daily-news-tz": {
+  "asia-plus": {
     "image_count_with_c2pa": 1,
     "by_outcome": [
       {
@@ -279,70 +565,7 @@
       }
     ]
   },
-  "arzuw-news": {
-    "image_count_with_c2pa": 1,
-    "by_outcome": [
-      {
-        "outcome": "valid",
-        "images": 1
-      }
-    ],
-    "by_signer": [
-      {
-        "signer": "Automattic",
-        "images": 1
-      }
-    ],
-    "by_validation_state": [
-      {
-        "state": "Valid",
-        "images": 1
-      }
-    ]
-  },
-  "la-patilla": {
-    "image_count_with_c2pa": 2,
-    "by_outcome": [
-      {
-        "outcome": "valid",
-        "images": 2
-      }
-    ],
-    "by_signer": [
-      {
-        "signer": "OpenAI OpCo, LLC",
-        "images": 2
-      }
-    ],
-    "by_validation_state": [
-      {
-        "state": "Valid",
-        "images": 2
-      }
-    ]
-  },
-  "cyprus-mail": {
-    "image_count_with_c2pa": 1,
-    "by_outcome": [
-      {
-        "outcome": "valid",
-        "images": 1
-      }
-    ],
-    "by_signer": [
-      {
-        "signer": "OpenAI OpCo, LLC",
-        "images": 1
-      }
-    ],
-    "by_validation_state": [
-      {
-        "state": "Valid",
-        "images": 1
-      }
-    ]
-  },
-  "dca-gt": {
+  "ettoday": {
     "image_count_with_c2pa": 1,
     "by_outcome": [
       {
@@ -363,24 +586,24 @@
       }
     ]
   },
-  "die-republikein": {
-    "image_count_with_c2pa": 9,
+  "the-citizen-tz": {
+    "image_count_with_c2pa": 1,
     "by_outcome": [
       {
-        "outcome": "valid",
-        "images": 9
+        "outcome": "modified",
+        "images": 1
       }
     ],
     "by_signer": [
       {
-        "signer": "OpenAI OpCo, LLC",
-        "images": 9
+        "signer": "Google LLC",
+        "images": 1
       }
     ],
     "by_validation_state": [
       {
-        "state": "Valid",
-        "images": 9
+        "state": "Invalid",
+        "images": 1
       }
     ]
   }

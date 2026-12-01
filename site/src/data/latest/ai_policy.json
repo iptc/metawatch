@@ -1,50 +1,50 @@
 {
-  "n_sites": 547,
-  "n_images": 7333,
+  "n_sites": 735,
+  "n_images": 10443,
   "signals": [
     {
       "key": "robots-ai",
       "scope": "site",
       "label": "robots.txt \u2014 any AI bot blocked",
       "note": "Blocks at least one known AI/scraper UA",
-      "num": 264,
-      "denom": 547,
-      "pct": 48.3
+      "num": 319,
+      "denom": 735,
+      "pct": 43.4
     },
     {
       "key": "tdmrep",
       "scope": "site",
       "label": "/.well-known/tdmrep.json",
       "note": "TDM Reservation Protocol (EU DSM Art. 4)",
-      "num": 9,
-      "denom": 547,
-      "pct": 1.6
+      "num": 11,
+      "denom": 735,
+      "pct": 1.5
     },
     {
       "key": "tdmrep-meta",
       "scope": "site",
       "label": "TDMRep \u2014 per-page <meta>",
       "note": "<meta name=\"tdm-reservation\" content=\"1\"> on \u22651 article",
-      "num": 9,
-      "denom": 547,
-      "pct": 1.6
+      "num": 10,
+      "denom": 735,
+      "pct": 1.4
     },
     {
       "key": "rsl",
       "scope": "site",
       "label": "RSL \u2014 License: in robots.txt",
       "note": "Really Simple Licensing (rslstandard.org)",
-      "num": 2,
-      "denom": 547,
-      "pct": 0.4
+      "num": 4,
+      "denom": 735,
+      "pct": 0.5
     },
     {
       "key": "ai-txt",
       "scope": "site",
       "label": "/ai.txt",
       "note": "Spawning AI consent proposal",
-      "num": 3,
-      "denom": 547,
+      "num": 4,
+      "denom": 735,
       "pct": 0.5
     },
     {
@@ -52,18 +52,18 @@
       "scope": "site",
       "label": "robots.txt \u2014 Content-Signal",
       "note": "Cloudflare Content Signals (contentsignals.org)",
-      "num": 28,
-      "denom": 547,
-      "pct": 5.1
+      "num": 49,
+      "denom": 735,
+      "pct": 6.7
     },
     {
       "key": "trust-txt-dta",
       "scope": "site",
       "label": "trust.txt \u2014 datatrainingallowed=no",
       "note": "JournalList trust.txt opt-out directive",
-      "num": 3,
-      "denom": 547,
-      "pct": 0.5
+      "num": 2,
+      "denom": 735,
+      "pct": 0.3
     },
     {
       "key": "noai-meta",
@@ -71,26 +71,26 @@
       "label": "noai / noimageai meta robots",
       "note": "AI-specific tokens on X-Robots-Tag or <meta name=\"robots\">",
       "num": 3,
-      "denom": 547,
-      "pct": 0.5
+      "denom": 735,
+      "pct": 0.4
     },
     {
       "key": "noarchive-meta",
       "scope": "site",
       "label": "noarchive / nosnippet meta robots",
       "note": "Honoured as AI-opt-out by Bing/Copilot (noarchive) and Google (nosnippet)",
-      "num": 70,
-      "denom": 547,
-      "pct": 12.8
+      "num": 88,
+      "denom": 735,
+      "pct": 12.0
     },
     {
       "key": "iptc-datamining",
       "scope": "site",
       "label": "IPTC PLUS:DataMining",
       "note": "XMP-plus:DataMining on \u22651 sampled image",
-      "num": 14,
-      "denom": 547,
-      "pct": 2.6
+      "num": 24,
+      "denom": 735,
+      "pct": 3.3
     },
     {
       "key": "cawg-training-mining",
@@ -98,451 +98,451 @@
       "label": "CAWG Training and Data Mining Assertion",
       "note": "cawg.training-mining assertion in \u22651 sampled image's C2PA manifest",
       "num": 1,
-      "denom": 547,
-      "pct": 0.2
+      "denom": 735,
+      "pct": 0.1
     }
   ],
   "ai_bots": [
     {
       "ua": "CCBot",
       "operator": "Common Crawl",
-      "blocked": 222,
-      "total": 553,
-      "pct_blocked": 40.1
-    },
-    {
-      "ua": "Bytespider",
-      "operator": "ByteDance",
-      "blocked": 208,
-      "total": 553,
-      "pct_blocked": 37.6
+      "blocked": 269,
+      "total": 745,
+      "pct_blocked": 36.1
     },
     {
       "ua": "GPTBot",
       "operator": "OpenAI",
-      "blocked": 205,
-      "total": 553,
-      "pct_blocked": 37.1
+      "blocked": 247,
+      "total": 745,
+      "pct_blocked": 33.2
+    },
+    {
+      "ua": "Bytespider",
+      "operator": "ByteDance",
+      "blocked": 245,
+      "total": 745,
+      "pct_blocked": 32.9
     },
     {
       "ua": "ClaudeBot",
       "operator": "Anthropic",
-      "blocked": 202,
-      "total": 553,
-      "pct_blocked": 36.5
+      "blocked": 244,
+      "total": 745,
+      "pct_blocked": 32.8
     },
     {
       "ua": "anthropic-ai",
       "operator": "Anthropic",
-      "blocked": 185,
-      "total": 553,
-      "pct_blocked": 33.5
+      "blocked": 222,
+      "total": 745,
+      "pct_blocked": 29.8
     },
     {
       "ua": "omgilibot",
       "operator": "Webhose",
-      "blocked": 174,
-      "total": 553,
-      "pct_blocked": 31.5
-    },
-    {
-      "ua": "cohere-ai",
-      "operator": "Cohere",
-      "blocked": 172,
-      "total": 553,
-      "pct_blocked": 31.1
-    },
-    {
-      "ua": "Amazonbot",
-      "operator": "Amazon",
-      "blocked": 169,
-      "total": 553,
-      "pct_blocked": 30.6
-    },
-    {
-      "ua": "Diffbot",
-      "operator": "Diffbot",
-      "blocked": 168,
-      "total": 553,
-      "pct_blocked": 30.4
+      "blocked": 213,
+      "total": 745,
+      "pct_blocked": 28.6
     },
     {
       "ua": "Meta-ExternalAgent",
       "operator": "Meta",
-      "blocked": 167,
-      "total": 553,
-      "pct_blocked": 30.2
+      "blocked": 211,
+      "total": 745,
+      "pct_blocked": 28.3
     },
     {
-      "ua": "Claude-Web",
-      "operator": "Anthropic",
-      "blocked": 164,
-      "total": 553,
-      "pct_blocked": 29.7
+      "ua": "Amazonbot",
+      "operator": "Amazon",
+      "blocked": 205,
+      "total": 745,
+      "pct_blocked": 27.5
     },
     {
-      "ua": "Google-Extended",
-      "operator": "Google",
-      "blocked": 164,
-      "total": 553,
-      "pct_blocked": 29.7
+      "ua": "cohere-ai",
+      "operator": "Cohere",
+      "blocked": 204,
+      "total": 745,
+      "pct_blocked": 27.4
+    },
+    {
+      "ua": "Diffbot",
+      "operator": "Diffbot",
+      "blocked": 203,
+      "total": 745,
+      "pct_blocked": 27.2
     },
     {
       "ua": "Applebot-Extended",
       "operator": "Apple",
-      "blocked": 160,
-      "total": 553,
-      "pct_blocked": 28.9
+      "blocked": 198,
+      "total": 745,
+      "pct_blocked": 26.6
     },
     {
-      "ua": "PerplexityBot",
-      "operator": "Perplexity",
-      "blocked": 159,
-      "total": 553,
-      "pct_blocked": 28.8
+      "ua": "Claude-Web",
+      "operator": "Anthropic",
+      "blocked": 190,
+      "total": 745,
+      "pct_blocked": 25.5
     },
     {
       "ua": "omgili",
       "operator": "Webhose",
-      "blocked": 158,
-      "total": 553,
-      "pct_blocked": 28.6
+      "blocked": 190,
+      "total": 745,
+      "pct_blocked": 25.5
     },
     {
-      "ua": "ChatGPT-User",
-      "operator": "OpenAI",
-      "blocked": 134,
-      "total": 553,
-      "pct_blocked": 24.2
+      "ua": "Google-Extended",
+      "operator": "Google",
+      "blocked": 189,
+      "total": 745,
+      "pct_blocked": 25.4
     },
     {
-      "ua": "YouBot",
-      "operator": "You.com",
-      "blocked": 128,
-      "total": 553,
-      "pct_blocked": 23.1
+      "ua": "PerplexityBot",
+      "operator": "Perplexity",
+      "blocked": 168,
+      "total": 745,
+      "pct_blocked": 22.6
     },
     {
       "ua": "FacebookBot",
       "operator": "Meta",
-      "blocked": 126,
-      "total": 553,
-      "pct_blocked": 22.8
-    },
-    {
-      "ua": "Timpibot",
-      "operator": "Timpi",
-      "blocked": 111,
-      "total": 553,
+      "blocked": 150,
+      "total": 745,
       "pct_blocked": 20.1
     },
     {
-      "ua": "OAI-SearchBot",
+      "ua": "ChatGPT-User",
       "operator": "OpenAI",
-      "blocked": 108,
-      "total": 553,
-      "pct_blocked": 19.5
+      "blocked": 142,
+      "total": 745,
+      "pct_blocked": 19.1
+    },
+    {
+      "ua": "YouBot",
+      "operator": "You.com",
+      "blocked": 136,
+      "total": 745,
+      "pct_blocked": 18.3
     },
     {
       "ua": "magpie-crawler",
       "operator": "Brandwatch",
-      "blocked": 105,
-      "total": 553,
-      "pct_blocked": 19.0
+      "blocked": 128,
+      "total": 745,
+      "pct_blocked": 17.2
+    },
+    {
+      "ua": "Timpibot",
+      "operator": "Timpi",
+      "blocked": 124,
+      "total": 745,
+      "pct_blocked": 16.6
     },
     {
       "ua": "Meta-ExternalFetcher",
       "operator": "Meta",
-      "blocked": 105,
-      "total": 553,
-      "pct_blocked": 19.0
+      "blocked": 116,
+      "total": 745,
+      "pct_blocked": 15.6
     },
     {
-      "ua": "Claude-SearchBot",
-      "operator": "Anthropic",
-      "blocked": 101,
-      "total": 553,
-      "pct_blocked": 18.3
-    },
-    {
-      "ua": "Perplexity-User",
-      "operator": "Perplexity",
-      "blocked": 98,
-      "total": 553,
-      "pct_blocked": 17.7
-    },
-    {
-      "ua": "Claude-User",
-      "operator": "Anthropic",
-      "blocked": 96,
-      "total": 553,
-      "pct_blocked": 17.4
+      "ua": "OAI-SearchBot",
+      "operator": "OpenAI",
+      "blocked": 112,
+      "total": 745,
+      "pct_blocked": 15.0
     },
     {
       "ua": "ImagesiftBot",
       "operator": "ImageSift",
-      "blocked": 94,
-      "total": 553,
-      "pct_blocked": 17.0
+      "blocked": 107,
+      "total": 745,
+      "pct_blocked": 14.4
     },
     {
-      "ua": "Scrapy",
-      "operator": "Open-source scraper",
-      "blocked": 94,
-      "total": 553,
-      "pct_blocked": 17.0
-    },
-    {
-      "ua": "AI2Bot",
-      "operator": "AI2",
-      "blocked": 90,
-      "total": 553,
-      "pct_blocked": 16.3
-    },
-    {
-      "ua": "DuckAssistBot",
-      "operator": "DuckDuckGo",
-      "blocked": 90,
-      "total": 553,
-      "pct_blocked": 16.3
+      "ua": "Claude-SearchBot",
+      "operator": "Anthropic",
+      "blocked": 106,
+      "total": 745,
+      "pct_blocked": 14.2
     },
     {
       "ua": "cohere-training-data-crawler",
       "operator": "Cohere",
-      "blocked": 88,
-      "total": 553,
-      "pct_blocked": 15.9
+      "blocked": 105,
+      "total": 745,
+      "pct_blocked": 14.1
+    },
+    {
+      "ua": "AI2Bot",
+      "operator": "AI2",
+      "blocked": 104,
+      "total": 745,
+      "pct_blocked": 14.0
+    },
+    {
+      "ua": "Scrapy",
+      "operator": "Open-source scraper",
+      "blocked": 104,
+      "total": 745,
+      "pct_blocked": 14.0
+    },
+    {
+      "ua": "Claude-User",
+      "operator": "Anthropic",
+      "blocked": 102,
+      "total": 745,
+      "pct_blocked": 13.7
+    },
+    {
+      "ua": "Perplexity-User",
+      "operator": "Perplexity",
+      "blocked": 102,
+      "total": 745,
+      "pct_blocked": 13.7
     },
     {
       "ua": "AwarioRssBot",
       "operator": "Awario",
-      "blocked": 86,
-      "total": 553,
-      "pct_blocked": 15.6
-    },
-    {
-      "ua": "AwarioSmartBot",
-      "operator": "Awario",
-      "blocked": 86,
-      "total": 553,
-      "pct_blocked": 15.6
-    },
-    {
-      "ua": "TurnitinBot",
-      "operator": "Turnitin",
-      "blocked": 84,
-      "total": 553,
-      "pct_blocked": 15.2
+      "blocked": 101,
+      "total": 745,
+      "pct_blocked": 13.6
     },
     {
       "ua": "Google-CloudVertexBot",
       "operator": "Google",
-      "blocked": 81,
-      "total": 553,
-      "pct_blocked": 14.6
+      "blocked": 101,
+      "total": 745,
+      "pct_blocked": 13.6
     },
     {
-      "ua": "MistralAI-User",
-      "operator": "Mistral",
-      "blocked": 78,
-      "total": 553,
-      "pct_blocked": 14.1
+      "ua": "AwarioSmartBot",
+      "operator": "Awario",
+      "blocked": 100,
+      "total": 745,
+      "pct_blocked": 13.4
+    },
+    {
+      "ua": "DuckAssistBot",
+      "operator": "DuckDuckGo",
+      "blocked": 96,
+      "total": 745,
+      "pct_blocked": 12.9
     },
     {
       "ua": "PanguBot",
       "operator": "Huawei",
-      "blocked": 77,
-      "total": 553,
-      "pct_blocked": 13.9
+      "blocked": 93,
+      "total": 745,
+      "pct_blocked": 12.5
     },
     {
-      "ua": "DataForSeoBot",
-      "operator": "DataForSEO",
-      "blocked": 75,
-      "total": 553,
-      "pct_blocked": 13.6
+      "ua": "TurnitinBot",
+      "operator": "Turnitin",
+      "blocked": 92,
+      "total": 745,
+      "pct_blocked": 12.3
     },
     {
-      "ua": "DeepSeekBot",
-      "operator": "DeepSeek",
-      "blocked": 71,
-      "total": 553,
-      "pct_blocked": 12.8
+      "ua": "MistralAI-User",
+      "operator": "Mistral",
+      "blocked": 82,
+      "total": 745,
+      "pct_blocked": 11.0
     },
     {
       "ua": "FriendlyCrawler",
       "operator": "Webis",
-      "blocked": 71,
-      "total": 553,
-      "pct_blocked": 12.8
+      "blocked": 81,
+      "total": 745,
+      "pct_blocked": 10.9
+    },
+    {
+      "ua": "DataForSeoBot",
+      "operator": "DataForSEO",
+      "blocked": 78,
+      "total": 745,
+      "pct_blocked": 10.5
+    },
+    {
+      "ua": "DeepSeekBot",
+      "operator": "DeepSeek",
+      "blocked": 77,
+      "total": 745,
+      "pct_blocked": 10.3
     },
     {
       "ua": "img2dataset",
       "operator": "Open-source scraper",
-      "blocked": 66,
-      "total": 553,
-      "pct_blocked": 11.9
-    },
-    {
-      "ua": "NewsNow",
-      "operator": "NewsNow",
-      "blocked": 61,
-      "total": 553,
-      "pct_blocked": 11.0
-    },
-    {
-      "ua": "ia_archiver",
-      "operator": "Internet Archive",
-      "blocked": 60,
-      "total": 553,
-      "pct_blocked": 10.8
-    },
-    {
-      "ua": "archive.org_bot",
-      "operator": "Internet Archive",
-      "blocked": 57,
-      "total": 553,
-      "pct_blocked": 10.3
+      "blocked": 75,
+      "total": 745,
+      "pct_blocked": 10.1
     },
     {
       "ua": "BLEXBot",
       "operator": "WebMeUp",
-      "blocked": 56,
-      "total": 553,
-      "pct_blocked": 10.1
+      "blocked": 68,
+      "total": 745,
+      "pct_blocked": 9.1
     },
     {
       "ua": "GoogleOther",
       "operator": "Google",
-      "blocked": 46,
-      "total": 553,
-      "pct_blocked": 8.3
+      "blocked": 66,
+      "total": 745,
+      "pct_blocked": 8.9
+    },
+    {
+      "ua": "ia_archiver",
+      "operator": "Internet Archive",
+      "blocked": 66,
+      "total": 745,
+      "pct_blocked": 8.9
+    },
+    {
+      "ua": "NewsNow",
+      "operator": "NewsNow",
+      "blocked": 64,
+      "total": 745,
+      "pct_blocked": 8.6
+    },
+    {
+      "ua": "archive.org_bot",
+      "operator": "Internet Archive",
+      "blocked": 60,
+      "total": 745,
+      "pct_blocked": 8.1
     },
     {
       "ua": "peer39_crawler",
       "operator": "Peer39",
-      "blocked": 44,
-      "total": 553,
-      "pct_blocked": 8.0
-    },
-    {
-      "ua": "SeekrBot",
-      "operator": "Seekr",
-      "blocked": 44,
-      "total": 553,
-      "pct_blocked": 8.0
+      "blocked": 50,
+      "total": 745,
+      "pct_blocked": 6.7
     },
     {
       "ua": "news-please",
       "operator": "news-please (open-source)",
-      "blocked": 43,
-      "total": 553,
-      "pct_blocked": 7.8
+      "blocked": 49,
+      "total": 745,
+      "pct_blocked": 6.6
     },
     {
-      "ua": "Gemini-Deep-Research",
-      "operator": "Google",
-      "blocked": 41,
-      "total": 553,
-      "pct_blocked": 7.4
-    },
-    {
-      "ua": "quillbot.com",
-      "operator": "QuillBot",
-      "blocked": 39,
-      "total": 553,
-      "pct_blocked": 7.1
+      "ua": "SeekrBot",
+      "operator": "Seekr",
+      "blocked": 49,
+      "total": 745,
+      "pct_blocked": 6.6
     },
     {
       "ua": "Poseidon Research Crawler",
       "operator": "Poseidon Research",
-      "blocked": 37,
-      "total": 553,
-      "pct_blocked": 6.7
+      "blocked": 43,
+      "total": 745,
+      "pct_blocked": 5.8
     },
     {
-      "ua": "Quora-Bot",
-      "operator": "Quora",
-      "blocked": 37,
-      "total": 553,
-      "pct_blocked": 6.7
+      "ua": "quillbot.com",
+      "operator": "QuillBot",
+      "blocked": 43,
+      "total": 745,
+      "pct_blocked": 5.8
     },
     {
-      "ua": "EchoboxBot",
-      "operator": "Echobox",
-      "blocked": 36,
-      "total": 553,
-      "pct_blocked": 6.5
+      "ua": "Gemini-Deep-Research",
+      "operator": "Google",
+      "blocked": 42,
+      "total": 745,
+      "pct_blocked": 5.6
     },
     {
       "ua": "MyCentralAIScraperBot",
       "operator": "MyCentral",
-      "blocked": 36,
-      "total": 553,
-      "pct_blocked": 6.5
+      "blocked": 41,
+      "total": 745,
+      "pct_blocked": 5.5
+    },
+    {
+      "ua": "Quora-Bot",
+      "operator": "Quora",
+      "blocked": 40,
+      "total": 745,
+      "pct_blocked": 5.4
+    },
+    {
+      "ua": "EchoboxBot",
+      "operator": "Echobox",
+      "blocked": 38,
+      "total": 745,
+      "pct_blocked": 5.1
     },
     {
       "ua": "Grok",
       "operator": "xAI",
-      "blocked": 35,
-      "total": 553,
-      "pct_blocked": 6.3
+      "blocked": 38,
+      "total": 745,
+      "pct_blocked": 5.1
     },
     {
       "ua": "TaraGroup Intelligent Bot",
       "operator": "TaraGroup",
-      "blocked": 32,
-      "total": 553,
-      "pct_blocked": 5.8
+      "blocked": 36,
+      "total": 745,
+      "pct_blocked": 4.8
     },
     {
       "ua": "AliyunSecBot",
       "operator": "Alibaba Cloud",
-      "blocked": 29,
-      "total": 553,
-      "pct_blocked": 5.2
+      "blocked": 32,
+      "total": 745,
+      "pct_blocked": 4.3
     },
     {
       "ua": "AudigentAdBot",
       "operator": "Audigent",
-      "blocked": 28,
-      "total": 553,
-      "pct_blocked": 5.1
+      "blocked": 32,
+      "total": 745,
+      "pct_blocked": 4.3
     },
     {
       "ua": "SeznamHomepageCrawler",
       "operator": "Seznam",
-      "blocked": 28,
-      "total": 553,
-      "pct_blocked": 5.1
+      "blocked": 31,
+      "total": 745,
+      "pct_blocked": 4.2
     },
     {
       "ua": "ViennaTinyBot",
       "operator": "Vienna Tiny",
-      "blocked": 28,
-      "total": 553,
-      "pct_blocked": 5.1
+      "blocked": 30,
+      "total": 745,
+      "pct_blocked": 4.0
     },
     {
       "ua": "Jetslide",
       "operator": "Jetslide",
-      "blocked": 26,
-      "total": 553,
-      "pct_blocked": 4.7
+      "blocked": 28,
+      "total": 745,
+      "pct_blocked": 3.8
     },
     {
       "ua": "Feedfetcher-Google",
       "operator": "Google",
       "blocked": 18,
-      "total": 553,
-      "pct_blocked": 3.3
+      "total": 745,
+      "pct_blocked": 2.4
     },
     {
       "ua": "bingbot",
       "operator": "Microsoft",
       "blocked": 8,
-      "total": 553,
-      "pct_blocked": 1.4
+      "total": 745,
+      "pct_blocked": 1.1
     }
   ],
   "block_buckets": [
@@ -550,73 +550,73 @@
       "range": "0 (no AI blocks)",
       "lo": 0,
       "hi": 0,
-      "count": 289,
-      "pct": 52.3
+      "count": 426,
+      "pct": 57.2
     },
     {
       "range": "1\u20135",
       "lo": 1,
       "hi": 5,
-      "count": 39,
-      "pct": 7.1
+      "count": 52,
+      "pct": 7.0
     },
     {
       "range": "6\u201310",
       "lo": 6,
       "hi": 10,
-      "count": 32,
-      "pct": 5.8
+      "count": 40,
+      "pct": 5.4
     },
     {
       "range": "11\u201320",
       "lo": 11,
       "hi": 20,
-      "count": 64,
-      "pct": 11.6
+      "count": 87,
+      "pct": 11.7
     },
     {
-      "range": "21\u2013553",
+      "range": "21\u2013745",
       "lo": 21,
-      "hi": 553,
-      "count": 129,
-      "pct": 23.3
+      "hi": 745,
+      "count": 140,
+      "pct": 18.8
     }
   ],
   "convergence": [
     {
       "a": "blocks GPTBot",
       "b": "blocks ClaudeBot",
-      "a_count": 205,
-      "both": 176,
-      "pct": 85.9
+      "a_count": 247,
+      "both": 214,
+      "pct": 86.6
     },
     {
       "a": "blocks GPTBot",
       "b": "has tdmrep.json",
-      "a_count": 205,
+      "a_count": 247,
       "both": 8,
-      "pct": 3.9
+      "pct": 3.2
     },
     {
       "a": "has tdmrep.json",
       "b": "blocks \u22651 AI UA",
-      "a_count": 9,
-      "both": 8,
-      "pct": 88.9
+      "a_count": 11,
+      "both": 10,
+      "pct": 90.9
     },
     {
       "a": "has ai.txt",
       "b": "has tdmrep.json",
-      "a_count": 3,
+      "a_count": 4,
       "both": 0,
       "pct": 0.0
     },
     {
       "a": "has RSL License",
       "b": "blocks \u22651 AI UA",
-      "a_count": 2,
+      "a_count": 4,
       "both": 2,
-      "pct": 100.0
+      "pct": 50.0
     }
   ],
   "by_signal": {
@@ -831,6 +831,75 @@
         ]
       },
       {
+        "site_id": "ouest-france",
+        "site_name": "Ouest-France",
+        "country": "FR",
+        "blocked_count": 61,
+        "blocked_uas": [
+          "AI2Bot",
+          "AliyunSecBot",
+          "Amazonbot",
+          "Applebot-Extended",
+          "AudigentAdBot",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "BLEXBot",
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "Claude-SearchBot",
+          "Claude-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "DataForSeoBot",
+          "DeepSeekBot",
+          "Diffbot",
+          "DuckAssistBot",
+          "EchoboxBot",
+          "FacebookBot",
+          "Feedfetcher-Google",
+          "FriendlyCrawler",
+          "GPTBot",
+          "Gemini-Deep-Research",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "Grok",
+          "ImagesiftBot",
+          "Jetslide",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "MistralAI-User",
+          "MyCentralAIScraperBot",
+          "NewsNow",
+          "OAI-SearchBot",
+          "PanguBot",
+          "Perplexity-User",
+          "PerplexityBot",
+          "Poseidon Research Crawler",
+          "Quora-Bot",
+          "Scrapy",
+          "SeekrBot",
+          "SeznamHomepageCrawler",
+          "TaraGroup Intelligent Bot",
+          "Timpibot",
+          "TurnitinBot",
+          "ViennaTinyBot",
+          "YouBot",
+          "anthropic-ai",
+          "archive.org_bot",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "ia_archiver",
+          "img2dataset",
+          "magpie-crawler",
+          "news-please",
+          "omgili",
+          "omgilibot",
+          "peer39_crawler",
+          "quillbot.com"
+        ]
+      },
+      {
         "site_id": "the-namibian",
         "site_name": "The Namibian",
         "country": "NA",
@@ -900,344 +969,8 @@
         ]
       },
       {
-        "site_id": "ouest-france",
-        "site_name": "Ouest-France",
-        "country": "FR",
-        "blocked_count": 60,
-        "blocked_uas": [
-          "AI2Bot",
-          "AliyunSecBot",
-          "Amazonbot",
-          "Applebot-Extended",
-          "AudigentAdBot",
-          "AwarioRssBot",
-          "AwarioSmartBot",
-          "BLEXBot",
-          "Bytespider",
-          "CCBot",
-          "ChatGPT-User",
-          "Claude-SearchBot",
-          "Claude-User",
-          "Claude-Web",
-          "ClaudeBot",
-          "DataForSeoBot",
-          "DeepSeekBot",
-          "Diffbot",
-          "DuckAssistBot",
-          "EchoboxBot",
-          "Feedfetcher-Google",
-          "FriendlyCrawler",
-          "GPTBot",
-          "Gemini-Deep-Research",
-          "Google-CloudVertexBot",
-          "Google-Extended",
-          "Grok",
-          "ImagesiftBot",
-          "Jetslide",
-          "Meta-ExternalAgent",
-          "Meta-ExternalFetcher",
-          "MistralAI-User",
-          "MyCentralAIScraperBot",
-          "NewsNow",
-          "OAI-SearchBot",
-          "PanguBot",
-          "Perplexity-User",
-          "PerplexityBot",
-          "Poseidon Research Crawler",
-          "Quora-Bot",
-          "Scrapy",
-          "SeekrBot",
-          "SeznamHomepageCrawler",
-          "TaraGroup Intelligent Bot",
-          "Timpibot",
-          "TurnitinBot",
-          "ViennaTinyBot",
-          "YouBot",
-          "anthropic-ai",
-          "archive.org_bot",
-          "cohere-ai",
-          "cohere-training-data-crawler",
-          "ia_archiver",
-          "img2dataset",
-          "magpie-crawler",
-          "news-please",
-          "omgili",
-          "omgilibot",
-          "peer39_crawler",
-          "quillbot.com"
-        ]
-      },
-      {
         "site_id": "adelaide-advertiser",
         "site_name": "Adelaide Advertiser",
-        "country": "AU",
-        "blocked_count": 59,
-        "blocked_uas": [
-          "AI2Bot",
-          "AliyunSecBot",
-          "Amazonbot",
-          "AudigentAdBot",
-          "AwarioRssBot",
-          "AwarioSmartBot",
-          "BLEXBot",
-          "Bytespider",
-          "CCBot",
-          "ChatGPT-User",
-          "Claude-SearchBot",
-          "Claude-User",
-          "Claude-Web",
-          "ClaudeBot",
-          "DataForSeoBot",
-          "DeepSeekBot",
-          "Diffbot",
-          "DuckAssistBot",
-          "EchoboxBot",
-          "FacebookBot",
-          "Feedfetcher-Google",
-          "FriendlyCrawler",
-          "GPTBot",
-          "Gemini-Deep-Research",
-          "Google-Extended",
-          "Grok",
-          "ImagesiftBot",
-          "Jetslide",
-          "Meta-ExternalAgent",
-          "Meta-ExternalFetcher",
-          "MistralAI-User",
-          "MyCentralAIScraperBot",
-          "NewsNow",
-          "OAI-SearchBot",
-          "PanguBot",
-          "Perplexity-User",
-          "PerplexityBot",
-          "Poseidon Research Crawler",
-          "Quora-Bot",
-          "Scrapy",
-          "SeekrBot",
-          "SeznamHomepageCrawler",
-          "TaraGroup Intelligent Bot",
-          "Timpibot",
-          "TurnitinBot",
-          "ViennaTinyBot",
-          "YouBot",
-          "anthropic-ai",
-          "archive.org_bot",
-          "cohere-ai",
-          "cohere-training-data-crawler",
-          "ia_archiver",
-          "img2dataset",
-          "magpie-crawler",
-          "news-please",
-          "omgili",
-          "omgilibot",
-          "peer39_crawler",
-          "quillbot.com"
-        ]
-      },
-      {
-        "site_id": "courier-mail",
-        "site_name": "Courier-Mail",
-        "country": "AU",
-        "blocked_count": 59,
-        "blocked_uas": [
-          "AI2Bot",
-          "AliyunSecBot",
-          "Amazonbot",
-          "AudigentAdBot",
-          "AwarioRssBot",
-          "AwarioSmartBot",
-          "BLEXBot",
-          "Bytespider",
-          "CCBot",
-          "ChatGPT-User",
-          "Claude-SearchBot",
-          "Claude-User",
-          "Claude-Web",
-          "ClaudeBot",
-          "DataForSeoBot",
-          "DeepSeekBot",
-          "Diffbot",
-          "DuckAssistBot",
-          "EchoboxBot",
-          "FacebookBot",
-          "Feedfetcher-Google",
-          "FriendlyCrawler",
-          "GPTBot",
-          "Gemini-Deep-Research",
-          "Google-Extended",
-          "Grok",
-          "ImagesiftBot",
-          "Jetslide",
-          "Meta-ExternalAgent",
-          "Meta-ExternalFetcher",
-          "MistralAI-User",
-          "MyCentralAIScraperBot",
-          "NewsNow",
-          "OAI-SearchBot",
-          "PanguBot",
-          "Perplexity-User",
-          "PerplexityBot",
-          "Poseidon Research Crawler",
-          "Quora-Bot",
-          "Scrapy",
-          "SeekrBot",
-          "SeznamHomepageCrawler",
-          "TaraGroup Intelligent Bot",
-          "Timpibot",
-          "TurnitinBot",
-          "ViennaTinyBot",
-          "YouBot",
-          "anthropic-ai",
-          "archive.org_bot",
-          "cohere-ai",
-          "cohere-training-data-crawler",
-          "ia_archiver",
-          "img2dataset",
-          "magpie-crawler",
-          "news-please",
-          "omgili",
-          "omgilibot",
-          "peer39_crawler",
-          "quillbot.com"
-        ]
-      },
-      {
-        "site_id": "daily-telegraph",
-        "site_name": "Daily Telegraph",
-        "country": "AU",
-        "blocked_count": 59,
-        "blocked_uas": [
-          "AI2Bot",
-          "AliyunSecBot",
-          "Amazonbot",
-          "AudigentAdBot",
-          "AwarioRssBot",
-          "AwarioSmartBot",
-          "BLEXBot",
-          "Bytespider",
-          "CCBot",
-          "ChatGPT-User",
-          "Claude-SearchBot",
-          "Claude-User",
-          "Claude-Web",
-          "ClaudeBot",
-          "DataForSeoBot",
-          "DeepSeekBot",
-          "Diffbot",
-          "DuckAssistBot",
-          "EchoboxBot",
-          "FacebookBot",
-          "Feedfetcher-Google",
-          "FriendlyCrawler",
-          "GPTBot",
-          "Gemini-Deep-Research",
-          "Google-Extended",
-          "Grok",
-          "ImagesiftBot",
-          "Jetslide",
-          "Meta-ExternalAgent",
-          "Meta-ExternalFetcher",
-          "MistralAI-User",
-          "MyCentralAIScraperBot",
-          "NewsNow",
-          "OAI-SearchBot",
-          "PanguBot",
-          "Perplexity-User",
-          "PerplexityBot",
-          "Poseidon Research Crawler",
-          "Quora-Bot",
-          "Scrapy",
-          "SeekrBot",
-          "SeznamHomepageCrawler",
-          "TaraGroup Intelligent Bot",
-          "Timpibot",
-          "TurnitinBot",
-          "ViennaTinyBot",
-          "YouBot",
-          "anthropic-ai",
-          "archive.org_bot",
-          "cohere-ai",
-          "cohere-training-data-crawler",
-          "ia_archiver",
-          "img2dataset",
-          "magpie-crawler",
-          "news-please",
-          "omgili",
-          "omgilibot",
-          "peer39_crawler",
-          "quillbot.com"
-        ]
-      },
-      {
-        "site_id": "herald-sun",
-        "site_name": "Herald Sun",
-        "country": "AU",
-        "blocked_count": 59,
-        "blocked_uas": [
-          "AI2Bot",
-          "AliyunSecBot",
-          "Amazonbot",
-          "AudigentAdBot",
-          "AwarioRssBot",
-          "AwarioSmartBot",
-          "BLEXBot",
-          "Bytespider",
-          "CCBot",
-          "ChatGPT-User",
-          "Claude-SearchBot",
-          "Claude-User",
-          "Claude-Web",
-          "ClaudeBot",
-          "DataForSeoBot",
-          "DeepSeekBot",
-          "Diffbot",
-          "DuckAssistBot",
-          "EchoboxBot",
-          "FacebookBot",
-          "Feedfetcher-Google",
-          "FriendlyCrawler",
-          "GPTBot",
-          "Gemini-Deep-Research",
-          "Google-Extended",
-          "Grok",
-          "ImagesiftBot",
-          "Jetslide",
-          "Meta-ExternalAgent",
-          "Meta-ExternalFetcher",
-          "MistralAI-User",
-          "MyCentralAIScraperBot",
-          "NewsNow",
-          "OAI-SearchBot",
-          "PanguBot",
-          "Perplexity-User",
-          "PerplexityBot",
-          "Poseidon Research Crawler",
-          "Quora-Bot",
-          "Scrapy",
-          "SeekrBot",
-          "SeznamHomepageCrawler",
-          "TaraGroup Intelligent Bot",
-          "Timpibot",
-          "TurnitinBot",
-          "ViennaTinyBot",
-          "YouBot",
-          "anthropic-ai",
-          "archive.org_bot",
-          "cohere-ai",
-          "cohere-training-data-crawler",
-          "ia_archiver",
-          "img2dataset",
-          "magpie-crawler",
-          "news-please",
-          "omgili",
-          "omgilibot",
-          "peer39_crawler",
-          "quillbot.com"
-        ]
-      },
-      {
-        "site_id": "news-com-au",
-        "site_name": "news.com.au",
         "country": "AU",
         "blocked_count": 59,
         "blocked_uas": [
@@ -1373,11 +1106,12 @@
         "site_id": "globe-and-mail",
         "site_name": "The Globe and Mail",
         "country": "CA",
-        "blocked_count": 58,
+        "blocked_count": 59,
         "blocked_uas": [
           "AI2Bot",
           "AliyunSecBot",
           "Amazonbot",
+          "Applebot-Extended",
           "AudigentAdBot",
           "AwarioRssBot",
           "AwarioSmartBot",
@@ -1566,6 +1300,134 @@
         ]
       },
       {
+        "site_id": "courier-mail",
+        "site_name": "Courier-Mail",
+        "country": "AU",
+        "blocked_count": 56,
+        "blocked_uas": [
+          "AI2Bot",
+          "AliyunSecBot",
+          "Amazonbot",
+          "AudigentAdBot",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "BLEXBot",
+          "Bytespider",
+          "CCBot",
+          "Claude-SearchBot",
+          "Claude-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "DataForSeoBot",
+          "DeepSeekBot",
+          "Diffbot",
+          "DuckAssistBot",
+          "EchoboxBot",
+          "FacebookBot",
+          "Feedfetcher-Google",
+          "FriendlyCrawler",
+          "Gemini-Deep-Research",
+          "Google-Extended",
+          "Grok",
+          "ImagesiftBot",
+          "Jetslide",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "MistralAI-User",
+          "MyCentralAIScraperBot",
+          "NewsNow",
+          "PanguBot",
+          "Perplexity-User",
+          "PerplexityBot",
+          "Poseidon Research Crawler",
+          "Quora-Bot",
+          "Scrapy",
+          "SeekrBot",
+          "SeznamHomepageCrawler",
+          "TaraGroup Intelligent Bot",
+          "Timpibot",
+          "TurnitinBot",
+          "ViennaTinyBot",
+          "YouBot",
+          "anthropic-ai",
+          "archive.org_bot",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "ia_archiver",
+          "img2dataset",
+          "magpie-crawler",
+          "news-please",
+          "omgili",
+          "omgilibot",
+          "peer39_crawler",
+          "quillbot.com"
+        ]
+      },
+      {
+        "site_id": "daily-telegraph",
+        "site_name": "Daily Telegraph",
+        "country": "AU",
+        "blocked_count": 56,
+        "blocked_uas": [
+          "AI2Bot",
+          "AliyunSecBot",
+          "Amazonbot",
+          "AudigentAdBot",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "BLEXBot",
+          "Bytespider",
+          "CCBot",
+          "Claude-SearchBot",
+          "Claude-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "DataForSeoBot",
+          "DeepSeekBot",
+          "Diffbot",
+          "DuckAssistBot",
+          "EchoboxBot",
+          "FacebookBot",
+          "Feedfetcher-Google",
+          "FriendlyCrawler",
+          "Gemini-Deep-Research",
+          "Google-Extended",
+          "Grok",
+          "ImagesiftBot",
+          "Jetslide",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "MistralAI-User",
+          "MyCentralAIScraperBot",
+          "NewsNow",
+          "PanguBot",
+          "Perplexity-User",
+          "PerplexityBot",
+          "Poseidon Research Crawler",
+          "Quora-Bot",
+          "Scrapy",
+          "SeekrBot",
+          "SeznamHomepageCrawler",
+          "TaraGroup Intelligent Bot",
+          "Timpibot",
+          "TurnitinBot",
+          "ViennaTinyBot",
+          "YouBot",
+          "anthropic-ai",
+          "archive.org_bot",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "ia_archiver",
+          "img2dataset",
+          "magpie-crawler",
+          "news-please",
+          "omgili",
+          "omgilibot",
+          "peer39_crawler",
+          "quillbot.com"
+        ]
+      },
+      {
         "site_id": "diario",
         "site_name": "Diario",
         "country": "MX",
@@ -1620,6 +1482,134 @@
           "archive.org_bot",
           "cohere-ai",
           "cohere-training-data-crawler",
+          "img2dataset",
+          "magpie-crawler",
+          "news-please",
+          "omgili",
+          "omgilibot",
+          "peer39_crawler",
+          "quillbot.com"
+        ]
+      },
+      {
+        "site_id": "herald-sun",
+        "site_name": "Herald Sun",
+        "country": "AU",
+        "blocked_count": 56,
+        "blocked_uas": [
+          "AI2Bot",
+          "AliyunSecBot",
+          "Amazonbot",
+          "AudigentAdBot",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "BLEXBot",
+          "Bytespider",
+          "CCBot",
+          "Claude-SearchBot",
+          "Claude-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "DataForSeoBot",
+          "DeepSeekBot",
+          "Diffbot",
+          "DuckAssistBot",
+          "EchoboxBot",
+          "FacebookBot",
+          "Feedfetcher-Google",
+          "FriendlyCrawler",
+          "Gemini-Deep-Research",
+          "Google-Extended",
+          "Grok",
+          "ImagesiftBot",
+          "Jetslide",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "MistralAI-User",
+          "MyCentralAIScraperBot",
+          "NewsNow",
+          "PanguBot",
+          "Perplexity-User",
+          "PerplexityBot",
+          "Poseidon Research Crawler",
+          "Quora-Bot",
+          "Scrapy",
+          "SeekrBot",
+          "SeznamHomepageCrawler",
+          "TaraGroup Intelligent Bot",
+          "Timpibot",
+          "TurnitinBot",
+          "ViennaTinyBot",
+          "YouBot",
+          "anthropic-ai",
+          "archive.org_bot",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "ia_archiver",
+          "img2dataset",
+          "magpie-crawler",
+          "news-please",
+          "omgili",
+          "omgilibot",
+          "peer39_crawler",
+          "quillbot.com"
+        ]
+      },
+      {
+        "site_id": "news-com-au",
+        "site_name": "news.com.au",
+        "country": "AU",
+        "blocked_count": 56,
+        "blocked_uas": [
+          "AI2Bot",
+          "AliyunSecBot",
+          "Amazonbot",
+          "AudigentAdBot",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "BLEXBot",
+          "Bytespider",
+          "CCBot",
+          "Claude-SearchBot",
+          "Claude-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "DataForSeoBot",
+          "DeepSeekBot",
+          "Diffbot",
+          "DuckAssistBot",
+          "EchoboxBot",
+          "FacebookBot",
+          "Feedfetcher-Google",
+          "FriendlyCrawler",
+          "Gemini-Deep-Research",
+          "Google-Extended",
+          "Grok",
+          "ImagesiftBot",
+          "Jetslide",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "MistralAI-User",
+          "MyCentralAIScraperBot",
+          "NewsNow",
+          "PanguBot",
+          "Perplexity-User",
+          "PerplexityBot",
+          "Poseidon Research Crawler",
+          "Quora-Bot",
+          "Scrapy",
+          "SeekrBot",
+          "SeznamHomepageCrawler",
+          "TaraGroup Intelligent Bot",
+          "Timpibot",
+          "TurnitinBot",
+          "ViennaTinyBot",
+          "YouBot",
+          "anthropic-ai",
+          "archive.org_bot",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "ia_archiver",
           "img2dataset",
           "magpie-crawler",
           "news-please",
@@ -1883,6 +1873,68 @@
         ]
       },
       {
+        "site_id": "kompas",
+        "site_name": "Kompas.com",
+        "country": "ID",
+        "blocked_count": 54,
+        "blocked_uas": [
+          "AI2Bot",
+          "AliyunSecBot",
+          "Amazonbot",
+          "Applebot-Extended",
+          "AudigentAdBot",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "BLEXBot",
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "Claude-SearchBot",
+          "Claude-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "DataForSeoBot",
+          "DeepSeekBot",
+          "Diffbot",
+          "DuckAssistBot",
+          "EchoboxBot",
+          "FacebookBot",
+          "FriendlyCrawler",
+          "GPTBot",
+          "ImagesiftBot",
+          "Jetslide",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "MistralAI-User",
+          "MyCentralAIScraperBot",
+          "NewsNow",
+          "OAI-SearchBot",
+          "PanguBot",
+          "Perplexity-User",
+          "PerplexityBot",
+          "Poseidon Research Crawler",
+          "Quora-Bot",
+          "Scrapy",
+          "SeekrBot",
+          "SeznamHomepageCrawler",
+          "TaraGroup Intelligent Bot",
+          "Timpibot",
+          "TurnitinBot",
+          "ViennaTinyBot",
+          "YouBot",
+          "anthropic-ai",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "img2dataset",
+          "magpie-crawler",
+          "news-please",
+          "omgili",
+          "omgilibot",
+          "peer39_crawler",
+          "quillbot.com"
+        ]
+      },
+      {
         "site_id": "usa-today",
         "site_name": "USA Today",
         "country": "US",
@@ -1945,6 +1997,66 @@
         ]
       },
       {
+        "site_id": "die-zeit",
+        "site_name": "Die Zeit",
+        "country": "DE",
+        "blocked_count": 52,
+        "blocked_uas": [
+          "AI2Bot",
+          "AliyunSecBot",
+          "Amazonbot",
+          "AudigentAdBot",
+          "BLEXBot",
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "Claude-SearchBot",
+          "Claude-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "DataForSeoBot",
+          "DeepSeekBot",
+          "Diffbot",
+          "DuckAssistBot",
+          "EchoboxBot",
+          "FacebookBot",
+          "FriendlyCrawler",
+          "GPTBot",
+          "Gemini-Deep-Research",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "Grok",
+          "ImagesiftBot",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "MistralAI-User",
+          "MyCentralAIScraperBot",
+          "OAI-SearchBot",
+          "PanguBot",
+          "Perplexity-User",
+          "PerplexityBot",
+          "Poseidon Research Crawler",
+          "Quora-Bot",
+          "Scrapy",
+          "SeekrBot",
+          "TaraGroup Intelligent Bot",
+          "Timpibot",
+          "TurnitinBot",
+          "YouBot",
+          "anthropic-ai",
+          "archive.org_bot",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "ia_archiver",
+          "img2dataset",
+          "magpie-crawler",
+          "news-please",
+          "omgili",
+          "omgilibot",
+          "quillbot.com"
+        ]
+      },
+      {
         "site_id": "folha-de-s-paulo",
         "site_name": "Folha de S.Paulo",
         "country": "BR",
@@ -1996,64 +2108,6 @@
           "cohere-ai",
           "cohere-training-data-crawler",
           "img2dataset",
-          "magpie-crawler",
-          "news-please",
-          "omgili",
-          "omgilibot",
-          "peer39_crawler",
-          "quillbot.com"
-        ]
-      },
-      {
-        "site_id": "la-tercera",
-        "site_name": "La Tercera",
-        "country": "CL",
-        "blocked_count": 50,
-        "blocked_uas": [
-          "AliyunSecBot",
-          "Applebot-Extended",
-          "AudigentAdBot",
-          "AwarioRssBot",
-          "AwarioSmartBot",
-          "BLEXBot",
-          "Bytespider",
-          "CCBot",
-          "ChatGPT-User",
-          "Claude-SearchBot",
-          "Claude-User",
-          "Claude-Web",
-          "ClaudeBot",
-          "DataForSeoBot",
-          "Diffbot",
-          "DuckAssistBot",
-          "EchoboxBot",
-          "FacebookBot",
-          "FriendlyCrawler",
-          "GPTBot",
-          "Google-CloudVertexBot",
-          "Google-Extended",
-          "ImagesiftBot",
-          "Jetslide",
-          "Meta-ExternalAgent",
-          "Meta-ExternalFetcher",
-          "MyCentralAIScraperBot",
-          "NewsNow",
-          "OAI-SearchBot",
-          "Perplexity-User",
-          "PerplexityBot",
-          "Poseidon Research Crawler",
-          "Quora-Bot",
-          "Scrapy",
-          "SeekrBot",
-          "SeznamHomepageCrawler",
-          "TaraGroup Intelligent Bot",
-          "Timpibot",
-          "TurnitinBot",
-          "ViennaTinyBot",
-          "YouBot",
-          "anthropic-ai",
-          "archive.org_bot",
-          "cohere-ai",
           "magpie-crawler",
           "news-please",
           "omgili",
@@ -2346,6 +2400,61 @@
         ]
       },
       {
+        "site_id": "city-am",
+        "site_name": "City AM",
+        "country": "GB",
+        "blocked_count": 47,
+        "blocked_uas": [
+          "AI2Bot",
+          "AliyunSecBot",
+          "Amazonbot",
+          "AudigentAdBot",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "BLEXBot",
+          "CCBot",
+          "Claude-Web",
+          "ClaudeBot",
+          "DeepSeekBot",
+          "Diffbot",
+          "FacebookBot",
+          "FriendlyCrawler",
+          "GPTBot",
+          "Gemini-Deep-Research",
+          "Google-CloudVertexBot",
+          "Grok",
+          "ImagesiftBot",
+          "Jetslide",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "MistralAI-User",
+          "MyCentralAIScraperBot",
+          "NewsNow",
+          "PanguBot",
+          "Poseidon Research Crawler",
+          "Quora-Bot",
+          "Scrapy",
+          "SeekrBot",
+          "SeznamHomepageCrawler",
+          "TaraGroup Intelligent Bot",
+          "Timpibot",
+          "TurnitinBot",
+          "ViennaTinyBot",
+          "YouBot",
+          "anthropic-ai",
+          "archive.org_bot",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "ia_archiver",
+          "img2dataset",
+          "magpie-crawler",
+          "news-please",
+          "omgili",
+          "omgilibot",
+          "quillbot.com"
+        ]
+      },
+      {
         "site_id": "haaretz",
         "site_name": "Haaretz",
         "country": "IL",
@@ -2400,16 +2509,14 @@
         ]
       },
       {
-        "site_id": "dagens-nyheter",
-        "site_name": "Dagens Nyheter",
-        "country": "SE",
-        "blocked_count": 43,
+        "site_id": "corriere-della-sera",
+        "site_name": "Corriere della Sera",
+        "country": "IT",
+        "blocked_count": 44,
         "blocked_uas": [
           "AI2Bot",
-          "Amazonbot",
           "Applebot-Extended",
-          "AwarioRssBot",
-          "AwarioSmartBot",
+          "BLEXBot",
           "Bytespider",
           "CCBot",
           "ChatGPT-User",
@@ -2421,32 +2528,35 @@
           "Diffbot",
           "DuckAssistBot",
           "EchoboxBot",
-          "FacebookBot",
           "FriendlyCrawler",
           "GPTBot",
-          "Gemini-Deep-Research",
           "Google-CloudVertexBot",
           "Google-Extended",
-          "GoogleOther",
           "ImagesiftBot",
           "Meta-ExternalAgent",
-          "Meta-ExternalFetcher",
           "MistralAI-User",
           "MyCentralAIScraperBot",
+          "NewsNow",
           "OAI-SearchBot",
           "PanguBot",
           "Perplexity-User",
           "PerplexityBot",
           "Poseidon Research Crawler",
           "Scrapy",
+          "SeekrBot",
+          "TaraGroup Intelligent Bot",
           "Timpibot",
+          "TurnitinBot",
           "YouBot",
           "anthropic-ai",
           "cohere-ai",
           "cohere-training-data-crawler",
           "img2dataset",
+          "magpie-crawler",
+          "news-please",
           "omgili",
           "omgilibot",
+          "peer39_crawler",
           "quillbot.com"
         ]
       },
@@ -2600,6 +2710,106 @@
           "img2dataset",
           "omgili",
           "omgilibot",
+          "quillbot.com"
+        ]
+      },
+      {
+        "site_id": "dagens-nyheter",
+        "site_name": "Dagens Nyheter",
+        "country": "SE",
+        "blocked_count": 42,
+        "blocked_uas": [
+          "AI2Bot",
+          "Amazonbot",
+          "Applebot-Extended",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "Claude-SearchBot",
+          "Claude-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "DeepSeekBot",
+          "Diffbot",
+          "DuckAssistBot",
+          "FacebookBot",
+          "FriendlyCrawler",
+          "GPTBot",
+          "Gemini-Deep-Research",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "GoogleOther",
+          "ImagesiftBot",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "MistralAI-User",
+          "MyCentralAIScraperBot",
+          "OAI-SearchBot",
+          "PanguBot",
+          "Perplexity-User",
+          "PerplexityBot",
+          "Poseidon Research Crawler",
+          "Scrapy",
+          "Timpibot",
+          "YouBot",
+          "anthropic-ai",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "img2dataset",
+          "omgili",
+          "omgilibot",
+          "quillbot.com"
+        ]
+      },
+      {
+        "site_id": "la-tercera",
+        "site_name": "La Tercera",
+        "country": "CL",
+        "blocked_count": 42,
+        "blocked_uas": [
+          "AliyunSecBot",
+          "Applebot-Extended",
+          "AudigentAdBot",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "BLEXBot",
+          "Bytespider",
+          "CCBot",
+          "Claude-Web",
+          "ClaudeBot",
+          "DataForSeoBot",
+          "Diffbot",
+          "DuckAssistBot",
+          "EchoboxBot",
+          "FacebookBot",
+          "FriendlyCrawler",
+          "GPTBot",
+          "ImagesiftBot",
+          "Jetslide",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "MyCentralAIScraperBot",
+          "NewsNow",
+          "Poseidon Research Crawler",
+          "Quora-Bot",
+          "Scrapy",
+          "SeekrBot",
+          "SeznamHomepageCrawler",
+          "TaraGroup Intelligent Bot",
+          "Timpibot",
+          "TurnitinBot",
+          "ViennaTinyBot",
+          "YouBot",
+          "anthropic-ai",
+          "archive.org_bot",
+          "cohere-ai",
+          "magpie-crawler",
+          "news-please",
+          "omgili",
+          "omgilibot",
+          "peer39_crawler",
           "quillbot.com"
         ]
       },
@@ -3576,6 +3786,47 @@
         ]
       },
       {
+        "site_id": "le-temps",
+        "site_name": "Le Temps",
+        "country": "CH",
+        "blocked_count": 33,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "Bytespider",
+          "CCBot",
+          "Claude-Web",
+          "ClaudeBot",
+          "DataForSeoBot",
+          "Diffbot",
+          "FacebookBot",
+          "FriendlyCrawler",
+          "GPTBot",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "GoogleOther",
+          "ImagesiftBot",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "NewsNow",
+          "PerplexityBot",
+          "Quora-Bot",
+          "Scrapy",
+          "Timpibot",
+          "TurnitinBot",
+          "YouBot",
+          "anthropic-ai",
+          "cohere-ai",
+          "magpie-crawler",
+          "news-please",
+          "omgili",
+          "omgilibot",
+          "peer39_crawler"
+        ]
+      },
+      {
         "site_id": "new-york-post",
         "site_name": "New York Post",
         "country": "US",
@@ -3653,6 +3904,47 @@
           "cohere-training-data-crawler",
           "ia_archiver",
           "magpie-crawler",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "the-atlantic",
+        "site_name": "The Atlantic",
+        "country": "US",
+        "blocked_count": 33,
+        "blocked_uas": [
+          "AI2Bot",
+          "Applebot-Extended",
+          "AwarioRssBot",
+          "Bytespider",
+          "CCBot",
+          "Claude-SearchBot",
+          "Claude-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "DeepSeekBot",
+          "Diffbot",
+          "DuckAssistBot",
+          "FacebookBot",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "GoogleOther",
+          "PanguBot",
+          "Perplexity-User",
+          "PerplexityBot",
+          "Poseidon Research Crawler",
+          "Scrapy",
+          "SeekrBot",
+          "TaraGroup Intelligent Bot",
+          "Timpibot",
+          "TurnitinBot",
+          "YouBot",
+          "anthropic-ai",
+          "archive.org_bot",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "ia_archiver",
           "omgili",
           "omgilibot"
         ]
@@ -3857,6 +4149,121 @@
         ]
       },
       {
+        "site_id": "verslo-inios",
+        "site_name": "Verslo \u017einios",
+        "country": "LT",
+        "blocked_count": 31,
+        "blocked_uas": [
+          "AI2Bot",
+          "Amazonbot",
+          "Applebot-Extended",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "Bytespider",
+          "CCBot",
+          "Claude-Web",
+          "ClaudeBot",
+          "DeepSeekBot",
+          "Diffbot",
+          "FacebookBot",
+          "FriendlyCrawler",
+          "GPTBot",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "GoogleOther",
+          "Grok",
+          "ImagesiftBot",
+          "Meta-ExternalAgent",
+          "MyCentralAIScraperBot",
+          "PanguBot",
+          "Scrapy",
+          "Timpibot",
+          "anthropic-ai",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "img2dataset",
+          "magpie-crawler",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "abc",
+        "site_name": "ABC",
+        "country": "ES",
+        "blocked_count": 30,
+        "blocked_uas": [
+          "AI2Bot",
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "Claude-SearchBot",
+          "Claude-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "DuckAssistBot",
+          "FacebookBot",
+          "GPTBot",
+          "ImagesiftBot",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "MistralAI-User",
+          "OAI-SearchBot",
+          "PanguBot",
+          "Perplexity-User",
+          "PerplexityBot",
+          "Timpibot",
+          "YouBot",
+          "anthropic-ai",
+          "archive.org_bot",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "ia_archiver",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "abc-es",
+        "site_name": "ABC.es",
+        "country": "ES",
+        "blocked_count": 30,
+        "blocked_uas": [
+          "AI2Bot",
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "Claude-SearchBot",
+          "Claude-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "DuckAssistBot",
+          "FacebookBot",
+          "GPTBot",
+          "ImagesiftBot",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "MistralAI-User",
+          "OAI-SearchBot",
+          "PanguBot",
+          "Perplexity-User",
+          "PerplexityBot",
+          "Timpibot",
+          "YouBot",
+          "anthropic-ai",
+          "archive.org_bot",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "ia_archiver",
+          "omgilibot"
+        ]
+      },
+      {
         "site_id": "cnbc",
         "site_name": "CNBC",
         "country": "US",
@@ -3895,40 +4302,40 @@
         ]
       },
       {
-        "site_id": "the-atlantic",
-        "site_name": "The Atlantic",
-        "country": "US",
+        "site_id": "el-correo",
+        "site_name": "El Correo",
+        "country": "ES",
         "blocked_count": 30,
         "blocked_uas": [
+          "AI2Bot",
           "Amazonbot",
           "Applebot-Extended",
-          "AwarioRssBot",
-          "AwarioSmartBot",
           "Bytespider",
           "CCBot",
+          "ChatGPT-User",
           "Claude-SearchBot",
           "Claude-User",
           "Claude-Web",
           "ClaudeBot",
-          "DataForSeoBot",
           "Diffbot",
-          "Google-Extended",
+          "DuckAssistBot",
+          "FacebookBot",
+          "GPTBot",
+          "ImagesiftBot",
           "Meta-ExternalAgent",
           "Meta-ExternalFetcher",
           "MistralAI-User",
-          "NewsNow",
+          "OAI-SearchBot",
+          "PanguBot",
           "Perplexity-User",
           "PerplexityBot",
-          "Quora-Bot",
-          "Scrapy",
           "Timpibot",
-          "TurnitinBot",
+          "YouBot",
           "anthropic-ai",
           "archive.org_bot",
           "cohere-ai",
-          "magpie-crawler",
-          "news-please",
-          "omgili",
+          "cohere-training-data-crawler",
+          "ia_archiver",
           "omgilibot"
         ]
       },
@@ -4340,6 +4747,80 @@
         ]
       },
       {
+        "site_id": "nur-kz",
+        "site_name": "NUR.KZ",
+        "country": "KZ",
+        "blocked_count": 29,
+        "blocked_uas": [
+          "AI2Bot",
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "FacebookBot",
+          "FriendlyCrawler",
+          "GPTBot",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "GoogleOther",
+          "ImagesiftBot",
+          "Meta-ExternalAgent",
+          "PanguBot",
+          "Poseidon Research Crawler",
+          "Scrapy",
+          "Timpibot",
+          "anthropic-ai",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "img2dataset",
+          "magpie-crawler",
+          "news-please",
+          "omgili",
+          "omgilibot",
+          "quillbot.com"
+        ]
+      },
+      {
+        "site_id": "rnz",
+        "site_name": "Radio New Zealand (RNZ)",
+        "country": "NZ",
+        "blocked_count": 29,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "Claude-SearchBot",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "DuckAssistBot",
+          "FriendlyCrawler",
+          "GPTBot",
+          "Gemini-Deep-Research",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "GoogleOther",
+          "MistralAI-User",
+          "OAI-SearchBot",
+          "Perplexity-User",
+          "PerplexityBot",
+          "TurnitinBot",
+          "YouBot",
+          "anthropic-ai",
+          "cohere-ai",
+          "img2dataset",
+          "magpie-crawler",
+          "omgili",
+          "omgilibot",
+          "peer39_crawler"
+        ]
+      },
+      {
         "site_id": "rappler",
         "site_name": "Rappler",
         "country": "PH",
@@ -4450,6 +4931,42 @@
         ]
       },
       {
+        "site_id": "ekstra-bladet",
+        "site_name": "Ekstra Bladet",
+        "country": "DK",
+        "blocked_count": 28,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "Claude-SearchBot",
+          "Claude-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "DataForSeoBot",
+          "DeepSeekBot",
+          "Diffbot",
+          "DuckAssistBot",
+          "GPTBot",
+          "Google-Extended",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "OAI-SearchBot",
+          "Perplexity-User",
+          "PerplexityBot",
+          "Timpibot",
+          "YouBot",
+          "anthropic-ai",
+          "cohere-ai",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
         "site_id": "apollo-lv",
         "site_name": "Apollo.lv",
         "country": "LV",
@@ -4552,41 +5069,6 @@
           "omgili",
           "omgilibot",
           "quillbot.com"
-        ]
-      },
-      {
-        "site_id": "le-soir",
-        "site_name": "Le Soir",
-        "country": "BE",
-        "blocked_count": 27,
-        "blocked_uas": [
-          "AI2Bot",
-          "Amazonbot",
-          "Applebot-Extended",
-          "AwarioRssBot",
-          "AwarioSmartBot",
-          "Bytespider",
-          "CCBot",
-          "ChatGPT-User",
-          "Claude-SearchBot",
-          "Claude-User",
-          "Claude-Web",
-          "ClaudeBot",
-          "Diffbot",
-          "DuckAssistBot",
-          "FacebookBot",
-          "GPTBot",
-          "Google-Extended",
-          "Meta-ExternalAgent",
-          "Meta-ExternalFetcher",
-          "NewsNow",
-          "OAI-SearchBot",
-          "Perplexity-User",
-          "PerplexityBot",
-          "TurnitinBot",
-          "anthropic-ai",
-          "cohere-ai",
-          "ia_archiver"
         ]
       },
       {
@@ -4933,40 +5415,6 @@
         ]
       },
       {
-        "site_id": "yonhap",
-        "site_name": "Yonhap News Agency",
-        "country": "KR",
-        "blocked_count": 26,
-        "blocked_uas": [
-          "AI2Bot",
-          "Amazonbot",
-          "Applebot-Extended",
-          "Bytespider",
-          "CCBot",
-          "ChatGPT-User",
-          "Claude-Web",
-          "ClaudeBot",
-          "DeepSeekBot",
-          "Diffbot",
-          "FacebookBot",
-          "FriendlyCrawler",
-          "GPTBot",
-          "Google-Extended",
-          "GoogleOther",
-          "ImagesiftBot",
-          "Meta-ExternalAgent",
-          "OAI-SearchBot",
-          "PerplexityBot",
-          "Scrapy",
-          "Timpibot",
-          "YouBot",
-          "anthropic-ai",
-          "cohere-ai",
-          "omgili",
-          "omgilibot"
-        ]
-      },
-      {
         "site_id": "aftenposten",
         "site_name": "Aftenposten",
         "country": "NO",
@@ -5033,12 +5481,11 @@
         ]
       },
       {
-        "site_id": "de-volkskrant",
-        "site_name": "de Volkskrant",
-        "country": "NL",
+        "site_id": "bbc-news",
+        "site_name": "BBC News",
+        "country": "GB",
         "blocked_count": 25,
         "blocked_uas": [
-          "AI2Bot",
           "Amazonbot",
           "Applebot-Extended",
           "Bytespider",
@@ -5047,22 +5494,23 @@
           "Claude-SearchBot",
           "Claude-Web",
           "ClaudeBot",
-          "DeepSeekBot",
           "Diffbot",
           "DuckAssistBot",
           "GPTBot",
-          "Gemini-Deep-Research",
+          "Google-CloudVertexBot",
           "Google-Extended",
-          "Meta-ExternalFetcher",
-          "MistralAI-User",
+          "Meta-ExternalAgent",
           "OAI-SearchBot",
           "Perplexity-User",
           "PerplexityBot",
-          "Timpibot",
+          "Scrapy",
+          "TurnitinBot",
           "YouBot",
           "anthropic-ai",
-          "archive.org_bot",
-          "cohere-ai"
+          "cohere-ai",
+          "magpie-crawler",
+          "omgili",
+          "omgilibot"
         ]
       },
       {
@@ -5231,39 +5679,6 @@
         ]
       },
       {
-        "site_id": "trouw",
-        "site_name": "Trouw",
-        "country": "NL",
-        "blocked_count": 25,
-        "blocked_uas": [
-          "AI2Bot",
-          "Amazonbot",
-          "Applebot-Extended",
-          "Bytespider",
-          "CCBot",
-          "ChatGPT-User",
-          "Claude-SearchBot",
-          "Claude-Web",
-          "ClaudeBot",
-          "DeepSeekBot",
-          "Diffbot",
-          "DuckAssistBot",
-          "GPTBot",
-          "Gemini-Deep-Research",
-          "Google-Extended",
-          "Meta-ExternalFetcher",
-          "MistralAI-User",
-          "OAI-SearchBot",
-          "Perplexity-User",
-          "PerplexityBot",
-          "Timpibot",
-          "YouBot",
-          "anthropic-ai",
-          "archive.org_bot",
-          "cohere-ai"
-        ]
-      },
-      {
         "site_id": "vg",
         "site_name": "VG",
         "country": "NO",
@@ -5396,35 +5811,67 @@
         ]
       },
       {
-        "site_id": "ekstra-bladet",
-        "site_name": "Ekstra Bladet",
-        "country": "DK",
+        "site_id": "nation-africa-ke",
+        "site_name": "Daily Nation",
+        "country": "KE",
         "blocked_count": 24,
         "blocked_uas": [
           "Amazonbot",
           "Applebot-Extended",
           "AwarioRssBot",
           "AwarioSmartBot",
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "Claude-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "GPTBot",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "GoogleOther",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "MistralAI-User",
+          "Perplexity-User",
+          "anthropic-ai",
+          "cohere-ai",
+          "magpie-crawler",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "newsroom-nz",
+        "site_name": "Newsroom",
+        "country": "NZ",
+        "blocked_count": 24,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "Bytespider",
           "CCBot",
           "ChatGPT-User",
           "Claude-SearchBot",
           "Claude-User",
           "Claude-Web",
           "ClaudeBot",
-          "DataForSeoBot",
-          "DeepSeekBot",
           "Diffbot",
-          "DuckAssistBot",
           "GPTBot",
+          "Google-CloudVertexBot",
           "Google-Extended",
+          "GoogleOther",
           "Meta-ExternalAgent",
-          "Meta-ExternalFetcher",
           "OAI-SearchBot",
-          "Perplexity-User",
           "PerplexityBot",
-          "Timpibot",
-          "YouBot",
-          "anthropic-ai"
+          "anthropic-ai",
+          "cohere-ai",
+          "magpie-crawler",
+          "omgili",
+          "omgilibot"
         ]
       },
       {
@@ -5524,6 +5971,38 @@
         ]
       },
       {
+        "site_id": "visir-is",
+        "site_name": "V\u00edsir",
+        "country": "IS",
+        "blocked_count": 24,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "Claude-SearchBot",
+          "Claude-User",
+          "ClaudeBot",
+          "Diffbot",
+          "FacebookBot",
+          "GPTBot",
+          "Google-Extended",
+          "ImagesiftBot",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "OAI-SearchBot",
+          "Perplexity-User",
+          "PerplexityBot",
+          "Timpibot",
+          "anthropic-ai",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
         "site_id": "kathimerini-gr",
         "site_name": "\u0397 \u039a\u03b1\u03b8\u03b7\u03bc\u03b5\u03c1\u03b9\u03bd\u03ae",
         "country": "GR",
@@ -5556,32 +6035,32 @@
         ]
       },
       {
-        "site_id": "bbc-news",
-        "site_name": "BBC News",
-        "country": "GB",
+        "site_id": "fox-news",
+        "site_name": "Fox News",
+        "country": "US",
         "blocked_count": 23,
         "blocked_uas": [
+          "AI2Bot",
           "Amazonbot",
           "Applebot-Extended",
           "Bytespider",
           "CCBot",
-          "ChatGPT-User",
           "Claude-Web",
           "ClaudeBot",
           "Diffbot",
+          "FacebookBot",
           "GPTBot",
           "Google-CloudVertexBot",
           "Google-Extended",
+          "GoogleOther",
+          "ImagesiftBot",
           "Meta-ExternalAgent",
-          "OAI-SearchBot",
-          "Perplexity-User",
-          "PerplexityBot",
-          "Scrapy",
-          "TurnitinBot",
-          "YouBot",
+          "Meta-ExternalFetcher",
+          "PanguBot",
+          "Timpibot",
           "anthropic-ai",
           "cohere-ai",
-          "magpie-crawler",
+          "cohere-training-data-crawler",
           "omgili",
           "omgilibot"
         ]
@@ -5618,6 +6097,68 @@
         ]
       },
       {
+        "site_id": "la-libre-be",
+        "site_name": "La Libre Belgique",
+        "country": "BE",
+        "blocked_count": 23,
+        "blocked_uas": [
+          "AI2Bot",
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "DuckAssistBot",
+          "FacebookBot",
+          "GPTBot",
+          "Google-Extended",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "NewsNow",
+          "OAI-SearchBot",
+          "PerplexityBot",
+          "TurnitinBot",
+          "anthropic-ai",
+          "cohere-ai",
+          "ia_archiver",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "ruv-is",
+        "site_name": "R\u00daV",
+        "country": "IS",
+        "blocked_count": 23,
+        "blocked_uas": [
+          "AI2Bot",
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ClaudeBot",
+          "DeepSeekBot",
+          "Diffbot",
+          "FacebookBot",
+          "FriendlyCrawler",
+          "GPTBot",
+          "Google-Extended",
+          "ImagesiftBot",
+          "Meta-ExternalAgent",
+          "PanguBot",
+          "Timpibot",
+          "YouBot",
+          "anthropic-ai",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "img2dataset",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
         "site_id": "the-local",
         "site_name": "The Local",
         "country": "DE",
@@ -5646,37 +6187,6 @@
           "omgili",
           "omgilibot",
           "peer39_crawler"
-        ]
-      },
-      {
-        "site_id": "the-news-pakistan",
-        "site_name": "The News International",
-        "country": "PK",
-        "blocked_count": 23,
-        "blocked_uas": [
-          "Amazonbot",
-          "AwarioRssBot",
-          "AwarioSmartBot",
-          "Bytespider",
-          "Claude-User",
-          "Claude-Web",
-          "ClaudeBot",
-          "Diffbot",
-          "DuckAssistBot",
-          "FacebookBot",
-          "FriendlyCrawler",
-          "ImagesiftBot",
-          "Meta-ExternalFetcher",
-          "MistralAI-User",
-          "Perplexity-User",
-          "TaraGroup Intelligent Bot",
-          "Timpibot",
-          "YouBot",
-          "archive.org_bot",
-          "cohere-training-data-crawler",
-          "news-please",
-          "omgili",
-          "omgilibot"
         ]
       },
       {
@@ -5711,10 +6221,10 @@
         ]
       },
       {
-        "site_id": "abc",
-        "site_name": "ABC",
-        "country": "ES",
-        "blocked_count": 22,
+        "site_id": "vrt-nws",
+        "site_name": "VRT NWS",
+        "country": "BE",
+        "blocked_count": 23,
         "blocked_uas": [
           "AI2Bot",
           "Amazonbot",
@@ -5724,80 +6234,21 @@
           "ChatGPT-User",
           "Claude-SearchBot",
           "Claude-User",
+          "Claude-Web",
           "ClaudeBot",
+          "Diffbot",
           "DuckAssistBot",
+          "FacebookBot",
           "GPTBot",
+          "Google-Extended",
           "Meta-ExternalAgent",
           "Meta-ExternalFetcher",
           "MistralAI-User",
           "OAI-SearchBot",
           "Perplexity-User",
           "PerplexityBot",
-          "YouBot",
-          "archive.org_bot",
-          "cohere-ai",
-          "cohere-training-data-crawler",
-          "ia_archiver"
-        ]
-      },
-      {
-        "site_id": "abc-es",
-        "site_name": "ABC.es",
-        "country": "ES",
-        "blocked_count": 22,
-        "blocked_uas": [
-          "AI2Bot",
-          "Amazonbot",
-          "Applebot-Extended",
-          "Bytespider",
-          "CCBot",
-          "ChatGPT-User",
-          "Claude-SearchBot",
-          "Claude-User",
-          "ClaudeBot",
-          "DuckAssistBot",
-          "GPTBot",
-          "Meta-ExternalAgent",
-          "Meta-ExternalFetcher",
-          "MistralAI-User",
-          "OAI-SearchBot",
-          "Perplexity-User",
-          "PerplexityBot",
-          "YouBot",
-          "archive.org_bot",
-          "cohere-ai",
-          "cohere-training-data-crawler",
-          "ia_archiver"
-        ]
-      },
-      {
-        "site_id": "el-correo",
-        "site_name": "El Correo",
-        "country": "ES",
-        "blocked_count": 22,
-        "blocked_uas": [
-          "AI2Bot",
-          "Amazonbot",
-          "Applebot-Extended",
-          "Bytespider",
-          "CCBot",
-          "ChatGPT-User",
-          "Claude-SearchBot",
-          "Claude-User",
-          "ClaudeBot",
-          "DuckAssistBot",
-          "GPTBot",
-          "Meta-ExternalAgent",
-          "Meta-ExternalFetcher",
-          "MistralAI-User",
-          "OAI-SearchBot",
-          "Perplexity-User",
-          "PerplexityBot",
-          "YouBot",
-          "archive.org_bot",
-          "cohere-ai",
-          "cohere-training-data-crawler",
-          "ia_archiver"
+          "anthropic-ai",
+          "cohere-ai"
         ]
       },
       {
@@ -5891,28 +6342,28 @@
         ]
       },
       {
-        "site_id": "le-figaro",
-        "site_name": "Le Figaro",
-        "country": "FR",
+        "site_id": "yonhap",
+        "site_name": "Yonhap News Agency",
+        "country": "KR",
         "blocked_count": 22,
         "blocked_uas": [
+          "AI2Bot",
           "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
           "CCBot",
-          "ChatGPT-User",
-          "Claude-SearchBot",
-          "Claude-User",
-          "Claude-Web",
           "ClaudeBot",
+          "DeepSeekBot",
           "Diffbot",
+          "FacebookBot",
+          "FriendlyCrawler",
           "GPTBot",
-          "Gemini-Deep-Research",
-          "Google-CloudVertexBot",
-          "Google-Extended",
-          "MistralAI-User",
-          "NewsNow",
-          "OAI-SearchBot",
+          "GoogleOther",
+          "ImagesiftBot",
+          "Meta-ExternalAgent",
+          "PerplexityBot",
           "Scrapy",
-          "TurnitinBot",
+          "Timpibot",
           "YouBot",
           "anthropic-ai",
           "cohere-ai",
@@ -6066,6 +6517,35 @@
         ]
       },
       {
+        "site_id": "orf-nachrichten-news",
+        "site_name": "ORF Nachrichten/News",
+        "country": "AT",
+        "blocked_count": 21,
+        "blocked_uas": [
+          "AI2Bot",
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ClaudeBot",
+          "Diffbot",
+          "FacebookBot",
+          "FriendlyCrawler",
+          "GPTBot",
+          "Google-Extended",
+          "ImagesiftBot",
+          "Meta-ExternalAgent",
+          "PanguBot",
+          "Timpibot",
+          "YouBot",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "magpie-crawler",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
         "site_id": "rpp-pe",
         "site_name": "RPP Noticias",
         "country": "PE",
@@ -6147,6 +6627,34 @@
           "anthropic-ai",
           "cohere-training-data-crawler",
           "ia_archiver",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "national-post",
+        "site_name": "National Post",
+        "country": "CA",
+        "blocked_count": 20,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "FacebookBot",
+          "GPTBot",
+          "Gemini-Deep-Research",
+          "Google-Extended",
+          "Meta-ExternalAgent",
+          "OAI-SearchBot",
+          "Perplexity-User",
+          "PerplexityBot",
+          "anthropic-ai",
+          "cohere-ai",
+          "cohere-training-data-crawler",
           "omgili",
           "omgilibot"
         ]
@@ -6235,6 +6743,33 @@
         ]
       },
       {
+        "site_id": "al-thawra-sy",
+        "site_name": "Al-Thawra",
+        "country": "SY",
+        "blocked_count": 19,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "Bytespider",
+          "CCBot",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "GPTBot",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "GoogleOther",
+          "Meta-ExternalAgent",
+          "anthropic-ai",
+          "cohere-ai",
+          "magpie-crawler",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
         "site_id": "ansa",
         "site_name": "ANSA",
         "country": "IT",
@@ -6316,6 +6851,33 @@
         ]
       },
       {
+        "site_id": "daily-trust",
+        "site_name": "Daily Trust",
+        "country": "NG",
+        "blocked_count": 19,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "Bytespider",
+          "CCBot",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "GPTBot",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "GoogleOther",
+          "Meta-ExternalAgent",
+          "anthropic-ai",
+          "cohere-ai",
+          "magpie-crawler",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
         "site_id": "de-ware-tijd",
         "site_name": "De Ware Tijd",
         "country": "SR",
@@ -6343,30 +6905,30 @@
         ]
       },
       {
-        "site_id": "die-zeit",
-        "site_name": "Die Zeit",
-        "country": "DE",
+        "site_id": "dnevnik-hr",
+        "site_name": "Dnevnik.hr (Nova TV)",
+        "country": "HR",
         "blocked_count": 19,
         "blocked_uas": [
+          "Amazonbot",
           "Applebot-Extended",
+          "AwarioRssBot",
+          "AwarioSmartBot",
           "Bytespider",
           "CCBot",
+          "Claude-Web",
           "ClaudeBot",
-          "DeepSeekBot",
           "Diffbot",
-          "FacebookBot",
           "GPTBot",
           "Google-CloudVertexBot",
           "Google-Extended",
+          "GoogleOther",
           "Meta-ExternalAgent",
-          "PanguBot",
-          "Perplexity-User",
-          "PerplexityBot",
-          "Timpibot",
           "anthropic-ai",
-          "cohere-training-data-crawler",
-          "img2dataset",
-          "quillbot.com"
+          "cohere-ai",
+          "magpie-crawler",
+          "omgili",
+          "omgilibot"
         ]
       },
       {
@@ -6478,6 +7040,60 @@
         ]
       },
       {
+        "site_id": "kenyans-co-ke",
+        "site_name": "Kenyans.co.ke",
+        "country": "KE",
+        "blocked_count": 19,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "Bytespider",
+          "CCBot",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "GPTBot",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "GoogleOther",
+          "Meta-ExternalAgent",
+          "anthropic-ai",
+          "cohere-ai",
+          "magpie-crawler",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "le-figaro",
+        "site_name": "Le Figaro",
+        "country": "FR",
+        "blocked_count": 19,
+        "blocked_uas": [
+          "Amazonbot",
+          "CCBot",
+          "Claude-SearchBot",
+          "Claude-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "Gemini-Deep-Research",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "MistralAI-User",
+          "NewsNow",
+          "Scrapy",
+          "TurnitinBot",
+          "YouBot",
+          "anthropic-ai",
+          "cohere-ai",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
         "site_id": "liberation",
         "site_name": "Liberation",
         "country": "FR",
@@ -6505,9 +7121,9 @@
         ]
       },
       {
-        "site_id": "libya-review",
-        "site_name": "Libya Review",
-        "country": "LY",
+        "site_id": "maroela-media",
+        "site_name": "Maroela Media",
+        "country": "ZA",
         "blocked_count": 19,
         "blocked_uas": [
           "Amazonbot",
@@ -6559,9 +7175,63 @@
         ]
       },
       {
+        "site_id": "new-straits-times",
+        "site_name": "New Straits Times",
+        "country": "MY",
+        "blocked_count": 19,
+        "blocked_uas": [
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "Claude-SearchBot",
+          "Claude-User",
+          "ClaudeBot",
+          "Diffbot",
+          "FacebookBot",
+          "GPTBot",
+          "GoogleOther",
+          "ImagesiftBot",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "OAI-SearchBot",
+          "PerplexityBot",
+          "anthropic-ai",
+          "cohere-ai",
+          "omgilibot"
+        ]
+      },
+      {
         "site_id": "new-telegraph",
         "site_name": "New Telegraph",
         "country": "NG",
+        "blocked_count": 19,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "Bytespider",
+          "CCBot",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "GPTBot",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "GoogleOther",
+          "Meta-ExternalAgent",
+          "anthropic-ai",
+          "cohere-ai",
+          "magpie-crawler",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "north-press-agency",
+        "site_name": "North Press Agency",
+        "country": "SY",
         "blocked_count": 19,
         "blocked_uas": [
           "Amazonbot",
@@ -6667,6 +7337,33 @@
         ]
       },
       {
+        "site_id": "post-khmer",
+        "site_name": "Post Khmer",
+        "country": "KH",
+        "blocked_count": 19,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "Bytespider",
+          "CCBot",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "GPTBot",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "GoogleOther",
+          "Meta-ExternalAgent",
+          "anthropic-ai",
+          "cohere-ai",
+          "magpie-crawler",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
         "site_id": "postimees",
         "site_name": "Postimees",
         "country": "EE",
@@ -6694,9 +7391,63 @@
         ]
       },
       {
+        "site_id": "rtbf-info",
+        "site_name": "RTBF Info",
+        "country": "BE",
+        "blocked_count": 19,
+        "blocked_uas": [
+          "AI2Bot",
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "DuckAssistBot",
+          "FacebookBot",
+          "GPTBot",
+          "Google-Extended",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "OAI-SearchBot",
+          "PerplexityBot",
+          "anthropic-ai",
+          "cohere-ai"
+        ]
+      },
+      {
         "site_id": "see-news-english",
         "site_name": "See News (English)",
         "country": "EG",
+        "blocked_count": 19,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "Bytespider",
+          "CCBot",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "GPTBot",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "GoogleOther",
+          "Meta-ExternalAgent",
+          "anthropic-ai",
+          "cohere-ai",
+          "magpie-crawler",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "tal-cual",
+        "site_name": "Tal Cual",
+        "country": "VE",
         "blocked_count": 19,
         "blocked_uas": [
           "Amazonbot",
@@ -6750,6 +7501,60 @@
       {
         "site_id": "phnom-penh-post",
         "site_name": "The Phnom Penh Post",
+        "country": "KH",
+        "blocked_count": 19,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "Bytespider",
+          "CCBot",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "GPTBot",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "GoogleOther",
+          "Meta-ExternalAgent",
+          "anthropic-ai",
+          "cohere-ai",
+          "magpie-crawler",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "syrian-observer",
+        "site_name": "The Syrian Observer",
+        "country": "SY",
+        "blocked_count": 19,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "Bytespider",
+          "CCBot",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "GPTBot",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "GoogleOther",
+          "Meta-ExternalAgent",
+          "anthropic-ai",
+          "cohere-ai",
+          "magpie-crawler",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "thmey-thmey",
+        "site_name": "Thmey Thmey",
         "country": "KH",
         "blocked_count": 19,
         "blocked_uas": [
@@ -6907,6 +7712,32 @@
         ]
       },
       {
+        "site_id": "dawn",
+        "site_name": "Dawn",
+        "country": "PK",
+        "blocked_count": 18,
+        "blocked_uas": [
+          "AI2Bot",
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ClaudeBot",
+          "Diffbot",
+          "FacebookBot",
+          "GPTBot",
+          "Google-Extended",
+          "Meta-ExternalAgent",
+          "PanguBot",
+          "Timpibot",
+          "anthropic-ai",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "img2dataset",
+          "omgilibot"
+        ]
+      },
+      {
         "site_id": "la-raz-n",
         "site_name": "La Raz\u00f3n",
         "country": "ES",
@@ -6933,27 +7764,27 @@
         ]
       },
       {
-        "site_id": "news18",
-        "site_name": "News18",
-        "country": "IN",
+        "site_id": "otago-daily-times",
+        "site_name": "Otago Daily Times",
+        "country": "NZ",
         "blocked_count": 18,
         "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
           "Bytespider",
           "CCBot",
           "ChatGPT-User",
           "Claude-Web",
           "ClaudeBot",
-          "DataForSeoBot",
           "Diffbot",
-          "FriendlyCrawler",
+          "FacebookBot",
           "GPTBot",
           "Google-Extended",
-          "ImagesiftBot",
+          "Meta-ExternalAgent",
           "OAI-SearchBot",
-          "Scrapy",
-          "Timpibot",
+          "PerplexityBot",
+          "anthropic-ai",
           "cohere-ai",
-          "img2dataset",
           "omgili",
           "omgilibot"
         ]
@@ -7011,6 +7842,32 @@
         ]
       },
       {
+        "site_id": "the-post-nz",
+        "site_name": "The Post",
+        "country": "NZ",
+        "blocked_count": 18,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "ClaudeBot",
+          "Diffbot",
+          "FacebookBot",
+          "GPTBot",
+          "Google-Extended",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "OAI-SearchBot",
+          "PerplexityBot",
+          "Timpibot",
+          "YouBot",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
         "site_id": "asia-plus",
         "site_name": "Asia-Plus",
         "country": "TJ",
@@ -7032,6 +7889,31 @@
           "Timpibot",
           "anthropic-ai",
           "cohere-ai",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "delfi-lt",
+        "site_name": "Delfi (Lithuania)",
+        "country": "LT",
+        "blocked_count": 17,
+        "blocked_uas": [
+          "AI2Bot",
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ClaudeBot",
+          "Diffbot",
+          "FacebookBot",
+          "GPTBot",
+          "Meta-ExternalAgent",
+          "PanguBot",
+          "Timpibot",
+          "anthropic-ai",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "omgili",
           "omgilibot"
         ]
       },
@@ -7186,6 +8068,54 @@
         ]
       },
       {
+        "site_id": "ahram-online",
+        "site_name": "Ahram Online",
+        "country": "EG",
+        "blocked_count": 16,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "Bytespider",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "GoogleOther",
+          "Meta-ExternalAgent",
+          "cohere-ai",
+          "magpie-crawler",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "daily-post-ng",
+        "site_name": "Daily Post (Nigeria)",
+        "country": "NG",
+        "blocked_count": 16,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ClaudeBot",
+          "Diffbot",
+          "GPTBot",
+          "Google-Extended",
+          "Meta-ExternalAgent",
+          "PerplexityBot",
+          "Timpibot",
+          "anthropic-ai",
+          "cohere-ai",
+          "cohere-training-data-crawler",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
         "site_id": "forbes",
         "site_name": "Forbes",
         "country": "US",
@@ -7203,6 +8133,30 @@
           "ImagesiftBot",
           "Meta-ExternalAgent",
           "PerplexityBot",
+          "anthropic-ai",
+          "cohere-ai",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "iol",
+        "site_name": "IOL",
+        "country": "ZA",
+        "blocked_count": 16,
+        "blocked_uas": [
+          "Amazonbot",
+          "Bytespider",
+          "ChatGPT-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "DataForSeoBot",
+          "Diffbot",
+          "DuckAssistBot",
+          "FacebookBot",
+          "FriendlyCrawler",
+          "GPTBot",
+          "Google-CloudVertexBot",
           "anthropic-ai",
           "cohere-ai",
           "omgili",
@@ -7234,30 +8188,6 @@
         ]
       },
       {
-        "site_id": "national-post",
-        "site_name": "National Post",
-        "country": "CA",
-        "blocked_count": 16,
-        "blocked_uas": [
-          "Amazonbot",
-          "Applebot-Extended",
-          "Bytespider",
-          "CCBot",
-          "Claude-Web",
-          "ClaudeBot",
-          "FacebookBot",
-          "GPTBot",
-          "Gemini-Deep-Research",
-          "Google-Extended",
-          "Meta-ExternalAgent",
-          "Perplexity-User",
-          "PerplexityBot",
-          "anthropic-ai",
-          "omgili",
-          "omgilibot"
-        ]
-      },
-      {
         "site_id": "petra-jo",
         "site_name": "Petra (Jordan News Agency)",
         "country": "JO",
@@ -7282,26 +8212,74 @@
         ]
       },
       {
-        "site_id": "corriere-della-sera",
-        "site_name": "Corriere della Sera",
-        "country": "IT",
+        "site_id": "moscow-times",
+        "site_name": "The Moscow Times",
+        "country": "RU",
+        "blocked_count": 16,
+        "blocked_uas": [
+          "AI2Bot",
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "GPTBot",
+          "Google-Extended",
+          "Meta-ExternalAgent",
+          "PerplexityBot",
+          "Scrapy",
+          "anthropic-ai",
+          "cohere-ai",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "ynetnews",
+        "site_name": "Ynetnews",
+        "country": "IL",
+        "blocked_count": 16,
+        "blocked_uas": [
+          "AI2Bot",
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ClaudeBot",
+          "Diffbot",
+          "GPTBot",
+          "Google-Extended",
+          "GoogleOther",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher",
+          "Timpibot",
+          "anthropic-ai",
+          "cohere-ai",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "ary-news",
+        "site_name": "ARY News",
+        "country": "PK",
         "blocked_count": 15,
         "blocked_uas": [
           "Amazonbot",
           "Applebot-Extended",
           "Bytespider",
           "CCBot",
-          "ChatGPT-User",
           "Claude-Web",
           "ClaudeBot",
+          "Diffbot",
           "GPTBot",
-          "Google-CloudVertexBot",
-          "Google-Extended",
-          "Meta-ExternalAgent",
           "Scrapy",
-          "Timpibot",
           "YouBot",
-          "anthropic-ai"
+          "anthropic-ai",
+          "cohere-ai",
+          "magpie-crawler",
+          "omgili",
+          "omgilibot"
         ]
       },
       {
@@ -7351,29 +8329,6 @@
         ]
       },
       {
-        "site_id": "orf-nachrichten-news",
-        "site_name": "ORF Nachrichten/News",
-        "country": "AT",
-        "blocked_count": 15,
-        "blocked_uas": [
-          "Bytespider",
-          "CCBot",
-          "Claude-Web",
-          "ClaudeBot",
-          "Diffbot",
-          "FacebookBot",
-          "GPTBot",
-          "Google-Extended",
-          "PerplexityBot",
-          "YouBot",
-          "anthropic-ai",
-          "cohere-ai",
-          "magpie-crawler",
-          "omgili",
-          "omgilibot"
-        ]
-      },
-      {
         "site_id": "politiken",
         "site_name": "Politiken",
         "country": "DK",
@@ -7392,6 +8347,52 @@
           "YouBot",
           "anthropic-ai",
           "cohere-ai",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "rsi-news",
+        "site_name": "RSI News",
+        "country": "CH",
+        "blocked_count": 15,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ClaudeBot",
+          "DeepSeekBot",
+          "Diffbot",
+          "FacebookBot",
+          "GPTBot",
+          "Meta-ExternalAgent",
+          "PanguBot",
+          "cohere-training-data-crawler",
+          "img2dataset",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "srf-news",
+        "site_name": "SRF News",
+        "country": "CH",
+        "blocked_count": 15,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ClaudeBot",
+          "DeepSeekBot",
+          "Diffbot",
+          "FacebookBot",
+          "GPTBot",
+          "Meta-ExternalAgent",
+          "PanguBot",
+          "cohere-training-data-crawler",
+          "img2dataset",
           "omgili",
           "omgilibot"
         ]
@@ -7509,6 +8510,27 @@
         ]
       },
       {
+        "site_id": "ap",
+        "site_name": "Associated Press",
+        "country": "US",
+        "blocked_count": 13,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "CCBot",
+          "Claude-SearchBot",
+          "Claude-User",
+          "Claude-Web",
+          "ClaudeBot",
+          "GPTBot",
+          "Perplexity-User",
+          "PerplexityBot",
+          "Timpibot",
+          "anthropic-ai",
+          "cohere-ai"
+        ]
+      },
+      {
         "site_id": "liberty-times",
         "site_name": "Liberty Times (\u81ea\u7531\u6642\u5831)",
         "country": "TW",
@@ -7527,6 +8549,27 @@
           "img2dataset",
           "omgili",
           "omgilibot"
+        ]
+      },
+      {
+        "site_id": "nhk-news-web",
+        "site_name": "NHK News Web",
+        "country": "JP",
+        "blocked_count": 13,
+        "blocked_uas": [
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "ClaudeBot",
+          "GPTBot",
+          "Google-Extended",
+          "Meta-ExternalAgent",
+          "OAI-SearchBot",
+          "Perplexity-User",
+          "PerplexityBot",
+          "anthropic-ai",
+          "cohere-ai"
         ]
       },
       {
@@ -7593,26 +8636,6 @@
         ]
       },
       {
-        "site_id": "ap",
-        "site_name": "Associated Press",
-        "country": "US",
-        "blocked_count": 12,
-        "blocked_uas": [
-          "Amazonbot",
-          "Applebot-Extended",
-          "CCBot",
-          "Claude-SearchBot",
-          "Claude-User",
-          "Claude-Web",
-          "ClaudeBot",
-          "GPTBot",
-          "PerplexityBot",
-          "Timpibot",
-          "anthropic-ai",
-          "cohere-ai"
-        ]
-      },
-      {
         "site_id": "daily-graphic",
         "site_name": "Daily Graphic",
         "country": "GH",
@@ -7633,23 +8656,63 @@
         ]
       },
       {
-        "site_id": "nhk-news-web",
-        "site_name": "NHK News Web",
-        "country": "JP",
+        "site_id": "dennik-n",
+        "site_name": "Denn\u00edk N",
+        "country": "SK",
         "blocked_count": 12,
         "blocked_uas": [
+          "Bytespider",
+          "CCBot",
+          "Claude-Web",
+          "ClaudeBot",
+          "Diffbot",
+          "FacebookBot",
+          "GPTBot",
+          "Google-Extended",
+          "anthropic-ai",
+          "cohere-ai",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "kun-uz",
+        "site_name": "Kun.uz",
+        "country": "UZ",
+        "blocked_count": 12,
+        "blocked_uas": [
+          "Amazonbot",
           "Applebot-Extended",
           "Bytespider",
           "CCBot",
+          "ClaudeBot",
+          "Diffbot",
+          "GPTBot",
+          "Google-Extended",
+          "Meta-ExternalAgent",
+          "anthropic-ai",
+          "cohere-ai",
+          "cohere-training-data-crawler"
+        ]
+      },
+      {
+        "site_id": "lrt",
+        "site_name": "LRT",
+        "country": "LT",
+        "blocked_count": 12,
+        "blocked_uas": [
+          "Amazonbot",
+          "Bytespider",
+          "CCBot",
           "ChatGPT-User",
+          "Claude-Web",
           "ClaudeBot",
           "GPTBot",
           "Google-Extended",
           "Meta-ExternalAgent",
           "OAI-SearchBot",
           "PerplexityBot",
-          "anthropic-ai",
-          "cohere-ai"
+          "anthropic-ai"
         ]
       },
       {
@@ -7673,26 +8736,6 @@
         ]
       },
       {
-        "site_id": "rio-times",
-        "site_name": "Rio Times",
-        "country": "BR",
-        "blocked_count": 12,
-        "blocked_uas": [
-          "Amazonbot",
-          "Applebot-Extended",
-          "Bytespider",
-          "CCBot",
-          "Diffbot",
-          "ImagesiftBot",
-          "Meta-ExternalAgent",
-          "Scrapy",
-          "Timpibot",
-          "cohere-ai",
-          "omgili",
-          "omgilibot"
-        ]
-      },
-      {
         "site_id": "aktuality-sk",
         "site_name": "aktuality.sk",
         "country": "SK",
@@ -7709,6 +8752,25 @@
           "img2dataset",
           "omgili",
           "omgilibot"
+        ]
+      },
+      {
+        "site_id": "rte-news",
+        "site_name": "RT\u00c9 News",
+        "country": "IE",
+        "blocked_count": 11,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "ClaudeBot",
+          "GPTBot",
+          "Google-Extended",
+          "Meta-ExternalAgent",
+          "cohere-training-data-crawler",
+          "magpie-crawler"
         ]
       },
       {
@@ -7784,6 +8846,24 @@
         ]
       },
       {
+        "site_id": "extra-ec",
+        "site_name": "Extra",
+        "country": "EC",
+        "blocked_count": 10,
+        "blocked_uas": [
+          "BLEXBot",
+          "CCBot",
+          "Claude-Web",
+          "ClaudeBot",
+          "GPTBot",
+          "TurnitinBot",
+          "anthropic-ai",
+          "ia_archiver",
+          "magpie-crawler",
+          "omgilibot"
+        ]
+      },
+      {
         "site_id": "focus-online",
         "site_name": "FOCUS Online",
         "country": "DE",
@@ -7838,21 +8918,57 @@
         ]
       },
       {
-        "site_id": "itv-news",
-        "site_name": "ITV News",
-        "country": "GB",
+        "site_id": "irish-mirror",
+        "site_name": "Irish Mirror",
+        "country": "IE",
         "blocked_count": 10,
         "blocked_uas": [
-          "Bytespider",
+          "Applebot-Extended",
           "CCBot",
           "Claude-Web",
           "ClaudeBot",
+          "GPTBot",
+          "Meta-ExternalAgent",
+          "OAI-SearchBot",
+          "PerplexityBot",
+          "YouBot",
+          "anthropic-ai"
+        ]
+      },
+      {
+        "site_id": "jakarta-globe",
+        "site_name": "Jakarta Globe",
+        "country": "ID",
+        "blocked_count": 10,
+        "blocked_uas": [
+          "AudigentAdBot",
+          "CCBot",
+          "FriendlyCrawler",
+          "Meta-ExternalAgent",
           "Scrapy",
-          "anthropic-ai",
-          "cohere-ai",
-          "magpie-crawler",
+          "YouBot",
+          "news-please",
           "omgili",
-          "omgilibot"
+          "omgilibot",
+          "peer39_crawler"
+        ]
+      },
+      {
+        "site_id": "tages-anzeiger",
+        "site_name": "Tages-Anzeiger",
+        "country": "CH",
+        "blocked_count": 10,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "BLEXBot",
+          "Bytespider",
+          "CCBot",
+          "ClaudeBot",
+          "GPTBot",
+          "Google-CloudVertexBot",
+          "Google-Extended",
+          "Meta-ExternalAgent"
         ]
       },
       {
@@ -7908,6 +9024,23 @@
         ]
       },
       {
+        "site_id": "el-telegrafo",
+        "site_name": "El Tel\u00e9grafo",
+        "country": "EC",
+        "blocked_count": 9,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "BLEXBot",
+          "CCBot",
+          "ClaudeBot",
+          "FacebookBot",
+          "GPTBot",
+          "Google-Extended",
+          "Meta-ExternalAgent"
+        ]
+      },
+      {
         "site_id": "fakt",
         "site_name": "Fakt",
         "country": "PL",
@@ -7956,22 +9089,6 @@
           "omgili",
           "omgilibot",
           "peer39_crawler"
-        ]
-      },
-      {
-        "site_id": "al-jazeera-english",
-        "site_name": "Al Jazeera English",
-        "country": "QA",
-        "blocked_count": 8,
-        "blocked_uas": [
-          "Bytespider",
-          "ChatGPT-User",
-          "Claude-Web",
-          "ClaudeBot",
-          "GPTBot",
-          "PerplexityBot",
-          "anthropic-ai",
-          "cohere-ai"
         ]
       },
       {
@@ -8085,6 +9202,36 @@
         ]
       },
       {
+        "site_id": "bernama",
+        "site_name": "Bernama",
+        "country": "MY",
+        "blocked_count": 7,
+        "blocked_uas": [
+          "Bytespider",
+          "CCBot",
+          "ChatGPT-User",
+          "ClaudeBot",
+          "Diffbot",
+          "GPTBot",
+          "anthropic-ai"
+        ]
+      },
+      {
+        "site_id": "la-jornada",
+        "site_name": "La Jornada",
+        "country": "MX",
+        "blocked_count": 7,
+        "blocked_uas": [
+          "Amazonbot",
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ClaudeBot",
+          "GPTBot",
+          "Meta-ExternalAgent"
+        ]
+      },
+      {
         "site_id": "livedoor-news",
         "site_name": "Livedoor News",
         "country": "JP",
@@ -8115,6 +9262,20 @@
         ]
       },
       {
+        "site_id": "aristegui-noticias",
+        "site_name": "Aristegui Noticias",
+        "country": "MX",
+        "blocked_count": 6,
+        "blocked_uas": [
+          "BLEXBot",
+          "CCBot",
+          "Scrapy",
+          "SeznamHomepageCrawler",
+          "TurnitinBot",
+          "magpie-crawler"
+        ]
+      },
+      {
         "site_id": "arzuw-news",
         "site_name": "Arzuw News",
         "country": "TM",
@@ -8140,20 +9301,6 @@
           "GPTBot",
           "Google-Extended",
           "anthropic-ai"
-        ]
-      },
-      {
-        "site_id": "expreso-ec",
-        "site_name": "Expreso",
-        "country": "EC",
-        "blocked_count": 6,
-        "blocked_uas": [
-          "BLEXBot",
-          "CCBot",
-          "TurnitinBot",
-          "ia_archiver",
-          "magpie-crawler",
-          "omgilibot"
         ]
       },
       {
@@ -8227,6 +9374,61 @@
         ]
       },
       {
+        "site_id": "politika",
+        "site_name": "Politika",
+        "country": "RS",
+        "blocked_count": 6,
+        "blocked_uas": [
+          "AwarioRssBot",
+          "AwarioSmartBot",
+          "BLEXBot",
+          "Scrapy",
+          "TurnitinBot",
+          "archive.org_bot"
+        ]
+      },
+      {
+        "site_id": "rio-times",
+        "site_name": "Rio Times",
+        "country": "BR",
+        "blocked_count": 6,
+        "blocked_uas": [
+          "Bytespider",
+          "ImagesiftBot",
+          "Scrapy",
+          "Timpibot",
+          "omgili",
+          "omgilibot"
+        ]
+      },
+      {
+        "site_id": "the-standard-th",
+        "site_name": "The Standard",
+        "country": "TH",
+        "blocked_count": 6,
+        "blocked_uas": [
+          "Applebot-Extended",
+          "Bytespider",
+          "CCBot",
+          "ClaudeBot",
+          "GPTBot",
+          "Meta-ExternalAgent"
+        ]
+      },
+      {
+        "site_id": "20-minuten-ch",
+        "site_name": "20 Minuten",
+        "country": "CH",
+        "blocked_count": 5,
+        "blocked_uas": [
+          "DataForSeoBot",
+          "Meta-ExternalAgent",
+          "Scrapy",
+          "magpie-crawler",
+          "peer39_crawler"
+        ]
+      },
+      {
         "site_id": "diena",
         "site_name": "Diena",
         "country": "LV",
@@ -8253,6 +9455,19 @@
         ]
       },
       {
+        "site_id": "global-new-light-of-myanmar",
+        "site_name": "The Global New Light of Myanmar",
+        "country": "MM",
+        "blocked_count": 5,
+        "blocked_uas": [
+          "ChatGPT-User",
+          "Claude-User",
+          "Meta-ExternalFetcher",
+          "MistralAI-User",
+          "Perplexity-User"
+        ]
+      },
+      {
         "site_id": "united-daily-news",
         "site_name": "\u5373\u6642/\u5a1b\u6a02 (United Daily News)",
         "country": "TW",
@@ -8266,27 +9481,51 @@
         ]
       },
       {
-        "site_id": "correio-da-manh",
-        "site_name": "Correio da Manh\u00e3",
-        "country": "PT",
+        "site_id": "al-arab-qa",
+        "site_name": "Al Arab (Qatar)",
+        "country": "QA",
         "blocked_count": 4,
         "blocked_uas": [
+          "BLEXBot",
           "CCBot",
-          "ChatGPT-User",
-          "GPTBot",
-          "Google-Extended"
+          "archive.org_bot",
+          "ia_archiver"
         ]
       },
       {
-        "site_id": "jornal-de-neg-cios",
-        "site_name": "Jornal de Neg\u00f3cios",
-        "country": "PT",
+        "site_id": "al-sharq-qa",
+        "site_name": "Al Sharq",
+        "country": "QA",
+        "blocked_count": 4,
+        "blocked_uas": [
+          "BLEXBot",
+          "CCBot",
+          "archive.org_bot",
+          "ia_archiver"
+        ]
+      },
+      {
+        "site_id": "hrt",
+        "site_name": "HRT (Hrvatska radiotelevizija)",
+        "country": "HR",
         "blocked_count": 4,
         "blocked_uas": [
           "CCBot",
           "ChatGPT-User",
           "GPTBot",
-          "Google-Extended"
+          "magpie-crawler"
+        ]
+      },
+      {
+        "site_id": "irish-examiner",
+        "site_name": "Irish Examiner",
+        "country": "IE",
+        "blocked_count": 4,
+        "blocked_uas": [
+          "CCBot",
+          "ChatGPT-User",
+          "GPTBot",
+          "ia_archiver"
         ]
       },
       {
@@ -8302,15 +9541,39 @@
         ]
       },
       {
-        "site_id": "pbs-newshour",
-        "site_name": "PBS NewsHour",
-        "country": "US",
+        "site_id": "sunstar",
+        "site_name": "SunStar",
+        "country": "PH",
         "blocked_count": 4,
         "blocked_uas": [
-          "Bytespider",
-          "CCBot",
+          "Claude-Web",
+          "ClaudeBot",
           "GPTBot",
-          "PerplexityBot"
+          "anthropic-ai"
+        ]
+      },
+      {
+        "site_id": "the-peninsula-qa",
+        "site_name": "The Peninsula",
+        "country": "QA",
+        "blocked_count": 4,
+        "blocked_uas": [
+          "BLEXBot",
+          "CCBot",
+          "archive.org_bot",
+          "ia_archiver"
+        ]
+      },
+      {
+        "site_id": "vecer",
+        "site_name": "Ve\u010der",
+        "country": "SI",
+        "blocked_count": 4,
+        "blocked_uas": [
+          "CCBot",
+          "ClaudeBot",
+          "GPTBot",
+          "anthropic-ai"
         ]
       },
       {
@@ -8325,6 +9588,17 @@
         ]
       },
       {
+        "site_id": "correio-da-manh",
+        "site_name": "Correio da Manh\u00e3",
+        "country": "PT",
+        "blocked_count": 3,
+        "blocked_uas": [
+          "CCBot",
+          "ChatGPT-User",
+          "GPTBot"
+        ]
+      },
+      {
         "site_id": "free-malaysia-today",
         "site_name": "Free Malaysia Today",
         "country": "MY",
@@ -8333,6 +9607,17 @@
           "Amazonbot",
           "Bytespider",
           "CCBot"
+        ]
+      },
+      {
+        "site_id": "jornal-de-neg-cios",
+        "site_name": "Jornal de Neg\u00f3cios",
+        "country": "PT",
+        "blocked_count": 3,
+        "blocked_uas": [
+          "CCBot",
+          "ChatGPT-User",
+          "GPTBot"
         ]
       },
       {
@@ -8358,6 +9643,17 @@
         ]
       },
       {
+        "site_id": "new-statesman",
+        "site_name": "New Statesman",
+        "country": "GB",
+        "blocked_count": 3,
+        "blocked_uas": [
+          "GPTBot",
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher"
+        ]
+      },
+      {
         "site_id": "tageblatt",
         "site_name": "Tageblatt",
         "country": "LU",
@@ -8365,6 +9661,16 @@
         "blocked_uas": [
           "CCBot",
           "ChatGPT-User",
+          "GPTBot"
+        ]
+      },
+      {
+        "site_id": "1news-nz",
+        "site_name": "1News (TVNZ)",
+        "country": "NZ",
+        "blocked_count": 2,
+        "blocked_uas": [
+          "CCBot",
           "GPTBot"
         ]
       },
@@ -8392,6 +9698,16 @@
         "site_id": "bt",
         "site_name": "BT",
         "country": "DK",
+        "blocked_count": 2,
+        "blocked_uas": [
+          "CCBot",
+          "GPTBot"
+        ]
+      },
+      {
+        "site_id": "caixin-global",
+        "site_name": "Caixin Global",
+        "country": "CN",
         "blocked_count": 2,
         "blocked_uas": [
           "CCBot",
@@ -8439,16 +9755,6 @@
         ]
       },
       {
-        "site_id": "lusa",
-        "site_name": "Lusa Ag\u00eancia de Not\u00edcias de Portugal",
-        "country": "PT",
-        "blocked_count": 2,
-        "blocked_uas": [
-          "ChatGPT-User",
-          "GPTBot"
-        ]
-      },
-      {
         "site_id": "rtve",
         "site_name": "RTVE",
         "country": "ES",
@@ -8479,6 +9785,26 @@
         ]
       },
       {
+        "site_id": "the-spinoff",
+        "site_name": "The Spinoff",
+        "country": "NZ",
+        "blocked_count": 2,
+        "blocked_uas": [
+          "Meta-ExternalAgent",
+          "Meta-ExternalFetcher"
+        ]
+      },
+      {
+        "site_id": "thejournal-ie",
+        "site_name": "TheJournal.ie",
+        "country": "IE",
+        "blocked_count": 2,
+        "blocked_uas": [
+          "ChatGPT-User",
+          "GPTBot"
+        ]
+      },
+      {
         "site_id": "24",
         "site_name": "24 \u0447\u0430\u0441\u0430",
         "country": "BG",
@@ -8488,12 +9814,39 @@
         ]
       },
       {
+        "site_id": "alyaoum24",
+        "site_name": "Alyaoum24",
+        "country": "MA",
+        "blocked_count": 1,
+        "blocked_uas": [
+          "BLEXBot"
+        ]
+      },
+      {
         "site_id": "antara-news",
         "site_name": "Antara News",
         "country": "ID",
         "blocked_count": 1,
         "blocked_uas": [
           "ClaudeBot"
+        ]
+      },
+      {
+        "site_id": "b92",
+        "site_name": "B92",
+        "country": "RS",
+        "blocked_count": 1,
+        "blocked_uas": [
+          "Bytespider"
+        ]
+      },
+      {
+        "site_id": "dvb-burmese",
+        "site_name": "DVB (Burmese)",
+        "country": "MM",
+        "blocked_count": 1,
+        "blocked_uas": [
+          "news-please"
         ]
       },
       {
@@ -8533,12 +9886,12 @@
         ]
       },
       {
-        "site_id": "japan-today",
-        "site_name": "Japan Today",
-        "country": "JP",
+        "site_id": "kronen-zeitung",
+        "site_name": "Kronen Zeitung",
+        "country": "AT",
         "blocked_count": 1,
         "blocked_uas": [
-          "ia_archiver"
+          "Meta-ExternalAgent"
         ]
       },
       {
@@ -8578,24 +9931,6 @@
         ]
       },
       {
-        "site_id": "tamil-murasu",
-        "site_name": "Tamil Murasu",
-        "country": "SG",
-        "blocked_count": 1,
-        "blocked_uas": [
-          "Google-Extended"
-        ]
-      },
-      {
-        "site_id": "the-star",
-        "site_name": "The Star",
-        "country": "MY",
-        "blocked_count": 1,
-        "blocked_uas": [
-          "Diffbot"
-        ]
-      },
-      {
         "site_id": "the-straits-times-print",
         "site_name": "The Straits Times Print",
         "country": "SG",
@@ -8625,16 +9960,22 @@
     ],
     "tdmrep": [
       {
+        "site_id": "kronen-zeitung",
+        "site_name": "Kronen Zeitung",
+        "country": "AT",
+        "url": "https://www.krone.at/.well-known/tdmrep.json"
+      },
+      {
+        "site_id": "le-parisien",
+        "site_name": "Le Parisien",
+        "country": "FR",
+        "url": "https://www.leparisien.fr/.well-known/tdmrep.json"
+      },
+      {
         "site_id": "ouest-france",
         "site_name": "Ouest-France",
         "country": "FR",
         "url": "https://www.ouest-france.fr/.well-known/tdmrep.json"
-      },
-      {
-        "site_id": "france24",
-        "site_name": "France24",
-        "country": "FR",
-        "url": "https://www.france24.com/fr/.well-known/tdmrep.json"
       },
       {
         "site_id": "le-figaro",
@@ -8643,10 +9984,10 @@
         "url": "http://www.lefigaro.fr/.well-known/tdmrep.json"
       },
       {
-        "site_id": "le-parisien",
-        "site_name": "Le Parisien",
+        "site_id": "france24",
+        "site_name": "France24",
         "country": "FR",
-        "url": "https://www.leparisien.fr/.well-known/tdmrep.json"
+        "url": "https://www.france24.com/fr/.well-known/tdmrep.json"
       },
       {
         "site_id": "france-televisions",
@@ -8659,6 +10000,12 @@
         "site_name": "IPTC",
         "country": "GB",
         "url": "https://iptc.org/.well-known/tdmrep.json"
+      },
+      {
+        "site_id": "verslo-inios",
+        "site_name": "Verslo \u017einios",
+        "country": "LT",
+        "url": "https://www.vz.lt/.well-known/tdmrep.json"
       },
       {
         "site_id": "nederlands-dagblad",
@@ -8723,13 +10070,6 @@
         "articles_total": 20
       },
       {
-        "site_id": "les-echos",
-        "site_name": "Les Echos",
-        "country": "FR",
-        "articles": 20,
-        "articles_total": 20
-      },
-      {
         "site_id": "nederlands-dagblad",
         "site_name": "Nederlands Dagblad",
         "country": "NL",
@@ -8737,11 +10077,25 @@
         "articles_total": 20
       },
       {
-        "site_id": "le-soir",
-        "site_name": "Le Soir",
-        "country": "BE",
-        "articles": 10,
-        "articles_total": 10
+        "site_id": "tages-anzeiger",
+        "site_name": "Tages-Anzeiger",
+        "country": "CH",
+        "articles": 20,
+        "articles_total": 20
+      },
+      {
+        "site_id": "visir-is",
+        "site_name": "V\u00edsir",
+        "country": "IS",
+        "articles": 20,
+        "articles_total": 20
+      },
+      {
+        "site_id": "le-point",
+        "site_name": "Le Point",
+        "country": "FR",
+        "articles": 5,
+        "articles_total": 20
       }
     ],
     "rsl": [
@@ -8759,6 +10113,22 @@
         "country": "GB",
         "license_urls": [
           "https://theguardian.com/license.xml"
+        ]
+      },
+      {
+        "site_id": "mbl-is",
+        "site_name": "Morgunbla\u00f0i\u00f0 (mbl.is)",
+        "country": "IS",
+        "license_urls": [
+          "https://mbl.is/rsl.xml?ilc_id=ILC-EZD1CB"
+        ]
+      },
+      {
+        "site_id": "ettoday",
+        "site_name": "ETtoday (\u6771\u68ee\u65b0\u805e\u96f2)",
+        "country": "TW",
+        "license_urls": [
+          "https://www.ettoday.net/rsl.xml"
         ]
       }
     ],
@@ -8780,15 +10150,15 @@
         "site_name": "Politiken",
         "country": "DK",
         "url": "http://politiken.dk/ai.txt"
+      },
+      {
+        "site_id": "ary-news",
+        "site_name": "ARY News",
+        "country": "PK",
+        "url": "https://arynews.tv/ai.txt"
       }
     ],
     "trust-txt-dta": [
-      {
-        "site_id": "apa",
-        "site_name": "Austria Presse Agentur (APA)",
-        "country": "AT",
-        "value": "no"
-      },
       {
         "site_id": "pap",
         "site_name": "PAP (Polska Agencja Prasowa)",
@@ -8803,6 +10173,30 @@
       }
     ],
     "content-signals": [
+      {
+        "site_id": "15min",
+        "site_name": "15min",
+        "country": "LT",
+        "ai_train": "no",
+        "ai_input": "yes",
+        "search": "yes"
+      },
+      {
+        "site_id": "ahram-online",
+        "site_name": "Ahram Online",
+        "country": "EG",
+        "ai_train": "no",
+        "ai_input": null,
+        "search": "yes"
+      },
+      {
+        "site_id": "al-thawra-sy",
+        "site_name": "Al-Thawra",
+        "country": "SY",
+        "ai_train": "no",
+        "ai_input": null,
+        "search": "yes"
+      },
       {
         "site_id": "articulo-66",
         "site_name": "Art\u00edculo 66",
@@ -8844,9 +10238,41 @@
         "search": "yes"
       },
       {
+        "site_id": "nation-africa-ke",
+        "site_name": "Daily Nation",
+        "country": "KE",
+        "ai_train": "no",
+        "ai_input": null,
+        "search": "yes"
+      },
+      {
+        "site_id": "daily-trust",
+        "site_name": "Daily Trust",
+        "country": "NG",
+        "ai_train": "no",
+        "ai_input": null,
+        "search": "yes"
+      },
+      {
         "site_id": "de-ware-tijd",
         "site_name": "De Ware Tijd",
         "country": "SR",
+        "ai_train": "no",
+        "ai_input": null,
+        "search": "yes"
+      },
+      {
+        "site_id": "delfi-lt",
+        "site_name": "Delfi (Lithuania)",
+        "country": "LT",
+        "ai_train": "no",
+        "ai_input": "yes",
+        "search": "yes"
+      },
+      {
+        "site_id": "dnevnik-hr",
+        "site_name": "Dnevnik.hr (Nova TV)",
+        "country": "HR",
         "ai_train": "no",
         "ai_input": null,
         "search": "yes"
@@ -8865,6 +10291,14 @@
         "country": "CR",
         "ai_train": "no",
         "ai_input": null,
+        "search": "yes"
+      },
+      {
+        "site_id": "i24news",
+        "site_name": "i24NEWS",
+        "country": "IL",
+        "ai_train": "no",
+        "ai_input": "yes",
         "search": "yes"
       },
       {
@@ -8892,9 +10326,17 @@
         "search": "yes"
       },
       {
-        "site_id": "libya-review",
-        "site_name": "Libya Review",
-        "country": "LY",
+        "site_id": "kenyans-co-ke",
+        "site_name": "Kenyans.co.ke",
+        "country": "KE",
+        "ai_train": "no",
+        "ai_input": null,
+        "search": "yes"
+      },
+      {
+        "site_id": "le-temps",
+        "site_name": "Le Temps",
+        "country": "CH",
         "ai_train": "no",
         "ai_input": null,
         "search": "yes"
@@ -8905,6 +10347,14 @@
         "country": "LT",
         "ai_train": null,
         "ai_input": "yes",
+        "search": "yes"
+      },
+      {
+        "site_id": "maroela-media",
+        "site_name": "Maroela Media",
+        "country": "ZA",
+        "ai_train": "no",
+        "ai_input": null,
         "search": "yes"
       },
       {
@@ -8924,9 +10374,33 @@
         "search": "yes"
       },
       {
+        "site_id": "new-straits-times",
+        "site_name": "New Straits Times",
+        "country": "MY",
+        "ai_train": "no",
+        "ai_input": "no",
+        "search": "yes"
+      },
+      {
         "site_id": "new-telegraph",
         "site_name": "New Telegraph",
         "country": "NG",
+        "ai_train": "no",
+        "ai_input": null,
+        "search": "yes"
+      },
+      {
+        "site_id": "newsroom-nz",
+        "site_name": "Newsroom",
+        "country": "NZ",
+        "ai_train": "no",
+        "ai_input": null,
+        "search": "yes"
+      },
+      {
+        "site_id": "north-press-agency",
+        "site_name": "North Press Agency",
+        "country": "SY",
         "ai_train": "no",
         "ai_input": null,
         "search": "yes"
@@ -8937,6 +10411,14 @@
         "country": "BG",
         "ai_train": "no",
         "ai_input": null,
+        "search": "yes"
+      },
+      {
+        "site_id": "nur-kz",
+        "site_name": "NUR.KZ",
+        "country": "KZ",
+        "ai_train": "no",
+        "ai_input": "yes",
         "search": "yes"
       },
       {
@@ -8953,6 +10435,22 @@
         "country": "JO",
         "ai_train": "no",
         "ai_input": null,
+        "search": "yes"
+      },
+      {
+        "site_id": "post-khmer",
+        "site_name": "Post Khmer",
+        "country": "KH",
+        "ai_train": "no",
+        "ai_input": null,
+        "search": "yes"
+      },
+      {
+        "site_id": "ruv-is",
+        "site_name": "R\u00daV",
+        "country": "IS",
+        "ai_train": "no",
+        "ai_input": "yes",
         "search": "yes"
       },
       {
@@ -8980,6 +10478,14 @@
         "search": "yes"
       },
       {
+        "site_id": "tal-cual",
+        "site_name": "Tal Cual",
+        "country": "VE",
+        "ai_train": "no",
+        "ai_input": null,
+        "search": "yes"
+      },
+      {
         "site_id": "tchadinfos",
         "site_name": "Tchadinfos",
         "country": "TD",
@@ -8996,11 +10502,43 @@
         "search": "yes"
       },
       {
+        "site_id": "global-new-light-of-myanmar",
+        "site_name": "The Global New Light of Myanmar",
+        "country": "MM",
+        "ai_train": "yes",
+        "ai_input": null,
+        "search": "yes"
+      },
+      {
         "site_id": "phnom-penh-post",
         "site_name": "The Phnom Penh Post",
         "country": "KH",
         "ai_train": "no",
         "ai_input": null,
+        "search": "yes"
+      },
+      {
+        "site_id": "syrian-observer",
+        "site_name": "The Syrian Observer",
+        "country": "SY",
+        "ai_train": "no",
+        "ai_input": null,
+        "search": "yes"
+      },
+      {
+        "site_id": "thmey-thmey",
+        "site_name": "Thmey Thmey",
+        "country": "KH",
+        "ai_train": "no",
+        "ai_input": null,
+        "search": "yes"
+      },
+      {
+        "site_id": "verslo-inios",
+        "site_name": "Verslo \u017einios",
+        "country": "LT",
+        "ai_train": "no",
+        "ai_input": "yes",
         "search": "yes"
       },
       {
@@ -9030,25 +10568,31 @@
     ],
     "noai-meta": [
       {
-        "site_id": "nederlands-dagblad",
-        "site_name": "Nederlands Dagblad",
-        "country": "NL",
-        "images": 20
-      },
-      {
         "site_id": "index-hu",
         "site_name": "Index.hu",
         "country": "HU",
-        "images": 17
+        "images": 18
+      },
+      {
+        "site_id": "nederlands-dagblad",
+        "site_name": "Nederlands Dagblad",
+        "country": "NL",
+        "images": 18
       },
       {
         "site_id": "livedoor-news",
         "site_name": "Livedoor News",
         "country": "JP",
-        "images": 1
+        "images": 3
       }
     ],
     "noarchive-meta": [
+      {
+        "site_id": "1news-nz",
+        "site_name": "1News (TVNZ)",
+        "country": "NZ",
+        "images": 20
+      },
       {
         "site_id": "abc",
         "site_name": "ABC",
@@ -9074,9 +10618,9 @@
         "images": 20
       },
       {
-        "site_id": "blick",
-        "site_name": "Blick",
-        "country": "CH",
+        "site_id": "bild",
+        "site_name": "Bild",
+        "country": "DE",
         "images": 20
       },
       {
@@ -9098,9 +10642,15 @@
         "images": 20
       },
       {
-        "site_id": "el-correo",
-        "site_name": "El Correo",
-        "country": "ES",
+        "site_id": "el-financiero-mx",
+        "site_name": "El Financiero",
+        "country": "MX",
+        "images": 20
+      },
+      {
+        "site_id": "ettoday",
+        "site_name": "ETtoday (\u6771\u68ee\u65b0\u805e\u96f2)",
+        "country": "TW",
         "images": 20
       },
       {
@@ -9128,9 +10678,9 @@
         "images": 20
       },
       {
-        "site_id": "ilta-sanomat",
-        "site_name": "Ilta-Sanomat",
-        "country": "FI",
+        "site_id": "i24news",
+        "site_name": "i24NEWS",
+        "country": "IL",
         "images": 20
       },
       {
@@ -9170,6 +10720,12 @@
         "images": 20
       },
       {
+        "site_id": "le-temps",
+        "site_name": "Le Temps",
+        "country": "CH",
+        "images": 20
+      },
+      {
         "site_id": "mainichi-shimbun",
         "site_name": "Mainichi Shimbun (\u6bce\u65e5\u65b0\u805e)",
         "country": "JP",
@@ -9182,21 +10738,39 @@
         "images": 20
       },
       {
-        "site_id": "nederlands-dagblad",
-        "site_name": "Nederlands Dagblad",
-        "country": "NL",
-        "images": 20
-      },
-      {
         "site_id": "neue-z-rcher-zeitung",
         "site_name": "Neue Z\u00fcrcher Zeitung",
         "country": "CH",
         "images": 20
       },
       {
+        "site_id": "nhk-news-web",
+        "site_name": "NHK News Web",
+        "country": "JP",
+        "images": 20
+      },
+      {
+        "site_id": "politiken",
+        "site_name": "Politiken",
+        "country": "DK",
+        "images": 20
+      },
+      {
         "site_id": "publinews-gt",
         "site_name": "Publinews Guatemala",
         "country": "GT",
+        "images": 20
+      },
+      {
+        "site_id": "pagina-12",
+        "site_name": "P\u00e1gina/12",
+        "country": "AR",
+        "images": 20
+      },
+      {
+        "site_id": "rtbf-info",
+        "site_name": "RTBF Info",
+        "country": "BE",
         "images": 20
       },
       {
@@ -9209,6 +10783,36 @@
         "site_id": "spiegel-online-german",
         "site_name": "Spiegel Online (German)",
         "country": "DE",
+        "images": 20
+      },
+      {
+        "site_id": "svenska-dagbladet",
+        "site_name": "Svenska Dagbladet",
+        "country": "SE",
+        "images": 20
+      },
+      {
+        "site_id": "sydney-morning-herald",
+        "site_name": "Sydney Morning Herald",
+        "country": "AU",
+        "images": 20
+      },
+      {
+        "site_id": "tages-anzeiger",
+        "site_name": "Tages-Anzeiger",
+        "country": "CH",
+        "images": 20
+      },
+      {
+        "site_id": "thanh-nien",
+        "site_name": "Thanh Nien",
+        "country": "VN",
+        "images": 20
+      },
+      {
+        "site_id": "the-age",
+        "site_name": "The Age",
+        "country": "AU",
         "images": 20
       },
       {
@@ -9230,9 +10834,15 @@
         "images": 20
       },
       {
-        "site_id": "trouw",
-        "site_name": "Trouw",
-        "country": "NL",
+        "site_id": "times-live",
+        "site_name": "Times Live",
+        "country": "ZA",
+        "images": 20
+      },
+      {
+        "site_id": "vg",
+        "site_name": "VG",
+        "country": "NO",
         "images": 20
       },
       {
@@ -9242,9 +10852,9 @@
         "images": 20
       },
       {
-        "site_id": "wired",
-        "site_name": "Wired",
-        "country": "US",
+        "site_id": "wdr",
+        "site_name": "Westdeutscher Rundfunk (WDR)",
+        "country": "DE",
         "images": 20
       },
       {
@@ -9260,81 +10870,87 @@
         "images": 20
       },
       {
-        "site_id": "aftenposten",
-        "site_name": "Aftenposten",
-        "country": "NO",
-        "images": 19
-      },
-      {
-        "site_id": "aftonbladet",
-        "site_name": "Aftonbladet",
-        "country": "SE",
-        "images": 19
-      },
-      {
-        "site_id": "bild",
-        "site_name": "Bild",
-        "country": "DE",
-        "images": 19
-      },
-      {
-        "site_id": "de-volkskrant",
-        "site_name": "de Volkskrant",
-        "country": "NL",
-        "images": 19
-      },
-      {
-        "site_id": "svenska-dagbladet",
-        "site_name": "Svenska Dagbladet",
-        "country": "SE",
-        "images": 19
-      },
-      {
-        "site_id": "sydney-morning-herald",
-        "site_name": "Sydney Morning Herald",
-        "country": "AU",
-        "images": 19
-      },
-      {
-        "site_id": "the-age",
-        "site_name": "The Age",
-        "country": "AU",
-        "images": 19
-      },
-      {
         "site_id": "united-daily-news",
         "site_name": "\u5373\u6642/\u5a1b\u6a02 (United Daily News)",
         "country": "TW",
+        "images": 20
+      },
+      {
+        "site_id": "blick",
+        "site_name": "Blick",
+        "country": "CH",
         "images": 19
       },
       {
-        "site_id": "politiken",
-        "site_name": "Politiken",
-        "country": "DK",
-        "images": 18
+        "site_id": "el-correo",
+        "site_name": "El Correo",
+        "country": "ES",
+        "images": 19
+      },
+      {
+        "site_id": "ilta-sanomat",
+        "site_name": "Ilta-Sanomat",
+        "country": "FI",
+        "images": 19
+      },
+      {
+        "site_id": "la-diaria",
+        "site_name": "la diaria",
+        "country": "UY",
+        "images": 19
+      },
+      {
+        "site_id": "wired",
+        "site_name": "Wired",
+        "country": "US",
+        "images": 19
       },
       {
         "site_id": "helsingin-sanomat",
         "site_name": "Helsingin Sanomat",
         "country": "FI",
+        "images": 18
+      },
+      {
+        "site_id": "nederlands-dagblad",
+        "site_name": "Nederlands Dagblad",
+        "country": "NL",
+        "images": 18
+      },
+      {
+        "site_id": "aftenposten",
+        "site_name": "Aftenposten",
+        "country": "NO",
         "images": 17
+      },
+      {
+        "site_id": "toronto-star",
+        "site_name": "Toronto Star",
+        "country": "CA",
+        "images": 16
+      },
+      {
+        "site_id": "nettavisen",
+        "site_name": "Nettavisen",
+        "country": "NO",
+        "images": 14
       },
       {
         "site_id": "new-zealand-herald",
         "site_name": "New Zealand Herald",
         "country": "NZ",
-        "images": 16
+        "images": 14
       },
       {
-        "site_id": "wdr",
-        "site_name": "Westdeutscher Rundfunk (WDR)",
-        "country": "DE",
-        "images": 16
+        "site_id": "aftonbladet",
+        "site_name": "Aftonbladet",
+        "country": "SE",
+        "images": 12
       },
       {
-        "site_id": "nhk-news-web",
-        "site_name": "NHK News Web",
-        "country": "JP",
+        "site_id": "irish-mirror",
+        "site_name": "Irish Mirror",
+        "country": "IE",
         "images": 12
       },
       {
@@ -9344,15 +10960,15 @@
         "images": 12
       },
       {
+        "site_id": "caixin-global",
+        "site_name": "Caixin Global",
+        "country": "CN",
+        "images": 11
+      },
+      {
         "site_id": "ekstra-bladet",
         "site_name": "Ekstra Bladet",
         "country": "DK",
-        "images": 10
-      },
-      {
-        "site_id": "jiji-press",
-        "site_name": "Jiji Press",
-        "country": "JP",
         "images": 10
       },
       {
@@ -9362,27 +10978,15 @@
         "images": 10
       },
       {
-        "site_id": "le-soir",
-        "site_name": "Le Soir",
-        "country": "BE",
-        "images": 10
-      },
-      {
-        "site_id": "nettavisen",
-        "site_name": "Nettavisen",
-        "country": "NO",
-        "images": 10
-      },
-      {
         "site_id": "npr",
         "site_name": "NPR",
         "country": "US",
         "images": 10
       },
       {
-        "site_id": "toronto-star",
-        "site_name": "Toronto Star",
-        "country": "CA",
+        "site_id": "jiji-press",
+        "site_name": "Jiji Press",
+        "country": "JP",
         "images": 9
       },
       {
@@ -9392,15 +10996,27 @@
         "images": 8
       },
       {
-        "site_id": "delfi",
-        "site_name": "Delfi",
-        "country": "EE",
+        "site_id": "la-libre-be",
+        "site_name": "La Libre Belgique",
+        "country": "BE",
         "images": 7
+      },
+      {
+        "site_id": "delfi-lt",
+        "site_name": "Delfi (Lithuania)",
+        "country": "LT",
+        "images": 6
       },
       {
         "site_id": "expressen",
         "site_name": "Expressen",
         "country": "SE",
+        "images": 5
+      },
+      {
+        "site_id": "le-point",
+        "site_name": "Le Point",
+        "country": "FR",
         "images": 5
       },
       {
@@ -9416,16 +11032,28 @@
         "images": 4
       },
       {
-        "site_id": "s-ddeutsche-zeitung",
-        "site_name": "S\u00fcddeutsche Zeitung",
-        "country": "DE",
+        "site_id": "delfi",
+        "site_name": "Delfi",
+        "country": "EE",
         "images": 4
       },
       {
-        "site_id": "vg",
-        "site_name": "VG",
-        "country": "NO",
+        "site_id": "s-ddeutsche-zeitung",
+        "site_name": "S\u00fcddeutsche Zeitung",
+        "country": "DE",
         "images": 3
+      },
+      {
+        "site_id": "aktuality-sk",
+        "site_name": "aktuality.sk",
+        "country": "SK",
+        "images": 2
+      },
+      {
+        "site_id": "heise-online",
+        "site_name": "Heise Online",
+        "country": "DE",
+        "images": 2
       },
       {
         "site_id": "postimees",
@@ -9434,27 +11062,21 @@
         "images": 2
       },
       {
-        "site_id": "aktuality-sk",
-        "site_name": "aktuality.sk",
-        "country": "SK",
+        "site_id": "apollo-lv",
+        "site_name": "Apollo.lv",
+        "country": "LV",
         "images": 1
       },
       {
-        "site_id": "brujula-digital",
-        "site_name": "Br\u00fajula Digital",
-        "country": "BO",
+        "site_id": "die-welt",
+        "site_name": "Die Welt",
+        "country": "DE",
         "images": 1
       },
       {
-        "site_id": "ettoday",
-        "site_name": "ETtoday (\u6771\u68ee\u65b0\u805e\u96f2)",
-        "country": "TW",
-        "images": 1
-      },
-      {
-        "site_id": "lidov-noviny",
-        "site_name": "Lidov\u00e9 noviny",
-        "country": "CZ",
+        "site_id": "hrt",
+        "site_name": "HRT (Hrvatska radiotelevizija)",
+        "country": "HR",
         "images": 1
       },
       {
@@ -9464,9 +11086,33 @@
         "images": 1
       },
       {
+        "site_id": "new-york-post",
+        "site_name": "New York Post",
+        "country": "US",
+        "images": 1
+      },
+      {
+        "site_id": "ny-times",
+        "site_name": "NY Times",
+        "country": "US",
+        "images": 1
+      },
+      {
+        "site_id": "te-ao-maori-news",
+        "site_name": "Te Ao Maori News",
+        "country": "NZ",
+        "images": 1
+      },
+      {
         "site_id": "times-of-malta",
         "site_name": "Times of Malta",
         "country": "MT",
+        "images": 1
+      },
+      {
+        "site_id": "tvnet-lv",
+        "site_name": "TVNET",
+        "country": "LV",
         "images": 1
       }
     ],
@@ -9475,13 +11121,37 @@
         "site_id": "spectator",
         "site_name": "Spectator",
         "country": "GB",
-        "images": 14
+        "images": 9
+      },
+      {
+        "site_id": "post-khmer",
+        "site_name": "Post Khmer",
+        "country": "KH",
+        "images": 8
       },
       {
         "site_id": "observer-com",
         "site_name": "Observer.com",
         "country": "US",
-        "images": 8
+        "images": 7
+      },
+      {
+        "site_id": "blikk",
+        "site_name": "Blikk",
+        "country": "HU",
+        "images": 6
+      },
+      {
+        "site_id": "new-statesman",
+        "site_name": "New Statesman",
+        "country": "GB",
+        "images": 6
+      },
+      {
+        "site_id": "focus-online",
+        "site_name": "FOCUS Online",
+        "country": "DE",
+        "images": 5
       },
       {
         "site_id": "national-post",
@@ -9490,10 +11160,16 @@
         "images": 5
       },
       {
+        "site_id": "dv-is",
+        "site_name": "DV",
+        "country": "IS",
+        "images": 3
+      },
+      {
         "site_id": "egemen-qazaqstan",
         "site_name": "Egemen Qazaqstan",
         "country": "KZ",
-        "images": 4
+        "images": 3
       },
       {
         "site_id": "npr",
@@ -9502,27 +11178,21 @@
         "images": 3
       },
       {
-        "site_id": "propublica",
-        "site_name": "ProPublica",
-        "country": "US",
-        "images": 3
-      },
-      {
-        "site_id": "blikk",
-        "site_name": "Blikk",
-        "country": "HU",
+        "site_id": "1news-nz",
+        "site_name": "1News (TVNZ)",
+        "country": "NZ",
         "images": 2
       },
       {
-        "site_id": "chicago-tribune",
-        "site_name": "Chicago Tribune",
-        "country": "US",
+        "site_id": "ruv-is",
+        "site_name": "R\u00daV",
+        "country": "IS",
         "images": 2
       },
       {
-        "site_id": "city-am",
-        "site_name": "City AM",
-        "country": "GB",
+        "site_id": "arutz-sheva",
+        "site_name": "Arutz Sheva (Israel National News)",
+        "country": "IL",
         "images": 1
       },
       {
@@ -9532,27 +11202,63 @@
         "images": 1
       },
       {
-        "site_id": "die-presse",
-        "site_name": "Die Presse",
-        "country": "AT",
+        "site_id": "danas",
+        "site_name": "Danas",
+        "country": "RS",
         "images": 1
       },
       {
-        "site_id": "focus-online",
-        "site_name": "FOCUS Online",
-        "country": "DE",
+        "site_id": "dnevnik-si",
+        "site_name": "Dnevnik (Slovenia)",
+        "country": "SI",
         "images": 1
       },
       {
-        "site_id": "phileleftheros",
-        "site_name": "Phileleftheros",
-        "country": "CY",
+        "site_id": "ertnews-gr",
+        "site_name": "ERT News",
+        "country": "GR",
         "images": 1
       },
       {
-        "site_id": "s-ddeutsche-zeitung",
-        "site_name": "S\u00fcddeutsche Zeitung",
-        "country": "DE",
+        "site_id": "global-times",
+        "site_name": "Global Times",
+        "country": "CN",
+        "images": 1
+      },
+      {
+        "site_id": "hrt",
+        "site_name": "HRT (Hrvatska radiotelevizija)",
+        "country": "HR",
+        "images": 1
+      },
+      {
+        "site_id": "kurir",
+        "site_name": "Kurir",
+        "country": "RS",
+        "images": 1
+      },
+      {
+        "site_id": "mwananchi",
+        "site_name": "Mwananchi",
+        "country": "TZ",
+        "images": 1
+      },
+      {
+        "site_id": "newsbook-mt",
+        "site_name": "Newsbook",
+        "country": "MT",
+        "images": 1
+      },
+      {
+        "site_id": "the-japan-times",
+        "site_name": "The Japan Times",
+        "country": "JP",
+        "images": 1
+      },
+      {
+        "site_id": "vecer",
+        "site_name": "Ve\u010der",
+        "country": "SI",
         "images": 1
       }
     ],
@@ -9561,7 +11267,7 @@
         "site_id": "iptc",
         "site_name": "IPTC",
         "country": "GB",
-        "images": 4
+        "images": 2
       }
     ]
   }

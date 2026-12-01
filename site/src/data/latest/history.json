@@ -95,5 +95,20 @@
       "other_invalid": 7,
       "modified": 2
     }
+  },
+  {
+    "run_id": "2026-12-01T021834Z",
+    "started_at": "2026-12-01T02:18:34.364179+00:00",
+    "site_count": 645,
+    "image_count": 10511,
+    "mean_score": 4.74,
+    "images_with_iptc": 994,
+    "pct_with_iptc": 9.5,
+    "images_with_c2pa": 61,
+    "pct_with_c2pa": 0.584,
+    "c2pa_outcomes": {
+      "valid": 54,
+      "modified": 7
+    }
   }
 ]

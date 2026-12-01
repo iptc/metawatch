@@ -1,19 +1,19 @@
 {
-  "image_count_total": 7350,
-  "image_count_with_c2pa": 40,
-  "pct_with_c2pa": 0.54,
+  "image_count_total": 10511,
+  "image_count_with_c2pa": 61,
+  "pct_with_c2pa": 0.58,
   "by_outcome": [
     {
       "outcome": "valid",
-      "images": 30
+      "images": 54
     },
     {
       "outcome": "modified",
-      "images": 2
+      "images": 7
     },
     {
       "outcome": "expired",
-      "images": 1
+      "images": 0
     },
     {
       "outcome": "untrusted_issuer",
@@ -21,186 +21,274 @@
     },
     {
       "outcome": "other_invalid",
-      "images": 7
+      "images": 0
     }
   ],
   "by_signer": [
     {
       "signer": "OpenAI OpCo, LLC",
-      "images": 19
+      "images": 25
     },
     {
       "signer": "Adobe Inc.",
-      "images": 9
-    },
-    {
-      "signer": "International Press Telecommunications Council",
-      "images": 4
-    },
-    {
-      "signer": "Canva",
-      "images": 3
+      "images": 24
     },
     {
       "signer": "Google LLC",
+      "images": 5
+    },
+    {
+      "signer": "International Press Telecommunications Council",
       "images": 2
     },
     {
-      "signer": "vivo Mobile Communication Co., Ltd.",
-      "images": 1
-    },
-    {
       "signer": "Self-signed ephemeral certificate (Content Authenticity SDK) -- LOCAL USE ONLY",
+      "images": 2
+    },
+    {
+      "signer": "Fynd",
       "images": 1
     },
     {
-      "signer": "Automattic",
+      "signer": "Capture One",
+      "images": 1
+    },
+    {
+      "signer": "Microsoft Paint app User",
       "images": 1
     }
   ],
   "by_validation_state": [
     {
       "state": "Valid",
-      "images": 30
+      "images": 54
     },
     {
       "state": "Invalid",
-      "images": 10
+      "images": 7
     }
   ],
   "top_sites": [
     {
+      "site_id": "irrawaddy-burmese",
+      "site_name": "The Irrawaddy (Burmese)",
+      "country": "MM",
+      "images_with_c2pa": 10,
+      "images_analysed": 15,
+      "pct_with_c2pa": 66.67
+    },
+    {
       "site_id": "iptc",
       "site_name": "IPTC",
       "country": "GB",
-      "images_with_c2pa": 4,
-      "images_analysed": 5,
-      "pct_with_c2pa": 80.0
+      "images_with_c2pa": 2,
+      "images_analysed": 3,
+      "pct_with_c2pa": 66.67
     },
     {
       "site_id": "die-republikein",
       "site_name": "Die Republikein",
       "country": "NA",
-      "images_with_c2pa": 9,
+      "images_with_c2pa": 7,
       "images_analysed": 20,
-      "pct_with_c2pa": 45.0
-    },
-    {
-      "site_id": "mauriactu",
-      "site_name": "Mauriactu",
-      "country": "MR",
-      "images_with_c2pa": 4,
-      "images_analysed": 9,
-      "pct_with_c2pa": 44.44
-    },
-    {
-      "site_id": "libya-review",
-      "site_name": "Libya Review",
-      "country": "LY",
-      "images_with_c2pa": 3,
-      "images_analysed": 10,
-      "pct_with_c2pa": 30.0
+      "pct_with_c2pa": 35.0
     },
     {
       "site_id": "kurdistan24",
       "site_name": "Kurdistan 24",
       "country": "IQ",
-      "images_with_c2pa": 4,
+      "images_with_c2pa": 6,
       "images_analysed": 20,
-      "pct_with_c2pa": 20.0
-    },
-    {
-      "site_id": "el-comercio-ec",
-      "site_name": "El Comercio (Ecuador)",
-      "country": "EC",
-      "images_with_c2pa": 3,
-      "images_analysed": 20,
-      "pct_with_c2pa": 15.0
-    },
-    {
-      "site_id": "egemen-qazaqstan",
-      "site_name": "Egemen Qazaqstan",
-      "country": "KZ",
-      "images_with_c2pa": 2,
-      "images_analysed": 20,
-      "pct_with_c2pa": 10.0
-    },
-    {
-      "site_id": "la-patilla",
-      "site_name": "La Patilla",
-      "country": "VE",
-      "images_with_c2pa": 2,
-      "images_analysed": 20,
-      "pct_with_c2pa": 10.0
-    },
-    {
-      "site_id": "arzuw-news",
-      "site_name": "Arzuw News",
-      "country": "TM",
-      "images_with_c2pa": 1,
-      "images_analysed": 10,
-      "pct_with_c2pa": 10.0
-    },
-    {
-      "site_id": "daily-news-tz",
-      "site_name": "Daily News",
-      "country": "TZ",
-      "images_with_c2pa": 1,
-      "images_analysed": 10,
-      "pct_with_c2pa": 10.0
-    },
-    {
-      "site_id": "dca-gt",
-      "site_name": "Diario de Centro Am\u00e9rica",
-      "country": "GT",
-      "images_with_c2pa": 1,
-      "images_analysed": 10,
-      "pct_with_c2pa": 10.0
+      "pct_with_c2pa": 30.0
     },
     {
       "site_id": "gabonactu",
       "site_name": "Gabon Actu",
       "country": "GA",
+      "images_with_c2pa": 2,
+      "images_analysed": 10,
+      "pct_with_c2pa": 20.0
+    },
+    {
+      "site_id": "ariana-news",
+      "site_name": "Ariana News",
+      "country": "AF",
+      "images_with_c2pa": 3,
+      "images_analysed": 20,
+      "pct_with_c2pa": 15.0
+    },
+    {
+      "site_id": "la-prensa-pa",
+      "site_name": "La Prensa",
+      "country": "PA",
+      "images_with_c2pa": 3,
+      "images_analysed": 20,
+      "pct_with_c2pa": 15.0
+    },
+    {
+      "site_id": "the-standard-th",
+      "site_name": "The Standard",
+      "country": "TH",
+      "images_with_c2pa": 3,
+      "images_analysed": 20,
+      "pct_with_c2pa": 15.0
+    },
+    {
+      "site_id": "le-pays-td",
+      "site_name": "Le Pays",
+      "country": "TD",
+      "images_with_c2pa": 1,
+      "images_analysed": 9,
+      "pct_with_c2pa": 11.11
+    },
+    {
+      "site_id": "al-thawra-sy",
+      "site_name": "Al-Thawra",
+      "country": "SY",
+      "images_with_c2pa": 2,
+      "images_analysed": 20,
+      "pct_with_c2pa": 10.0
+    },
+    {
+      "site_id": "kathmandu-post",
+      "site_name": "The Kathmandu Post",
+      "country": "NP",
+      "images_with_c2pa": 2,
+      "images_analysed": 20,
+      "pct_with_c2pa": 10.0
+    },
+    {
+      "site_id": "mi-diario",
+      "site_name": "Mi Diario",
+      "country": "PA",
+      "images_with_c2pa": 2,
+      "images_analysed": 20,
+      "pct_with_c2pa": 10.0
+    },
+    {
+      "site_id": "protothema-gr",
+      "site_name": "\u03a0\u03c1\u03ce\u03c4\u03bf \u0398\u03ad\u03bc\u03b1",
+      "country": "GR",
+      "images_with_c2pa": 2,
+      "images_analysed": 20,
+      "pct_with_c2pa": 10.0
+    },
+    {
+      "site_id": "spectator",
+      "site_name": "Spectator",
+      "country": "GB",
+      "images_with_c2pa": 2,
+      "images_analysed": 20,
+      "pct_with_c2pa": 10.0
+    },
+    {
+      "site_id": "kt-press",
+      "site_name": "KT Press",
+      "country": "RW",
       "images_with_c2pa": 1,
       "images_analysed": 10,
       "pct_with_c2pa": 10.0
     },
     {
-      "site_id": "rappler",
-      "site_name": "Rappler",
-      "country": "PH",
+      "site_id": "malaysiakini",
+      "site_name": "Malaysiakini",
+      "country": "MY",
       "images_with_c2pa": 1,
       "images_analysed": 10,
       "pct_with_c2pa": 10.0
     },
     {
-      "site_id": "nhk-news-web",
-      "site_name": "NHK News Web",
+      "site_id": "new-era-na",
+      "site_name": "New Era",
+      "country": "NA",
+      "images_with_c2pa": 1,
+      "images_analysed": 10,
+      "pct_with_c2pa": 10.0
+    },
+    {
+      "site_id": "syrian-observer",
+      "site_name": "The Syrian Observer",
+      "country": "SY",
+      "images_with_c2pa": 1,
+      "images_analysed": 12,
+      "pct_with_c2pa": 8.33
+    },
+    {
+      "site_id": "libya-herald",
+      "site_name": "Libya Herald",
+      "country": "LY",
+      "images_with_c2pa": 1,
+      "images_analysed": 18,
+      "pct_with_c2pa": 5.56
+    },
+    {
+      "site_id": "icilome",
+      "site_name": "IciLome",
+      "country": "TG",
+      "images_with_c2pa": 1,
+      "images_analysed": 19,
+      "pct_with_c2pa": 5.26
+    },
+    {
+      "site_id": "arab-news",
+      "site_name": "Arab News",
+      "country": "SA",
+      "images_with_c2pa": 1,
+      "images_analysed": 20,
+      "pct_with_c2pa": 5.0
+    },
+    {
+      "site_id": "asia-plus",
+      "site_name": "Asia-Plus",
+      "country": "TJ",
+      "images_with_c2pa": 1,
+      "images_analysed": 20,
+      "pct_with_c2pa": 5.0
+    },
+    {
+      "site_id": "businessday-ng",
+      "site_name": "BusinessDay (Nigeria)",
+      "country": "NG",
+      "images_with_c2pa": 1,
+      "images_analysed": 20,
+      "pct_with_c2pa": 5.0
+    },
+    {
+      "site_id": "el-mostrador",
+      "site_name": "El Mostrador",
+      "country": "CL",
+      "images_with_c2pa": 1,
+      "images_analysed": 20,
+      "pct_with_c2pa": 5.0
+    },
+    {
+      "site_id": "ettoday",
+      "site_name": "ETtoday (\u6771\u68ee\u65b0\u805e\u96f2)",
+      "country": "TW",
+      "images_with_c2pa": 1,
+      "images_analysed": 20,
+      "pct_with_c2pa": 5.0
+    },
+    {
+      "site_id": "new-straits-times",
+      "site_name": "New Straits Times",
+      "country": "MY",
+      "images_with_c2pa": 1,
+      "images_analysed": 20,
+      "pct_with_c2pa": 5.0
+    },
+    {
+      "site_id": "rocketnews24",
+      "site_name": "RocketNews24",
       "country": "JP",
       "images_with_c2pa": 1,
-      "images_analysed": 15,
-      "pct_with_c2pa": 6.67
-    },
-    {
-      "site_id": "cyprus-mail",
-      "site_name": "Cyprus Mail",
-      "country": "CY",
-      "images_with_c2pa": 1,
       "images_analysed": 20,
       "pct_with_c2pa": 5.0
     },
     {
-      "site_id": "heise-online",
-      "site_name": "Heise Online",
-      "country": "DE",
-      "images_with_c2pa": 1,
-      "images_analysed": 20,
-      "pct_with_c2pa": 5.0
-    },
-    {
-      "site_id": "khaama-press",
-      "site_name": "Khaama Press",
-      "country": "AF",
+      "site_id": "the-citizen-tz",
+      "site_name": "The Citizen",
+      "country": "TZ",
       "images_with_c2pa": 1,
       "images_analysed": 20,
       "pct_with_c2pa": 5.0

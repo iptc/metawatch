@@ -1,237 +1,315 @@
 [
   {
-    "country": "DE",
-    "site_count": 19,
-    "scored_site_count": 17,
-    "mean_score": 19.63
-  },
-  {
-    "country": "SE",
-    "site_count": 5,
-    "scored_site_count": 5,
-    "mean_score": 19.5
-  },
-  {
     "country": "NL",
     "site_count": 4,
-    "scored_site_count": 4,
-    "mean_score": 17.5
-  },
-  {
-    "country": "FR",
-    "site_count": 13,
-    "scored_site_count": 10,
-    "mean_score": 17.1
-  },
-  {
-    "country": "LV",
-    "site_count": 8,
-    "scored_site_count": 7,
-    "mean_score": 13.21
-  },
-  {
-    "country": "US",
-    "site_count": 27,
-    "scored_site_count": 21,
-    "mean_score": 12.88
+    "scored_site_count": 3,
+    "mean_score": 24.07
   },
   {
     "country": "PT",
-    "site_count": 6,
-    "scored_site_count": 4,
-    "mean_score": 12.34
-  },
-  {
-    "country": "CA",
-    "site_count": 8,
-    "scored_site_count": 8,
-    "mean_score": 11.82
-  },
-  {
-    "country": "AO",
-    "site_count": 2,
-    "scored_site_count": 2,
-    "mean_score": 11.25
-  },
-  {
-    "country": "GT",
-    "site_count": 6,
-    "scored_site_count": 5,
-    "mean_score": 11.0
-  },
-  {
-    "country": "AT",
-    "site_count": 9,
-    "scored_site_count": 8,
-    "mean_score": 10.49
-  },
-  {
-    "country": "PY",
-    "site_count": 3,
+    "site_count": 5,
     "scored_site_count": 3,
-    "mean_score": 10.42
+    "mean_score": 22.92
   },
   {
-    "country": "VE",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 10.42
-  },
-  {
-    "country": "SI",
-    "site_count": 4,
-    "scored_site_count": 3,
-    "mean_score": 10.0
+    "country": "DE",
+    "site_count": 19,
+    "scored_site_count": 16,
+    "mean_score": 20.1
   },
   {
     "country": "NO",
     "site_count": 6,
     "scored_site_count": 6,
-    "mean_score": 9.17
+    "mean_score": 15.15
   },
   {
-    "country": "LU",
-    "site_count": 7,
+    "country": "SE",
+    "site_count": 5,
+    "scored_site_count": 5,
+    "mean_score": 14.83
+  },
+  {
+    "country": "AT",
+    "site_count": 8,
     "scored_site_count": 7,
-    "mean_score": 6.96
+    "mean_score": 13.4
   },
   {
-    "country": "NI",
-    "site_count": 7,
-    "scored_site_count": 4,
-    "mean_score": 6.25
+    "country": "FR",
+    "site_count": 13,
+    "scored_site_count": 9,
+    "mean_score": 13.34
+  },
+  {
+    "country": "LV",
+    "site_count": 8,
+    "scored_site_count": 8,
+    "mean_score": 12.03
+  },
+  {
+    "country": "US",
+    "site_count": 27,
+    "scored_site_count": 21,
+    "mean_score": 12.02
+  },
+  {
+    "country": "SI",
+    "site_count": 9,
+    "scored_site_count": 8,
+    "mean_score": 11.09
   },
   {
     "country": "SA",
     "site_count": 7,
     "scored_site_count": 5,
-    "mean_score": 6.25
+    "mean_score": 10.75
   },
   {
-    "country": "UY",
-    "site_count": 1,
-    "scored_site_count": 1,
-    "mean_score": 6.25
+    "country": "CA",
+    "site_count": 8,
+    "scored_site_count": 8,
+    "mean_score": 10.47
   },
   {
-    "country": "GB",
-    "site_count": 25,
-    "scored_site_count": 18,
-    "mean_score": 5.92
+    "country": "RO",
+    "site_count": 7,
+    "scored_site_count": 7,
+    "mean_score": 9.64
   },
   {
-    "country": "HU",
-    "site_count": 10,
-    "scored_site_count": 10,
-    "mean_score": 5.78
+    "country": "IE",
+    "site_count": 6,
+    "scored_site_count": 6,
+    "mean_score": 9.17
   },
   {
-    "country": "CY",
+    "country": "IS",
+    "site_count": 6,
+    "scored_site_count": 6,
+    "mean_score": 9.17
+  },
+  {
+    "country": "GT",
+    "site_count": 6,
+    "scored_site_count": 5,
+    "mean_score": 8.5
+  },
+  {
+    "country": "GR",
+    "site_count": 8,
+    "scored_site_count": 8,
+    "mean_score": 8.12
+  },
+  {
+    "country": "NI",
     "site_count": 7,
     "scored_site_count": 5,
-    "mean_score": 5.0
-  },
-  {
-    "country": "KH",
-    "site_count": 4,
-    "scored_site_count": 2,
-    "mean_score": 5.0
-  },
-  {
-    "country": "MM",
-    "site_count": 2,
-    "scored_site_count": 2,
-    "mean_score": 5.0
+    "mean_score": 7.59
   },
   {
     "country": "CR",
     "site_count": 8,
     "scored_site_count": 8,
-    "mean_score": 4.84
+    "mean_score": 6.88
   },
   {
-    "country": "KZ",
-    "site_count": 5,
+    "country": "IL",
+    "site_count": 9,
+    "scored_site_count": 9,
+    "mean_score": 6.79
+  },
+  {
+    "country": "MY",
+    "site_count": 6,
+    "scored_site_count": 6,
+    "mean_score": 6.67
+  },
+  {
+    "country": "UY",
+    "site_count": 8,
+    "scored_site_count": 6,
+    "mean_score": 6.34
+  },
+  {
+    "country": "CY",
+    "site_count": 7,
     "scored_site_count": 5,
-    "mean_score": 4.71
+    "mean_score": 6.25
   },
   {
-    "country": "EC",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 4.39
+    "country": "GB",
+    "site_count": 25,
+    "scored_site_count": 17,
+    "mean_score": 6.1
+  },
+  {
+    "country": "RS",
+    "site_count": 7,
+    "scored_site_count": 7,
+    "mean_score": 5.97
   },
   {
     "country": "JP",
     "site_count": 19,
-    "scored_site_count": 17,
-    "mean_score": 4.19
+    "scored_site_count": 16,
+    "mean_score": 5.16
   },
   {
-    "country": "GR",
+    "country": "HU",
+    "site_count": 10,
+    "scored_site_count": 10,
+    "mean_score": 5.08
+  },
+  {
+    "country": "TW",
+    "site_count": 4,
+    "scored_site_count": 4,
+    "mean_score": 4.69
+  },
+  {
+    "country": "HR",
+    "site_count": 9,
+    "scored_site_count": 9,
+    "mean_score": 4.58
+  },
+  {
+    "country": "AO",
+    "site_count": 6,
+    "scored_site_count": 6,
+    "mean_score": 4.54
+  },
+  {
+    "country": "CL",
+    "site_count": 6,
+    "scored_site_count": 5,
+    "mean_score": 4.5
+  },
+  {
+    "country": "PA",
     "site_count": 3,
     "scored_site_count": 3,
     "mean_score": 4.17
   },
   {
-    "country": "TM",
+    "country": "NZ",
+    "site_count": 9,
+    "scored_site_count": 8,
+    "mean_score": 4.06
+  },
+  {
+    "country": "MM",
+    "site_count": 5,
+    "scored_site_count": 5,
+    "mean_score": 4.0
+  },
+  {
+    "country": "SK",
     "site_count": 6,
-    "scored_site_count": 4,
+    "scored_site_count": 6,
+    "mean_score": 3.96
+  },
+  {
+    "country": "CG",
+    "site_count": 3,
+    "scored_site_count": 2,
     "mean_score": 3.75
   },
   {
-    "country": "BJ",
+    "country": "DO",
     "site_count": 3,
     "scored_site_count": 3,
-    "mean_score": 3.54
+    "mean_score": 3.75
   },
   {
-    "country": "AU",
-    "site_count": 11,
+    "country": "NP",
+    "site_count": 1,
+    "scored_site_count": 1,
+    "mean_score": 3.75
+  },
+  {
+    "country": "LU",
+    "site_count": 7,
+    "scored_site_count": 6,
+    "mean_score": 3.73
+  },
+  {
+    "country": "KE",
+    "site_count": 6,
+    "scored_site_count": 6,
+    "mean_score": 3.57
+  },
+  {
+    "country": "MT",
+    "site_count": 7,
     "scored_site_count": 5,
-    "mean_score": 3.5
+    "mean_score": 3.53
   },
   {
-    "country": "HR",
+    "country": "TJ",
     "site_count": 4,
     "scored_site_count": 3,
     "mean_score": 3.33
   },
   {
-    "country": "CL",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 3.14
-  },
-  {
-    "country": "NZ",
-    "site_count": 3,
-    "scored_site_count": 2,
+    "country": "KZ",
+    "site_count": 4,
+    "scored_site_count": 4,
     "mean_score": 3.12
   },
   {
-    "country": "DZ",
-    "site_count": 4,
-    "scored_site_count": 3,
-    "mean_score": 2.5
+    "country": "VE",
+    "site_count": 7,
+    "scored_site_count": 4,
+    "mean_score": 3.12
   },
   {
-    "country": "SY",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 2.5
-  },
-  {
-    "country": "IL",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 2.38
-  },
-  {
-    "country": "UA",
+    "country": "LT",
     "site_count": 6,
+    "scored_site_count": 6,
+    "mean_score": 2.92
+  },
+  {
+    "country": "AU",
+    "site_count": 11,
     "scored_site_count": 5,
-    "mean_score": 2.36
+    "mean_score": 2.75
+  },
+  {
+    "country": "PY",
+    "site_count": 7,
+    "scored_site_count": 6,
+    "mean_score": 2.64
+  },
+  {
+    "country": "AE",
+    "site_count": 8,
+    "scored_site_count": 7,
+    "mean_score": 2.5
+  },
+  {
+    "country": "UG",
+    "site_count": 2,
+    "scored_site_count": 2,
+    "mean_score": 2.5
+  },
+  {
+    "country": "BR",
+    "site_count": 7,
+    "scored_site_count": 7,
+    "mean_score": 2.32
+  },
+  {
+    "country": "DZ",
+    "site_count": 8,
+    "scored_site_count": 7,
+    "mean_score": 2.32
+  },
+  {
+    "country": "MG",
+    "site_count": 3,
+    "scored_site_count": 2,
+    "mean_score": 2.21
   },
   {
     "country": "CD",
@@ -240,70 +318,118 @@
     "mean_score": 2.08
   },
   {
-    "country": "VN",
-    "site_count": 2,
-    "scored_site_count": 2,
-    "mean_score": 1.88
+    "country": "UA",
+    "site_count": 6,
+    "scored_site_count": 6,
+    "mean_score": 1.86
   },
   {
-    "country": "BW",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 1.85
-  },
-  {
-    "country": "MR",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 1.76
+    "country": "AF",
+    "site_count": 7,
+    "scored_site_count": 6,
+    "mean_score": 1.67
   },
   {
     "country": "CM",
     "site_count": 4,
-    "scored_site_count": 4,
-    "mean_score": 1.25
+    "scored_site_count": 3,
+    "mean_score": 1.67
   },
   {
-    "country": "GA",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 1.25
-  },
-  {
-    "country": "LT",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 1.25
+    "country": "ES",
+    "site_count": 10,
+    "scored_site_count": 10,
+    "mean_score": 1.45
   },
   {
     "country": "MA",
-    "site_count": 2,
+    "site_count": 6,
+    "scored_site_count": 6,
+    "mean_score": 1.39
+  },
+  {
+    "country": "BW",
+    "site_count": 3,
     "scored_site_count": 2,
-    "mean_score": 1.04
+    "mean_score": 1.25
   },
   {
-    "country": "TJ",
-    "site_count": 4,
-    "scored_site_count": 4,
-    "mean_score": 0.94
+    "country": "CN",
+    "site_count": 7,
+    "scored_site_count": 7,
+    "mean_score": 1.07
   },
   {
-    "country": "MG",
+    "country": "PK",
+    "site_count": 7,
+    "scored_site_count": 7,
+    "mean_score": 1.07
+  },
+  {
+    "country": "KH",
+    "site_count": 8,
+    "scored_site_count": 5,
+    "mean_score": 1.0
+  },
+  {
+    "country": "ZM",
+    "site_count": 7,
+    "scored_site_count": 5,
+    "mean_score": 1.0
+  },
+  {
+    "country": "TD",
     "site_count": 3,
     "scored_site_count": 3,
-    "mean_score": 0.88
+    "mean_score": 0.93
   },
   {
-    "country": "IQ",
+    "country": "VN",
+    "site_count": 8,
+    "scored_site_count": 7,
+    "mean_score": 0.89
+  },
+  {
+    "country": "GY",
     "site_count": 3,
     "scored_site_count": 3,
     "mean_score": 0.83
   },
   {
-    "country": "KG",
-    "site_count": 5,
+    "country": "PH",
+    "site_count": 8,
     "scored_site_count": 4,
-    "mean_score": 0.62
+    "mean_score": 0.83
+  },
+  {
+    "country": "NA",
+    "site_count": 9,
+    "scored_site_count": 5,
+    "mean_score": 0.75
+  },
+  {
+    "country": "JO",
+    "site_count": 3,
+    "scored_site_count": 2,
+    "mean_score": 0.73
+  },
+  {
+    "country": "LY",
+    "site_count": 3,
+    "scored_site_count": 2,
+    "mean_score": 0.69
+  },
+  {
+    "country": "QA",
+    "site_count": 3,
+    "scored_site_count": 3,
+    "mean_score": 0.69
+  },
+  {
+    "country": "TG",
+    "site_count": 2,
+    "scored_site_count": 2,
+    "mean_score": 0.66
   },
   {
     "country": "MZ",
@@ -318,45 +444,39 @@
     "mean_score": 0.62
   },
   {
-    "country": "NA",
-    "site_count": 9,
-    "scored_site_count": 5,
-    "mean_score": 0.5
+    "country": "TZ",
+    "site_count": 6,
+    "scored_site_count": 6,
+    "mean_score": 0.62
   },
   {
-    "country": "BR",
+    "country": "EC",
     "site_count": 7,
     "scored_site_count": 6,
-    "mean_score": 0.42
+    "mean_score": 0.44
   },
   {
-    "country": "ES",
-    "site_count": 10,
-    "scored_site_count": 10,
-    "mean_score": 0.38
+    "country": "ZA",
+    "site_count": 8,
+    "scored_site_count": 6,
+    "mean_score": 0.21
   },
   {
-    "country": "AF",
-    "site_count": 7,
-    "scored_site_count": 4,
-    "mean_score": 0.31
+    "country": "NG",
+    "site_count": 8,
+    "scored_site_count": 8,
+    "mean_score": 0.17
   },
   {
-    "country": "IN",
-    "site_count": 12,
-    "scored_site_count": 11,
-    "mean_score": 0.11
-  },
-  {
-    "country": "AE",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 0.0
+    "country": "MX",
+    "site_count": 13,
+    "scored_site_count": 8,
+    "mean_score": 0.16
   },
   {
     "country": "AR",
-    "site_count": 3,
-    "scored_site_count": 3,
+    "site_count": 6,
+    "scored_site_count": 6,
     "mean_score": 0.0
   },
   {
@@ -367,14 +487,20 @@
   },
   {
     "country": "BE",
-    "site_count": 3,
-    "scored_site_count": 3,
+    "site_count": 7,
+    "scored_site_count": 5,
     "mean_score": 0.0
   },
   {
     "country": "BG",
     "site_count": 4,
     "scored_site_count": 4,
+    "mean_score": 0.0
+  },
+  {
+    "country": "BJ",
+    "site_count": 3,
+    "scored_site_count": 3,
     "mean_score": 0.0
   },
   {
@@ -390,21 +516,9 @@
     "mean_score": 0.0
   },
   {
-    "country": "CG",
-    "site_count": 3,
-    "scored_site_count": 2,
-    "mean_score": 0.0
-  },
-  {
     "country": "CH",
-    "site_count": 2,
-    "scored_site_count": 2,
-    "mean_score": 0.0
-  },
-  {
-    "country": "CN",
-    "site_count": 2,
-    "scored_site_count": 1,
+    "site_count": 8,
+    "scored_site_count": 8,
     "mean_score": 0.0
   },
   {
@@ -432,12 +546,6 @@
     "mean_score": 0.0
   },
   {
-    "country": "DO",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 0.0
-  },
-  {
     "country": "EE",
     "site_count": 5,
     "scored_site_count": 5,
@@ -445,8 +553,8 @@
   },
   {
     "country": "EG",
-    "site_count": 3,
-    "scored_site_count": 3,
+    "site_count": 7,
+    "scored_site_count": 7,
     "mean_score": 0.0
   },
   {
@@ -456,15 +564,15 @@
     "mean_score": 0.0
   },
   {
-    "country": "GH",
-    "site_count": 2,
-    "scored_site_count": 2,
+    "country": "GA",
+    "site_count": 3,
+    "scored_site_count": 3,
     "mean_score": 0.0
   },
   {
-    "country": "GY",
-    "site_count": 3,
-    "scored_site_count": 3,
+    "country": "GH",
+    "site_count": 2,
+    "scored_site_count": 2,
     "mean_score": 0.0
   },
   {
@@ -475,26 +583,26 @@
   },
   {
     "country": "ID",
-    "site_count": 2,
-    "scored_site_count": 1,
+    "site_count": 8,
+    "scored_site_count": 7,
     "mean_score": 0.0
   },
   {
-    "country": "IE",
-    "site_count": 2,
-    "scored_site_count": 2,
+    "country": "IN",
+    "site_count": 12,
+    "scored_site_count": 10,
+    "mean_score": 0.0
+  },
+  {
+    "country": "IQ",
+    "site_count": 3,
+    "scored_site_count": 3,
     "mean_score": 0.0
   },
   {
     "country": "IR",
-    "site_count": 1,
-    "scored_site_count": 1,
-    "mean_score": 0.0
-  },
-  {
-    "country": "IS",
-    "site_count": 1,
-    "scored_site_count": 1,
+    "site_count": 8,
+    "scored_site_count": 7,
     "mean_score": 0.0
   },
   {
@@ -504,15 +612,9 @@
     "mean_score": 0.0
   },
   {
-    "country": "JO",
-    "site_count": 3,
-    "scored_site_count": 2,
-    "mean_score": 0.0
-  },
-  {
-    "country": "KE",
-    "site_count": 2,
-    "scored_site_count": 2,
+    "country": "KG",
+    "site_count": 5,
+    "scored_site_count": 3,
     "mean_score": 0.0
   },
   {
@@ -528,55 +630,19 @@
     "mean_score": 0.0
   },
   {
-    "country": "LY",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 0.0
-  },
-  {
     "country": "MN",
     "site_count": 2,
     "scored_site_count": 2,
     "mean_score": 0.0
   },
   {
-    "country": "MT",
+    "country": "MR",
     "site_count": 3,
     "scored_site_count": 3,
     "mean_score": 0.0
   },
   {
     "country": "MW",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 0.0
-  },
-  {
-    "country": "MX",
-    "site_count": 5,
-    "scored_site_count": 1,
-    "mean_score": 0.0
-  },
-  {
-    "country": "MY",
-    "site_count": 2,
-    "scored_site_count": 2,
-    "mean_score": 0.0
-  },
-  {
-    "country": "NG",
-    "site_count": 3,
-    "scored_site_count": 2,
-    "mean_score": 0.0
-  },
-  {
-    "country": "NP",
-    "site_count": 1,
-    "scored_site_count": 1,
-    "mean_score": 0.0
-  },
-  {
-    "country": "PA",
     "site_count": 3,
     "scored_site_count": 3,
     "mean_score": 0.0
@@ -594,39 +660,9 @@
     "mean_score": 0.0
   },
   {
-    "country": "PH",
-    "site_count": 4,
-    "scored_site_count": 3,
-    "mean_score": 0.0
-  },
-  {
-    "country": "PK",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 0.0
-  },
-  {
-    "country": "QA",
-    "site_count": 1,
-    "scored_site_count": 0,
-    "mean_score": 0.0
-  },
-  {
-    "country": "RO",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 0.0
-  },
-  {
-    "country": "RS",
-    "site_count": 1,
-    "scored_site_count": 1,
-    "mean_score": 0.0
-  },
-  {
     "country": "RU",
     "site_count": 7,
-    "scored_site_count": 6,
+    "scored_site_count": 5,
     "mean_score": 0.0
   },
   {
@@ -648,12 +684,6 @@
     "mean_score": 0.0
   },
   {
-    "country": "SK",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 0.0
-  },
-  {
     "country": "SN",
     "site_count": 1,
     "scored_site_count": 1,
@@ -666,21 +696,21 @@
     "mean_score": 0.0
   },
   {
-    "country": "TD",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 0.0
-  },
-  {
-    "country": "TG",
-    "site_count": 2,
-    "scored_site_count": 2,
+    "country": "SY",
+    "site_count": 7,
+    "scored_site_count": 7,
     "mean_score": 0.0
   },
   {
     "country": "TH",
-    "site_count": 2,
-    "scored_site_count": 2,
+    "site_count": 9,
+    "scored_site_count": 8,
+    "mean_score": 0.0
+  },
+  {
+    "country": "TM",
+    "site_count": 6,
+    "scored_site_count": 5,
     "mean_score": 0.0
   },
   {
@@ -690,39 +720,9 @@
     "mean_score": 0.0
   },
   {
-    "country": "TW",
-    "site_count": 4,
-    "scored_site_count": 4,
-    "mean_score": 0.0
-  },
-  {
-    "country": "TZ",
-    "site_count": 2,
-    "scored_site_count": 2,
-    "mean_score": 0.0
-  },
-  {
-    "country": "UG",
-    "site_count": 2,
-    "scored_site_count": 2,
-    "mean_score": 0.0
-  },
-  {
     "country": "UZ",
     "site_count": 5,
     "scored_site_count": 4,
-    "mean_score": 0.0
-  },
-  {
-    "country": "ZA",
-    "site_count": 3,
-    "scored_site_count": 2,
-    "mean_score": 0.0
-  },
-  {
-    "country": "ZM",
-    "site_count": 4,
-    "scored_site_count": 3,
     "mean_score": 0.0
   },
   {
