@@ -1,8 +1,8 @@
 {
-  "image_count_total": 10490,
-  "image_count_valid": 10422,
+  "image_count_total": 10500,
+  "image_count_valid": 10432,
   "images_with_dst_iptc": 24,
-  "images_with_dst_c2pa": 72,
+  "images_with_dst_c2pa": 71,
   "pct_with_dst_iptc": 0.23,
   "by_bucket_iptc": [
     {
@@ -25,7 +25,7 @@
   "by_bucket_c2pa": [
     {
       "bucket": "AI-generated",
-      "images": 31
+      "images": 30
     },
     {
       "bucket": "Edited with Generative AI",
@@ -79,7 +79,7 @@
       "uri": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
       "term": "trainedAlgorithmicMedia",
       "bucket": "AI-generated",
-      "images": 31
+      "images": 30
     },
     {
       "uri": "http://cv.iptc.org/newscodes/digitalsourcetype/compositeWithTrainedAlgorithmicMedia",
@@ -121,7 +121,7 @@
   "by_ai_level_c2pa": [
     {
       "level": "generated",
-      "images": 24
+      "images": 23
     },
     {
       "level": "contains",

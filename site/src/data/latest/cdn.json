@@ -3,7 +3,7 @@
     "cloudflare": 3908,
     "cloudfront": 1433,
     "akamai": 1338,
-    "none": 2835,
+    "none": 2845,
     "fastly": 823,
     "bunny": 65,
     "cloudinary": 20
@@ -12,14 +12,14 @@
     {
       "provider": "cloudflare",
       "images": 3908,
-      "stripped": 3575,
+      "stripped": 3574,
       "pct_stripped": 91.5
     },
     {
       "provider": "none",
-      "images": 2835,
-      "stripped": 2503,
-      "pct_stripped": 88.3
+      "images": 2845,
+      "stripped": 2519,
+      "pct_stripped": 88.5
     },
     {
       "provider": "cloudfront",

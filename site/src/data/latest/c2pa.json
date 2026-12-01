@@ -1,11 +1,11 @@
 {
-  "image_count_total": 10490,
-  "image_count_with_c2pa": 55,
-  "pct_with_c2pa": 0.52,
+  "image_count_total": 10500,
+  "image_count_with_c2pa": 54,
+  "pct_with_c2pa": 0.51,
   "by_outcome": [
     {
       "outcome": "valid",
-      "images": 48
+      "images": 47
     },
     {
       "outcome": "modified",
@@ -31,7 +31,7 @@
     },
     {
       "signer": "OpenAI OpCo, LLC",
-      "images": 19
+      "images": 18
     },
     {
       "signer": "Google LLC",
@@ -61,7 +61,7 @@
   "by_validation_state": [
     {
       "state": "Valid",
-      "images": 48
+      "images": 47
     },
     {
       "state": "Invalid",
@@ -196,14 +196,6 @@
       "images_with_c2pa": 1,
       "images_analysed": 10,
       "pct_with_c2pa": 10.0
-    },
-    {
-      "site_id": "die-republikein",
-      "site_name": "Die Republikein",
-      "country": "NA",
-      "images_with_c2pa": 1,
-      "images_analysed": 12,
-      "pct_with_c2pa": 8.33
     },
     {
       "site_id": "syrian-observer",

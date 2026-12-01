@@ -100,14 +100,14 @@
     "run_id": "2026-12-01T021834Z",
     "started_at": "2026-12-01T02:18:34.364179+00:00",
     "site_count": 645,
-    "image_count": 10490,
+    "image_count": 10500,
     "mean_score": 4.75,
-    "images_with_iptc": 988,
-    "pct_with_iptc": 9.5,
-    "images_with_c2pa": 55,
-    "pct_with_c2pa": 0.528,
+    "images_with_iptc": 983,
+    "pct_with_iptc": 9.4,
+    "images_with_c2pa": 54,
+    "pct_with_c2pa": 0.518,
     "c2pa_outcomes": {
-      "valid": 48,
+      "valid": 47,
       "modified": 7
     }
   }

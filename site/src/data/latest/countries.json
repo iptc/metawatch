@@ -246,6 +246,12 @@
     "mean_score": 3.53
   },
   {
+    "country": "QA",
+    "site_count": 3,
+    "scored_site_count": 3,
+    "mean_score": 3.47
+  },
+  {
     "country": "TJ",
     "site_count": 4,
     "scored_site_count": 3,
@@ -378,12 +384,6 @@
     "mean_score": 1.0
   },
   {
-    "country": "NA",
-    "site_count": 9,
-    "scored_site_count": 5,
-    "mean_score": 0.94
-  },
-  {
     "country": "TD",
     "site_count": 3,
     "scored_site_count": 3,
@@ -420,12 +420,6 @@
     "mean_score": 0.69
   },
   {
-    "country": "QA",
-    "site_count": 3,
-    "scored_site_count": 3,
-    "mean_score": 0.69
-  },
-  {
     "country": "TG",
     "site_count": 2,
     "scored_site_count": 2,
@@ -454,6 +448,12 @@
     "site_count": 7,
     "scored_site_count": 6,
     "mean_score": 0.44
+  },
+  {
+    "country": "NA",
+    "site_count": 9,
+    "scored_site_count": 5,
+    "mean_score": 0.25
   },
   {
     "country": "ZA",

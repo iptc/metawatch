@@ -5,24 +5,24 @@
     "ended_at": "2026-12-01T04:06:58.230041+00:00",
     "site_count_attempted": 748,
     "site_count_succeeded": 645,
-    "image_count": 10511,
+    "image_count": 10512,
     "directory": "2026-12-01",
     "files": [
       {
         "name": "articles.parquet",
-        "size_bytes": 8191666
+        "size_bytes": 8183440
       },
       {
         "name": "images.parquet",
-        "size_bytes": 1410999
+        "size_bytes": 1415731
       },
       {
         "name": "metadata_fields.parquet",
-        "size_bytes": 257245
+        "size_bytes": 257098
       },
       {
         "name": "robots_analysis.parquet",
-        "size_bytes": 14049
+        "size_bytes": 14055
       },
       {
         "name": "runs.parquet",
@@ -30,7 +30,7 @@
       },
       {
         "name": "sites.parquet",
-        "size_bytes": 45135
+        "size_bytes": 45154
       }
     ]
   },

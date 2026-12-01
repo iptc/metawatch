@@ -40912,169 +40912,6 @@
       "scored": false
     }
   ],
-  "cnn-indonesia": [
-    {
-      "field": "Creator",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": true
-    },
-    {
-      "field": "Copyright",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": true
-    },
-    {
-      "field": "CaptionDescription",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": true
-    },
-    {
-      "field": "CreditLine",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": true
-    },
-    {
-      "field": "AIPromptInformation",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AIPromptWriterName",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AISystemUsed",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AISystemVersionUsed",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AltTextAccessibility",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "DataMining",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "DateCreated",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "DigitalSourceType",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "ExtendedDescriptionAccessibility",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "Genre",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "Keywords",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LicensorName",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LicensorURL",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LocationCreated",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LocationShown",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "ObjectName",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "Source",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "UsageTerms",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "WebStatement",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    }
-  ],
   "independent": [
     {
       "field": "Creator",
@@ -66503,332 +66340,6 @@
       "scored": false
     }
   ],
-  "namibian-sun": [
-    {
-      "field": "Creator",
-      "present": 1,
-      "total": 19,
-      "pct": 5.3,
-      "scored": true
-    },
-    {
-      "field": "Copyright",
-      "present": 1,
-      "total": 19,
-      "pct": 5.3,
-      "scored": true
-    },
-    {
-      "field": "CaptionDescription",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": true
-    },
-    {
-      "field": "CreditLine",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": true
-    },
-    {
-      "field": "AIPromptInformation",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AIPromptWriterName",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AISystemUsed",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AISystemVersionUsed",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AltTextAccessibility",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "DataMining",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "DateCreated",
-      "present": 5,
-      "total": 19,
-      "pct": 26.3,
-      "scored": false
-    },
-    {
-      "field": "DigitalSourceType",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "ExtendedDescriptionAccessibility",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "Genre",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "Keywords",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LicensorName",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LicensorURL",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LocationCreated",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LocationShown",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "ObjectName",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "Source",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "UsageTerms",
-      "present": 0,
-      "total": 19,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "WebStatement",
-      "present": 1,
-      "total": 19,
-      "pct": 5.3,
-      "scored": false
-    }
-  ],
-  "die-republikein": [
-    {
-      "field": "Creator",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": true
-    },
-    {
-      "field": "Copyright",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": true
-    },
-    {
-      "field": "CaptionDescription",
-      "present": 1,
-      "total": 12,
-      "pct": 8.3,
-      "scored": true
-    },
-    {
-      "field": "CreditLine",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": true
-    },
-    {
-      "field": "AIPromptInformation",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AIPromptWriterName",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AISystemUsed",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AISystemVersionUsed",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AltTextAccessibility",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "DataMining",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "DateCreated",
-      "present": 3,
-      "total": 12,
-      "pct": 25.0,
-      "scored": false
-    },
-    {
-      "field": "DigitalSourceType",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "ExtendedDescriptionAccessibility",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "Genre",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "Keywords",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LicensorName",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LicensorURL",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LocationCreated",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LocationShown",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "ObjectName",
-      "present": 1,
-      "total": 12,
-      "pct": 8.3,
-      "scored": false
-    },
-    {
-      "field": "Source",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "UsageTerms",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "WebStatement",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    }
-  ],
   "new-telegraph": [
     {
       "field": "Creator",
@@ -77913,169 +77424,6 @@
       "scored": false
     }
   ],
-  "al-sharq-qa": [
-    {
-      "field": "Creator",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": true
-    },
-    {
-      "field": "Copyright",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": true
-    },
-    {
-      "field": "CaptionDescription",
-      "present": 1,
-      "total": 12,
-      "pct": 8.3,
-      "scored": true
-    },
-    {
-      "field": "CreditLine",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": true
-    },
-    {
-      "field": "AIPromptInformation",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AIPromptWriterName",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AISystemUsed",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AISystemVersionUsed",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AltTextAccessibility",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "DataMining",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "DateCreated",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "DigitalSourceType",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "ExtendedDescriptionAccessibility",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "Genre",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "Keywords",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LicensorName",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LicensorURL",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LocationCreated",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LocationShown",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "ObjectName",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "Source",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "UsageTerms",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "WebStatement",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    }
-  ],
   "n1-rs": [
     {
       "field": "Creator",
@@ -78235,169 +77583,6 @@
       "field": "WebStatement",
       "present": 0,
       "total": 20,
-      "pct": 0.0,
-      "scored": false
-    }
-  ],
-  "al-arab-qa": [
-    {
-      "field": "Creator",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": true
-    },
-    {
-      "field": "Copyright",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": true
-    },
-    {
-      "field": "CaptionDescription",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": true
-    },
-    {
-      "field": "CreditLine",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": true
-    },
-    {
-      "field": "AIPromptInformation",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AIPromptWriterName",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AISystemUsed",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AISystemVersionUsed",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "AltTextAccessibility",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "DataMining",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "DateCreated",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "DigitalSourceType",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "ExtendedDescriptionAccessibility",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "Genre",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "Keywords",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LicensorName",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LicensorURL",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LocationCreated",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "LocationShown",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "ObjectName",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "Source",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "UsageTerms",
-      "present": 0,
-      "total": 12,
-      "pct": 0.0,
-      "scored": false
-    },
-    {
-      "field": "WebStatement",
-      "present": 0,
-      "total": 12,
       "pct": 0.0,
       "scored": false
     }
@@ -103826,6 +103011,821 @@
       "field": "WebStatement",
       "present": 0,
       "total": 20,
+      "pct": 0.0,
+      "scored": false
+    }
+  ],
+  "cnn-indonesia": [
+    {
+      "field": "Creator",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": true
+    },
+    {
+      "field": "Copyright",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": true
+    },
+    {
+      "field": "CaptionDescription",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": true
+    },
+    {
+      "field": "CreditLine",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": true
+    },
+    {
+      "field": "AIPromptInformation",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AIPromptWriterName",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AISystemUsed",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AISystemVersionUsed",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AltTextAccessibility",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "DataMining",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "DateCreated",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "DigitalSourceType",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "ExtendedDescriptionAccessibility",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "Genre",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "Keywords",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LicensorName",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LicensorURL",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LocationCreated",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LocationShown",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "ObjectName",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "Source",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "UsageTerms",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "WebStatement",
+      "present": 0,
+      "total": 20,
+      "pct": 0.0,
+      "scored": false
+    }
+  ],
+  "die-republikein": [
+    {
+      "field": "Creator",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": true
+    },
+    {
+      "field": "Copyright",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": true
+    },
+    {
+      "field": "CaptionDescription",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": true
+    },
+    {
+      "field": "CreditLine",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": true
+    },
+    {
+      "field": "AIPromptInformation",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AIPromptWriterName",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AISystemUsed",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AISystemVersionUsed",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AltTextAccessibility",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "DataMining",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "DateCreated",
+      "present": 2,
+      "total": 17,
+      "pct": 11.8,
+      "scored": false
+    },
+    {
+      "field": "DigitalSourceType",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "ExtendedDescriptionAccessibility",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "Genre",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "Keywords",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LicensorName",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LicensorURL",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LocationCreated",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LocationShown",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "ObjectName",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "Source",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "UsageTerms",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "WebStatement",
+      "present": 0,
+      "total": 17,
+      "pct": 0.0,
+      "scored": false
+    }
+  ],
+  "namibian-sun": [
+    {
+      "field": "Creator",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": true
+    },
+    {
+      "field": "Copyright",
+      "present": 1,
+      "total": 23,
+      "pct": 4.3,
+      "scored": true
+    },
+    {
+      "field": "CaptionDescription",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": true
+    },
+    {
+      "field": "CreditLine",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": true
+    },
+    {
+      "field": "AIPromptInformation",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AIPromptWriterName",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AISystemUsed",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AISystemVersionUsed",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AltTextAccessibility",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "DataMining",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "DateCreated",
+      "present": 2,
+      "total": 23,
+      "pct": 8.7,
+      "scored": false
+    },
+    {
+      "field": "DigitalSourceType",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "ExtendedDescriptionAccessibility",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "Genre",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "Keywords",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LicensorName",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LicensorURL",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LocationCreated",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LocationShown",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "ObjectName",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "Source",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "UsageTerms",
+      "present": 0,
+      "total": 23,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "WebStatement",
+      "present": 1,
+      "total": 23,
+      "pct": 4.3,
+      "scored": false
+    }
+  ],
+  "al-arab-qa": [
+    {
+      "field": "Creator",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": true
+    },
+    {
+      "field": "Copyright",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": true
+    },
+    {
+      "field": "CaptionDescription",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": true
+    },
+    {
+      "field": "CreditLine",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": true
+    },
+    {
+      "field": "AIPromptInformation",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AIPromptWriterName",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AISystemUsed",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AISystemVersionUsed",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AltTextAccessibility",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "DataMining",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "DateCreated",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "DigitalSourceType",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "ExtendedDescriptionAccessibility",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "Genre",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "Keywords",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LicensorName",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LicensorURL",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LocationCreated",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LocationShown",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "ObjectName",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "Source",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "UsageTerms",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "WebStatement",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    }
+  ],
+  "al-sharq-qa": [
+    {
+      "field": "Creator",
+      "present": 2,
+      "total": 12,
+      "pct": 16.7,
+      "scored": true
+    },
+    {
+      "field": "Copyright",
+      "present": 2,
+      "total": 12,
+      "pct": 16.7,
+      "scored": true
+    },
+    {
+      "field": "CaptionDescription",
+      "present": 1,
+      "total": 12,
+      "pct": 8.3,
+      "scored": true
+    },
+    {
+      "field": "CreditLine",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": true
+    },
+    {
+      "field": "AIPromptInformation",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AIPromptWriterName",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AISystemUsed",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AISystemVersionUsed",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "AltTextAccessibility",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "DataMining",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "DateCreated",
+      "present": 1,
+      "total": 12,
+      "pct": 8.3,
+      "scored": false
+    },
+    {
+      "field": "DigitalSourceType",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "ExtendedDescriptionAccessibility",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "Genre",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "Keywords",
+      "present": 1,
+      "total": 12,
+      "pct": 8.3,
+      "scored": false
+    },
+    {
+      "field": "LicensorName",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LicensorURL",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LocationCreated",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "LocationShown",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "ObjectName",
+      "present": 2,
+      "total": 12,
+      "pct": 16.7,
+      "scored": false
+    },
+    {
+      "field": "Source",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "UsageTerms",
+      "present": 0,
+      "total": 12,
+      "pct": 0.0,
+      "scored": false
+    },
+    {
+      "field": "WebStatement",
+      "present": 0,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     }
