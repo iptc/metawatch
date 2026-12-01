@@ -6,10 +6,10 @@
   "site_count_succeeded": 645,
   "site_count_robots_blocked": 20,
   "article_count": 11285,
-  "image_count": 10511,
-  "global_mean_score": 4.74,
-  "images_with_iptc": 994,
-  "images_with_c2pa": 61,
-  "pct_with_iptc": 9.5,
-  "pct_with_c2pa": 0.58
+  "image_count": 10490,
+  "global_mean_score": 4.75,
+  "images_with_iptc": 988,
+  "images_with_c2pa": 55,
+  "pct_with_iptc": 9.4,
+  "pct_with_c2pa": 0.52
 }

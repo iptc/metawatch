@@ -437,7 +437,7 @@ A per-image **IPTC score** (0–100) based on presence of a weighted set of fiel
 
 Per-field, score the field as present if it appears in **either** IPTC-IIM **or** XMP (publishers vary in which they use; what matters is that the data is *somewhere*).
 
-**Site score** = mean of image scores. **Country score** = mean of site scores (not images — equal weight per site).
+**Site score** = mean of image scores, counting byte-identical images within a site once (`pmd_crawler/dedupe.py`). **Country score** = mean of site scores (not images — equal weight per site).
 
 C2PA gets its own separate score for now: % of images carrying a valid manifest. Don't fold into the IPTC score.
 

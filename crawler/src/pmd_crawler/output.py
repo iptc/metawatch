@@ -132,6 +132,7 @@ class ImageRow:
     # is the JSON-serialised assertion data dict when present.
     noai_tokens: list[str] = field(default_factory=list)
     cawg_training_mining_json: str | None = None
+    content_sha256: str | None = None  # see dedupe.py
 
     @property
     def image_url_hash(self) -> str:
@@ -282,7 +283,13 @@ def _merge_by_column(
     if path.exists():
         existing = pq.read_table(path)
         if existing.num_rows > 0:
-            new_table = new_table.cast(existing.schema)
+            # A column added since the run was first written (e.g.
+            # images.content_sha256): give the existing rows nulls for it so
+            # the re-crawled rows keep their values.
+            for f in new_table.schema:
+                if existing.schema.get_field_index(f.name) == -1:
+                    existing = existing.append_column(f, pa.nulls(existing.num_rows, f.type))
+            new_table = new_table.select(existing.schema.names).cast(existing.schema)
             if len(drop_values) > 0:
                 keep_mask = pc.invert(pc.is_in(existing.column(drop_column), value_set=drop_values))
                 kept = existing.filter(keep_mask)
@@ -400,6 +407,7 @@ def _images_table(rows: list[ImageRow]) -> pa.Table:
         "iptc_score": [r.iptc_score for r in rows],
         "noai_tokens": [r.noai_tokens for r in rows],
         "cawg_training_mining_json": [r.cawg_training_mining_json for r in rows],
+        "content_sha256": pa.array([r.content_sha256 for r in rows], type=pa.string()),
     })
 
 

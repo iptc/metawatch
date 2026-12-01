@@ -273,23 +273,23 @@
     ]
   },
   "die-republikein": {
-    "image_count_with_c2pa": 7,
+    "image_count_with_c2pa": 1,
     "by_outcome": [
       {
         "outcome": "valid",
-        "images": 7
+        "images": 1
       }
     ],
     "by_signer": [
       {
         "signer": "OpenAI OpCo, LLC",
-        "images": 7
+        "images": 1
       }
     ],
     "by_validation_state": [
       {
         "state": "Valid",
-        "images": 7
+        "images": 1
       }
     ]
   },

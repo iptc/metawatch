@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import asyncio
+import hashlib
 import json
 import os
 import re
@@ -44,6 +45,9 @@ class ImageResult:
     width: int | None = None
     height: int | None = None
     file_size_bytes: int | None = None
+    # SHA-256 of the image bytes, so scoring can count a file re-uploaded
+    # under several URLs once (see dedupe.py).
+    content_sha256: str | None = None
     http_status: int = 0
     has_exif: bool = False
     has_iptc_iim: bool = False
@@ -122,8 +126,10 @@ async def fetch_and_analyse(
 
             with tempfile.NamedTemporaryFile(delete=False, suffix=_suffix_for(result.mime_type)) as tmp:
                 size = 0
+                digest = hashlib.sha256()
                 async for chunk in r.aiter_bytes():
                     size += len(chunk)
+                    digest.update(chunk)
                     if size > MAX_IMAGE_BYTES:
                         tmp.close()
                         os.unlink(tmp.name)
@@ -131,6 +137,7 @@ async def fetch_and_analyse(
                     tmp.write(chunk)
                 tmp_path = Path(tmp.name)
                 result.file_size_bytes = size
+                result.content_sha256 = digest.hexdigest()
     except Exception:
         return result
 

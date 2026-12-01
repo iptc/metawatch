@@ -130,3 +130,11 @@ def test_xmp_provenance_fallback_reads_exiftool_key():
     tags = {"XMP-dcterms:Provenance": " https://cai-manifests.adobe.com/manifests/x "}
     assert images._xmp_provenance(tags) == "https://cai-manifests.adobe.com/manifests/x"
     assert images._xmp_provenance({"XMP-dc:Title": "x"}) is None
+
+
+async def test_content_hash_is_recorded():
+    import hashlib
+
+    png = _png(None)
+    result, _seen = await _analyse(png, lambda r: httpx.Response(404))
+    assert result.content_sha256 == hashlib.sha256(png).hexdigest()

@@ -166,161 +166,161 @@
     {
       "field": "Creator",
       "present": 4,
-      "total": 20,
-      "pct": 20.0,
+      "total": 17,
+      "pct": 23.5,
       "scored": true
     },
     {
       "field": "Copyright",
       "present": 2,
-      "total": 20,
-      "pct": 10.0,
+      "total": 17,
+      "pct": 11.8,
       "scored": true
     },
     {
       "field": "CaptionDescription",
       "present": 4,
-      "total": 20,
-      "pct": 20.0,
+      "total": 17,
+      "pct": 23.5,
       "scored": true
     },
     {
       "field": "CreditLine",
       "present": 3,
-      "total": 20,
-      "pct": 15.0,
+      "total": 17,
+      "pct": 17.6,
       "scored": true
     },
     {
       "field": "AIPromptInformation",
       "present": 0,
-      "total": 20,
+      "total": 17,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AIPromptWriterName",
       "present": 0,
-      "total": 20,
+      "total": 17,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemUsed",
       "present": 0,
-      "total": 20,
+      "total": 17,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemVersionUsed",
       "present": 0,
-      "total": 20,
+      "total": 17,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AltTextAccessibility",
       "present": 0,
-      "total": 20,
+      "total": 17,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DataMining",
       "present": 0,
-      "total": 20,
+      "total": 17,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DateCreated",
       "present": 3,
-      "total": 20,
-      "pct": 15.0,
+      "total": 17,
+      "pct": 17.6,
       "scored": false
     },
     {
       "field": "DigitalSourceType",
       "present": 0,
-      "total": 20,
+      "total": 17,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ExtendedDescriptionAccessibility",
       "present": 0,
-      "total": 20,
+      "total": 17,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Genre",
       "present": 0,
-      "total": 20,
+      "total": 17,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Keywords",
       "present": 2,
-      "total": 20,
-      "pct": 10.0,
+      "total": 17,
+      "pct": 11.8,
       "scored": false
     },
     {
       "field": "LicensorName",
       "present": 0,
-      "total": 20,
+      "total": 17,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorURL",
       "present": 0,
-      "total": 20,
+      "total": 17,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationCreated",
       "present": 3,
-      "total": 20,
-      "pct": 15.0,
+      "total": 17,
+      "pct": 17.6,
       "scored": false
     },
     {
       "field": "LocationShown",
       "present": 0,
-      "total": 20,
+      "total": 17,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ObjectName",
       "present": 4,
-      "total": 20,
-      "pct": 20.0,
+      "total": 17,
+      "pct": 23.5,
       "scored": false
     },
     {
       "field": "Source",
       "present": 3,
-      "total": 20,
-      "pct": 15.0,
+      "total": 17,
+      "pct": 17.6,
       "scored": false
     },
     {
       "field": "UsageTerms",
       "present": 0,
-      "total": 20,
+      "total": 17,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "WebStatement",
       "present": 0,
-      "total": 20,
+      "total": 17,
       "pct": 0.0,
       "scored": false
     }
@@ -4404,161 +4404,161 @@
     {
       "field": "Creator",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "Copyright",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "CaptionDescription",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "CreditLine",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "AIPromptInformation",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AIPromptWriterName",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemUsed",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemVersionUsed",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AltTextAccessibility",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DataMining",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DateCreated",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DigitalSourceType",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ExtendedDescriptionAccessibility",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Genre",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Keywords",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorName",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorURL",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationCreated",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationShown",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ObjectName",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Source",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "UsageTerms",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "WebStatement",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     }
@@ -10761,161 +10761,161 @@
     {
       "field": "Creator",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "Copyright",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "CaptionDescription",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "CreditLine",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "AIPromptInformation",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AIPromptWriterName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemUsed",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemVersionUsed",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AltTextAccessibility",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DataMining",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DateCreated",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DigitalSourceType",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ExtendedDescriptionAccessibility",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Genre",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Keywords",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorURL",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationCreated",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationShown",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ObjectName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Source",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "UsageTerms",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "WebStatement",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     }
@@ -19889,161 +19889,161 @@
     {
       "field": "Creator",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "Copyright",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "CaptionDescription",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "CreditLine",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "AIPromptInformation",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AIPromptWriterName",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemUsed",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemVersionUsed",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AltTextAccessibility",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DataMining",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DateCreated",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DigitalSourceType",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ExtendedDescriptionAccessibility",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Genre",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Keywords",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorName",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorURL",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationCreated",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationShown",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ObjectName",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Source",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "UsageTerms",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "WebStatement",
       "present": 0,
-      "total": 6,
+      "total": 5,
       "pct": 0.0,
       "scored": false
     }
@@ -26898,161 +26898,161 @@
     {
       "field": "Creator",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "Copyright",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "CaptionDescription",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "CreditLine",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "AIPromptInformation",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AIPromptWriterName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemUsed",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemVersionUsed",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AltTextAccessibility",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DataMining",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DateCreated",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DigitalSourceType",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ExtendedDescriptionAccessibility",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Genre",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Keywords",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorURL",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationCreated",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationShown",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ObjectName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Source",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "UsageTerms",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "WebStatement",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     }
@@ -36026,161 +36026,161 @@
     {
       "field": "Creator",
       "present": 3,
-      "total": 10,
-      "pct": 30.0,
+      "total": 9,
+      "pct": 33.3,
       "scored": true
     },
     {
       "field": "Copyright",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "CaptionDescription",
       "present": 1,
-      "total": 10,
-      "pct": 10.0,
+      "total": 9,
+      "pct": 11.1,
       "scored": true
     },
     {
       "field": "CreditLine",
       "present": 1,
-      "total": 10,
-      "pct": 10.0,
+      "total": 9,
+      "pct": 11.1,
       "scored": true
     },
     {
       "field": "AIPromptInformation",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AIPromptWriterName",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemUsed",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemVersionUsed",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AltTextAccessibility",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DataMining",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DateCreated",
       "present": 2,
-      "total": 10,
-      "pct": 20.0,
+      "total": 9,
+      "pct": 22.2,
       "scored": false
     },
     {
       "field": "DigitalSourceType",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ExtendedDescriptionAccessibility",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Genre",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Keywords",
       "present": 1,
-      "total": 10,
-      "pct": 10.0,
+      "total": 9,
+      "pct": 11.1,
       "scored": false
     },
     {
       "field": "LicensorName",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorURL",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationCreated",
       "present": 1,
-      "total": 10,
-      "pct": 10.0,
+      "total": 9,
+      "pct": 11.1,
       "scored": false
     },
     {
       "field": "LocationShown",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ObjectName",
       "present": 1,
-      "total": 10,
-      "pct": 10.0,
+      "total": 9,
+      "pct": 11.1,
       "scored": false
     },
     {
       "field": "Source",
       "present": 1,
-      "total": 10,
-      "pct": 10.0,
+      "total": 9,
+      "pct": 11.1,
       "scored": false
     },
     {
       "field": "UsageTerms",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "WebStatement",
       "present": 0,
-      "total": 10,
+      "total": 9,
       "pct": 0.0,
       "scored": false
     }
@@ -45643,161 +45643,161 @@
     {
       "field": "Creator",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "Copyright",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "CaptionDescription",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "CreditLine",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "AIPromptInformation",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AIPromptWriterName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemUsed",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemVersionUsed",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AltTextAccessibility",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DataMining",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DateCreated",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DigitalSourceType",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ExtendedDescriptionAccessibility",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Genre",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Keywords",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorURL",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationCreated",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationShown",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ObjectName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Source",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "UsageTerms",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "WebStatement",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     }
@@ -54282,161 +54282,161 @@
     {
       "field": "Creator",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "Copyright",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "CaptionDescription",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "CreditLine",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "AIPromptInformation",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AIPromptWriterName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemUsed",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemVersionUsed",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AltTextAccessibility",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DataMining",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DateCreated",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DigitalSourceType",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ExtendedDescriptionAccessibility",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Genre",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Keywords",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorURL",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationCreated",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationShown",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ObjectName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Source",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "UsageTerms",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "WebStatement",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     }
@@ -55260,162 +55260,162 @@
     {
       "field": "Creator",
       "present": 3,
-      "total": 20,
-      "pct": 15.0,
+      "total": 19,
+      "pct": 15.8,
       "scored": true
     },
     {
       "field": "Copyright",
       "present": 1,
-      "total": 20,
-      "pct": 5.0,
+      "total": 19,
+      "pct": 5.3,
       "scored": true
     },
     {
       "field": "CaptionDescription",
       "present": 3,
-      "total": 20,
-      "pct": 15.0,
+      "total": 19,
+      "pct": 15.8,
       "scored": true
     },
     {
       "field": "CreditLine",
       "present": 3,
-      "total": 20,
-      "pct": 15.0,
+      "total": 19,
+      "pct": 15.8,
       "scored": true
     },
     {
       "field": "AIPromptInformation",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AIPromptWriterName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemUsed",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemVersionUsed",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AltTextAccessibility",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DataMining",
       "present": 3,
-      "total": 20,
-      "pct": 15.0,
+      "total": 19,
+      "pct": 15.8,
       "scored": false
     },
     {
       "field": "DateCreated",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DigitalSourceType",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ExtendedDescriptionAccessibility",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Genre",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Keywords",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorURL",
       "present": 3,
-      "total": 20,
-      "pct": 15.0,
+      "total": 19,
+      "pct": 15.8,
       "scored": false
     },
     {
       "field": "LocationCreated",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationShown",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ObjectName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Source",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "UsageTerms",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "WebStatement",
       "present": 3,
-      "total": 20,
-      "pct": 15.0,
+      "total": 19,
+      "pct": 15.8,
       "scored": false
     }
   ],
@@ -66507,162 +66507,162 @@
     {
       "field": "Creator",
       "present": 1,
-      "total": 20,
-      "pct": 5.0,
+      "total": 19,
+      "pct": 5.3,
       "scored": true
     },
     {
       "field": "Copyright",
       "present": 1,
-      "total": 20,
-      "pct": 5.0,
+      "total": 19,
+      "pct": 5.3,
       "scored": true
     },
     {
       "field": "CaptionDescription",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "CreditLine",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "AIPromptInformation",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AIPromptWriterName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemUsed",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemVersionUsed",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AltTextAccessibility",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DataMining",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DateCreated",
       "present": 5,
-      "total": 20,
-      "pct": 25.0,
+      "total": 19,
+      "pct": 26.3,
       "scored": false
     },
     {
       "field": "DigitalSourceType",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ExtendedDescriptionAccessibility",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Genre",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Keywords",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorURL",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationCreated",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationShown",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ObjectName",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Source",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "UsageTerms",
       "present": 0,
-      "total": 20,
+      "total": 19,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "WebStatement",
       "present": 1,
-      "total": 20,
-      "pct": 5.0,
+      "total": 19,
+      "pct": 5.3,
       "scored": false
     }
   ],
@@ -66670,161 +66670,161 @@
     {
       "field": "Creator",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "Copyright",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "CaptionDescription",
       "present": 1,
-      "total": 20,
-      "pct": 5.0,
+      "total": 12,
+      "pct": 8.3,
       "scored": true
     },
     {
       "field": "CreditLine",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "AIPromptInformation",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AIPromptWriterName",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemUsed",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemVersionUsed",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AltTextAccessibility",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DataMining",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DateCreated",
       "present": 3,
-      "total": 20,
-      "pct": 15.0,
+      "total": 12,
+      "pct": 25.0,
       "scored": false
     },
     {
       "field": "DigitalSourceType",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ExtendedDescriptionAccessibility",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Genre",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Keywords",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorName",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorURL",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationCreated",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationShown",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ObjectName",
-      "present": 7,
-      "total": 20,
-      "pct": 35.0,
+      "present": 1,
+      "total": 12,
+      "pct": 8.3,
       "scored": false
     },
     {
       "field": "Source",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "UsageTerms",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "WebStatement",
       "present": 0,
-      "total": 20,
+      "total": 12,
       "pct": 0.0,
       "scored": false
     }
@@ -92913,161 +92913,161 @@
     {
       "field": "Creator",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "Copyright",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "CaptionDescription",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "CreditLine",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": true
     },
     {
       "field": "AIPromptInformation",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AIPromptWriterName",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemUsed",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AISystemVersionUsed",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "AltTextAccessibility",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DataMining",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DateCreated",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "DigitalSourceType",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ExtendedDescriptionAccessibility",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Genre",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Keywords",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorName",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LicensorURL",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationCreated",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "LocationShown",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "ObjectName",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "Source",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "UsageTerms",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     },
     {
       "field": "WebStatement",
       "present": 0,
-      "total": 15,
+      "total": 14,
       "pct": 0.0,
       "scored": false
     }

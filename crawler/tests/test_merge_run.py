@@ -271,3 +271,30 @@ def test_merge_adds_new_site_not_in_original_run(tmp_path: Path) -> None:
     sites = pq.read_table(tmp_path / "sites.parquet").to_pylist()
     assert sorted(s["site_id"] for s in sites) == ["alpha", "zeta"]
     assert all(s["run_id"] == "R1" for s in sites)
+
+
+def test_merge_into_run_written_before_a_column_existed(tmp_path: Path) -> None:
+    # A run written before images.content_sha256 existed, then a partial
+    # re-crawl that has it: old rows get nulls, new rows keep their hash.
+    write_run(tmp_path, RunOutput(
+        run=_run("R1"),
+        sites=[_site("R1", s) for s in ("alpha", "beta")],
+        articles=[],
+        images=[_image("R1", "alpha", "https://alpha/a.jpg", "https://alpha/1"),
+                _image("R1", "beta", "https://beta/b.jpg", "https://beta/1")],
+        metadata_fields=[], robots_analysis=[],
+    ))
+    path = tmp_path / "images.parquet"
+    old = pq.read_table(path)
+    pq.write_table(old.drop_columns(["content_sha256"]), path)
+
+    fresh = _image("R2", "beta", "https://beta/c.jpg", "https://beta/2")
+    fresh.content_sha256 = "ab" * 32
+    merge_run(tmp_path, RunOutput(
+        run=_run("R2"), sites=[_site("R2", "beta")], articles=[],
+        images=[fresh], metadata_fields=[], robots_analysis=[],
+    ))
+    rows = {r["image_url"]: r for r in pq.read_table(path).to_pylist()}
+    assert rows["https://alpha/a.jpg"]["content_sha256"] is None
+    assert rows["https://beta/c.jpg"]["content_sha256"] == "ab" * 32
+    assert "https://beta/b.jpg" not in rows
