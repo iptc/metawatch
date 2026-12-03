@@ -86,7 +86,9 @@ sites:
   homepage: https://www.eltelegrafo.com.ec/
   category: newspaper
   language_primary: es
-  notes: ''
+  notes: 'As of 2026-12-02 the K2 news sitemap is current, but every <loc> it
+    lists returns 404 (it omits the numeric id the live URLs carry). No RSS is
+    advertised and robots.txt lists only this sitemap and a menus sitemap.'
   suggested_by: claude
   active: true
   discovery:

@@ -139,15 +139,17 @@ sites:
   homepage: https://www.liberation.fr/
   category: newspaper
   language_primary: fr
-  notes: ''
-  suggested_by: BQ
+  notes: 'Article pages answer 403 to the crawler. The news sitemap carries an
+    image:image for every item, so lead images are measured from that; the RSS
+    feed has none.'
+  suggested_by: claude
   active: true
   discovery:
-    strategy: rss
-    sitemap_urls: []
+    strategy: sitemap
+    sitemap_urls:
+    - https://www.liberation.fr/arc/outboundfeeds/sitemap_news.xml?outputType=xml
     picture_sitemap_url: null
-    rss_urls:
-    - https://www.liberation.fr/arc/outboundfeeds/rss/?outputType=xml
+    rss_urls: []
     js_required: false
   sample:
     max_articles: 20

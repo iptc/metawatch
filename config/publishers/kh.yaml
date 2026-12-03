@@ -49,9 +49,10 @@ sites:
     runner gets a "Just a moment..." JS challenge (HTTP 403) on khmertimeskh.com/feed/,
     both discovery attempts — a consistent block, not flicker. Works from an
     EU/residential IP (feed fresh, with images), so it is a datacenter-IP
-    challenge, not a permanent disallow. May clear once Cloudflare verifies
-    Metawatch as a bot (Web Bot Auth, applied 2026-10); we do not work round
-    the challenge. KH coverage stands via phnom-penh-post + cambojanews.'
+    challenge, not a permanent disallow. Still blocked_by_waf (Cloudflare) in
+    2026-11 and 2026-12 although Metawatch is a Cloudflare verified bot (Web Bot Auth; listed in Cloudflare Radar''s bot directory, checked 2026-12-03), so the site''s own rules block
+    verified bots; only a site-side allow rule would clear it. We do not work
+    round the challenge. KH coverage stands via phnom-penh-post + cambojanews.'
   suggested_by: BQ
   active: true
   discovery:
@@ -74,9 +75,10 @@ sites:
     runner gets a "Just a moment..." JS challenge (HTTP 403) on cambodiadaily.com/feed/,
     both discovery attempts — a consistent block, not flicker. Works from an
     EU/residential IP (Khmer-language feed fresh, with images), so it is a
-    datacenter-IP challenge, not a permanent disallow. May clear once
-    Cloudflare verifies Metawatch as a bot (Web Bot Auth, applied 2026-10); we
-    do not work round the challenge.'
+    datacenter-IP challenge, not a permanent disallow. Metawatch is a Cloudflare verified bot (Web Bot Auth; listed in Cloudflare Radar''s bot directory, checked 2026-12-03). The
+    feed got through in 2026-11 (13 images) but in 2026-12 it yielded one item
+    and the article fetch was rate-limited (HTTP 429), so no images. We do not
+    work round the challenge.'
   suggested_by: BQ
   active: true
   discovery:

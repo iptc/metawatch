@@ -12,6 +12,8 @@ const KEYID = 'rtvhLrHEsgX7dk-Bj5Fb9Zzi2CjxEccPinja47gY6yk';
 // The header value as sent: a quoted structured-field string.
 const FEEDBACK_FORM = 'https://forms.gle/Knhr7ZwvMyEL5MNQA';
 const AGENT_HEADER = `"${SIGNATURE_AGENT}"`;
+// Metawatch's entry in Cloudflare's Verified Bots directory.
+const CLOUDFLARE_RECORD = 'https://radar.cloudflare.com/bots/directory/metawatch';
 ---
 <Layout title="About our crawler">
   <p><a href={`${base}/about/`}>← About Metawatch</a></p>
@@ -33,6 +35,7 @@ const AGENT_HEADER = `"${SIGNATURE_AGENT}"`;
       <tr><th scope="row">User-Agent</th><td><span class="mono">Metawatch/2.0</span></td></tr>
       <tr><th scope="row">From</th><td><span class="mono">metadata-crawler@iptc.org</span></td></tr>
       <tr><th scope="row">Signature-Agent</th><td><span class="mono">{AGENT_HEADER}</span> (<a href="#verify">how to verify</a>)</td></tr>
+      <tr><th scope="row">Cloudflare</th><td>Verified bot (<a href={CLOUDFLARE_RECORD} target="_blank" rel="noopener">directory entry</a>)</td></tr>
       <tr><th scope="row">Robots token</th><td><span class="mono">Metawatch</span></td></tr>
       <tr><th scope="row">Schedule</th><td>Monthly, starting 02:00&nbsp;UTC on the 1st; occasional re-crawls of single sites</td></tr>
       <tr><th scope="row">Volume</th><td>Typically 40&ndash;60 requests per publisher per month</td></tr>
@@ -110,6 +113,13 @@ const AGENT_HEADER = `"${SIGNATURE_AGENT}"`;
   <p>
     Our public key is published at <a href={DIRECTORY}><code>{DIRECTORY}</code></a>. A request
     that claims to be Metawatch but doesn't verify against that key isn't from us.
+  </p>
+  <p>
+    Metawatch is a Cloudflare verified bot, listed in
+    <a href={CLOUDFLARE_RECORD} target="_blank" rel="noopener">Cloudflare Radar's bot directory</a>
+    under the Monitoring &amp; Operations category. If your site is on Cloudflare, it already
+    recognises our signed requests as a verified bot, so you can allow or block us with
+    Cloudflare's verified-bot rules rather than by <code>User-Agent</code> or IP address.
   </p>
 
   <h2>Blocking or limiting us</h2>

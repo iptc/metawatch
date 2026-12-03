@@ -162,9 +162,12 @@ def block_info(
     if raw_status == "ok":
         site_arts = articles_by_site.get(s["site_id"], [])
         if site_arts and s.get("images_analysed", 0) == 0:
+            # The crawler follows redirects, so a final 3xx is a redirect we
+            # were not let through (Proceso Digital's Sucuri wall answers every
+            # article with a Location-less 307 JS challenge), not an article.
             n_blocked = sum(
                 1 for a in site_arts
-                if (a.get("http_status") or 0) == 0 or (a.get("http_status") or 0) >= 400
+                if (a.get("http_status") or 0) == 0 or (a.get("http_status") or 0) >= 300
             )
             if n_blocked / len(site_arts) >= 0.8:
                 return "blocked", "article", None

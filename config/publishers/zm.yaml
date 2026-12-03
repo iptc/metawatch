@@ -25,7 +25,9 @@ sites:
   homepage: https://www.daily-mail.co.zm/
   category: newspaper
   language_primary: en
-  notes: ''
+  notes: 'As of 2026-12-02 /feed/ answers 200 with a 76-byte
+    "<status>Service unavailable.</status>" body, and the WordPress sitemaps
+    return the same stub. Site-side outage or block; no alternative source.'
   suggested_by: BQ
   active: true
   discovery:

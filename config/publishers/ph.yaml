@@ -46,8 +46,8 @@ sites:
   language_primary: en
   notes: 'BLOCKED (path-to-500 revisit): homepage links /rss but it returns an
     empty page (200 text/html, no feed). Site uses Cloudflare. Needs a working
-    feed/sitemap, and may also need Cloudflare to verify Metawatch as a bot
-    (Web Bot Auth, applied 2026-10).'
+    feed/sitemap. Still blocked_by_waf (Cloudflare) in 2026-11 and 2026-12
+    although Metawatch is a Cloudflare verified bot (Web Bot Auth; listed in Cloudflare Radar''s bot directory, checked 2026-12-03), so a site-side allow rule may also be needed.'
   suggested_by: BQ
   active: true
   discovery:

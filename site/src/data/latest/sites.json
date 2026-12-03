@@ -7417,10 +7417,12 @@
     "url": "https://proceso.hn/",
     "country": "HN",
     "category": "online",
-    "status": "no_images",
-    "block_phase": null,
+    "status": "blocked",
+    "block_phase": "article",
     "block_vendor": null,
-    "block_http_codes": {},
+    "block_http_codes": {
+      "307": 20
+    },
     "discovery_strategy": "config:rss",
     "sitemap_url_used": "https://proceso.hn/feed/",
     "articles_sampled": 20,

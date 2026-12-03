@@ -63,15 +63,18 @@ sites:
   homepage: https://www.trouw.nl/
   category: newspaper
   language_primary: nl
-  notes: ''
-  suggested_by: BQ
+  notes: 'home/rss.xml started returning 404 by 2026-12; rss.xml is the
+    site-wide feed (95 items, each with an image enclosure, 2026-12-02).
+    Article pages answer 403 to the crawler (DPG privacy gate), so images are
+    the feed''s media:content, a 320x320 crop; the feed offers no larger size.'
+  suggested_by: claude
   active: true
   discovery:
-    strategy: sitemap
+    strategy: rss
     sitemap_urls: []
     picture_sitemap_url: null
     rss_urls:
-    - https://www.trouw.nl/home/rss.xml
+    - https://www.trouw.nl/rss.xml
     js_required: false
   sample:
     max_articles: 20
