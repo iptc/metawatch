@@ -295,6 +295,22 @@ const displayUrl = site.url ? site.url.replace(/\/+$/, '') : '';
                       <div>
                         <h4>Image</h4>
                         <dl class="image-facts">
+                          {s.image_url && (
+                            <>
+                              <dt>Analysed file</dt>
+                              <dd>
+                                <div class="url-copy">
+                                  <a href={s.image_url} target="_blank" rel="noopener" class="url-text"><code>{s.image_url}</code></a>
+                                  <button type="button" class="copy-btn" data-copy={s.image_url}
+                                          aria-label="Copy the analysed image URL">Copy URL</button>
+                                </div>
+                                <div class="url-note">
+                                  The file the crawler downloaded and read. The article page may
+                                  display a resized or converted copy of it, without its metadata.
+                                </div>
+                              </dd>
+                            </>
+                          )}
                           <dt>MIME</dt><dd><code>{s.mime_type ?? '—'}</code></dd>
                           <dt>Dimensions</dt><dd>{s.width != null && s.height != null ? `${s.width} × ${s.height}` : '—'}</dd>
                           <dt>File size</dt><dd>{fmtBytes(s.file_size_bytes)}</dd>
@@ -437,6 +453,57 @@ const displayUrl = site.url ? site.url.replace(/\/+$/, '') : '';
         }
         window.addEventListener('hashchange', applySampleHash);
         applySampleHash();
+        // Copy buttons in the detail panels (e.g. the analysed image URL, for
+        // pasting into a Content Credentials or metadata checker). Tries the
+        // async Clipboard API, then execCommand; if the browser refuses both,
+        // selects the URL so the reader can copy it with the keyboard.
+        function execCopy(text) {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          var ok = false;
+          try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+          document.body.removeChild(ta);
+          return ok;
+        }
+        function copyText(text) {
+          if (navigator.clipboard && window.isSecureContext) {
+            return navigator.clipboard.writeText(text).catch(function () {
+              if (!execCopy(text)) throw new Error('copy refused');
+            });
+          }
+          return execCopy(text) ? Promise.resolve() : Promise.reject(new Error('copy refused'));
+        }
+        function selectNode(node) {
+          var range = document.createRange();
+          range.selectNodeContents(node);
+          var sel = window.getSelection();
+          sel.removeAllRanges();
+          sel.addRange(range);
+        }
+        var copyKey = /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘C' : 'Ctrl+C';
+        document.querySelectorAll('.copy-btn').forEach(function (btn) {
+          var label = btn.textContent;
+          btn.addEventListener('click', function () {
+            copyText(btn.getAttribute('data-copy') || '').then(function () {
+              btn.textContent = 'Copied';
+              btn.classList.add('copied');
+            }, function () {
+              var urlNode = btn.parentNode && btn.parentNode.querySelector('.url-text code');
+              if (urlNode) selectNode(urlNode);
+              btn.textContent = 'Press ' + copyKey;
+            }).then(function () {
+              setTimeout(function () {
+                btn.textContent = label;
+                btn.classList.remove('copied');
+              }, 2500);
+            });
+          });
+        });
       </script>
     </section>
   )}
@@ -730,6 +797,39 @@ const displayUrl = site.url ? site.url.replace(/\/+$/, '') : '';
   dl.image-facts dd {
     margin: 0;
     overflow-wrap: anywhere;
+  }
+  .url-copy {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  .url-copy .url-text {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .copy-btn {
+    flex: none;
+    font: inherit;
+    font-size: 0.8rem;
+    padding: 0.1rem 0.5rem;
+    border: 1px solid var(--iptc-border, #d1d5db);
+    border-radius: 4px;
+    background: var(--iptc-surface, #fff);
+    color: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .copy-btn:hover {
+    background: var(--iptc-bg, #f3f4f6);
+  }
+  .copy-btn.copied {
+    border-color: var(--iptc-good, #15803d);
+    color: var(--iptc-good, #15803d);
+  }
+  .url-note {
+    margin-top: 0.25rem;
+    color: var(--iptc-muted, #6b7280);
+    font-size: 0.8rem;
   }
   .detail-grid h4.c2pa-heading {
     margin-top: 1.5rem;
