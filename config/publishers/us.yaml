@@ -294,7 +294,20 @@ sites:
   homepage: https://www.bloomberg.com/
   category: news-agency
   language_primary: en
-  notes: ''
+  notes: 'BLOCKED at the article stage by HUMAN (PerimeterX) bot management,
+    not by the paywall. 2026-12-01 crawl from GitHub Actions: news sitemap read
+    fine, all 20 article pages HTTP 403. A local test on 2026-12-02 (residential
+    IP, unsigned) got 7 of 20 articles before HUMAN cut in. Article pages carry
+    a _pxhd cookie. There is no RSS feed or image sitemap to fall back on (robots.txt lists
+    news, collections, video, audio, people and company sitemaps; none has
+    image:image). The 7 images reached were assets.bwbx.io 1200px renditions
+    with no IPTC or C2PA, so expect a score near 0 once covered. Bloomberg is
+    an IPTC member: the route is to ask their web/security team to allowlist
+    Metawatch in HUMAN, matching on User-Agent "Metawatch/2.0", the From
+    header (metadata-crawler@iptc.org) or the Web Bot Auth signature sent on
+    scheduled crawls; load is ~20 articles + 20 images a month with a
+    per-request delay. Do not work round the block (browser UA, residential
+    egress). Once allowlisted, a merge re-crawl can patch the current month.'
   suggested_by: BQ
   active: true
   discovery:

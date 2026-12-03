@@ -25,7 +25,10 @@ sites:
   homepage: https://kg.akipress.org/
   category: online
   language_primary: ru
-  notes: ''
+  notes: 'As of 2026-12-02 rss/news.rss (= /rss/) still answers but its newest
+    item is from 2026-10-23, so it falls outside the 30-day window. No other
+    feed or sitemap is advertised (robots.txt lists none; /sitemap.xml is the
+    homepage). Check again before the January crawl.'
   suggested_by: BQ
   active: true
   discovery:

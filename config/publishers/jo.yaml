@@ -26,15 +26,17 @@ sites:
   homepage: https://www.albawaba.com/
   category: online
   language_primary: en
-  notes: 'Pan-Arab outlet headquartered in Amman.'
-  suggested_by: BQ
+  notes: 'Pan-Arab outlet headquartered in Amman. rss.xml is a redirect loop
+    and article pages answer 403. sitemap_recent_en.xml (in robots.txt) has an
+    image:image per item; the news sitemap has none.'
+  suggested_by: claude
   active: true
   discovery:
-    strategy: rss
-    sitemap_urls: []
+    strategy: sitemap
+    sitemap_urls:
+    - https://www.albawaba.com/sitemap/sitemap_recent_en.xml
     picture_sitemap_url: null
-    rss_urls:
-    - https://www.albawaba.com/rss.xml
+    rss_urls: []
     js_required: false
   sample:
     max_articles: 20

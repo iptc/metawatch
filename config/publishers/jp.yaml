@@ -44,9 +44,11 @@ sites:
   homepage: https://www.japanindustrynews.com/
   category: newspaper
   language_primary: en
-  notes: ''
-  suggested_by: BQ
-  active: true
+  notes: 'Inactive from 2026-12: the newest feed item is dated 2025-09-28 and
+    the site has published nothing since, so a 30-day window samples nothing.
+    Re-activate if it resumes.'
+  suggested_by: claude
+  active: false
   discovery:
     strategy: sitemap
     sitemap_urls: []

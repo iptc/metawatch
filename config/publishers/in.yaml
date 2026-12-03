@@ -218,7 +218,8 @@ sites:
   notes: 'BLOCKED — Cloudflare (path-to-500 revisit). Correct feed is
     https://cms.thewire.in/feed (40 fresh entries with images, found by BQ), but
     Cloudflare returns a "Just a moment..." challenge to the US crawl runner.
-    Works from a normal browser/EU IP. May clear once Cloudflare verifies Metawatch as a bot (Web Bot Auth, applied 2026-10); we do not work round the challenge.'
+    Works from a normal browser/EU IP. Cleared: crawled OK in 2026-11 (8
+    images) and 2026-12 (16 images). Metawatch is a Cloudflare verified bot (Web Bot Auth; listed in Cloudflare Radar''s bot directory, checked 2026-12-03).'
   suggested_by: BQ
   active: true
   discovery:
