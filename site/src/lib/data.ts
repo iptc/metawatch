@@ -588,3 +588,17 @@ export function countryName(cc: string): string {
 export function categoryLabel(cat: string): string {
   return cat.replace(/-/g, ' ');
 }
+
+// IPTC PLUS Data Mining (XMP-plus:DataMining) value on a sampled image, or
+// null when the image doesn't carry it. Values are PLUS vocabulary codes such
+// as DMI-PROHIBITED-AIMLTRAINING (sometimes as the full ns.useplus.org URI).
+export function plusDataMining(s: SampleRow): string | null {
+  const v = s.metadata?.['XMP-plus:DataMining'];
+  if (v == null || v === '') return null;
+  return Array.isArray(v) ? v.map(String).join(', ') : String(v);
+}
+
+// Short code for a PLUS Data Mining value: strips the vocabulary URI prefix.
+export function plusDataMiningCode(v: string): string {
+  return v.replace(/^https?:\/\/ns\.useplus\.org\/ldf\/vocab\//, '');
+}
