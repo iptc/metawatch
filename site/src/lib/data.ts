@@ -602,3 +602,14 @@ export function plusDataMining(s: SampleRow): string | null {
 export function plusDataMiningCode(v: string): string {
   return v.replace(/^https?:\/\/ns\.useplus\.org\/ldf\/vocab\//, '');
 }
+
+// Whether a sampled image declares a Digital Source Type anywhere: in its
+// IPTC XMP block or in its C2PA provenance.
+export function hasDst(s: SampleRow): boolean {
+  return Boolean(s.dst_iptc) || c2paSourceTypes(s).length > 0;
+}
+
+// The vocabulary term at the end of a DST URI (e.g. trainedAlgorithmicMedia).
+export function dstTerm(uri: string): string {
+  return uri.replace(/\/+$/, '').split('/').pop() ?? uri;
+}

@@ -19,6 +19,7 @@ import {
   c2paRemoteManifestUrl,
   c2paRemoteFetchErrorLabel,
   plusDataMining,
+  hasDst,
 } from '../../lib/data';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -181,6 +182,10 @@ const displayUrl = site.url ? site.url.replace(/\/+$/, '') : '';
         Showing only the {samples.filter(s => plusDataMining(s)).length} image{samples.filter(s => plusDataMining(s)).length === 1 ? '' : 's'}
         with an IPTC PLUS Data Mining value. <a href="#sample">Show all {samples.length}</a>
       </p>
+      <p class="sample-filter" id="sample-filter-dst" hidden>
+        Showing only the {samples.filter(hasDst).length} image{samples.filter(hasDst).length === 1 ? '' : 's'}
+        with a declared Digital Source Type (in IPTC XMP or C2PA). <a href="#sample">Show all {samples.length}</a>
+      </p>
       <table class="samples">
         <thead>
           <tr>
@@ -217,7 +222,8 @@ const displayUrl = site.url ? site.url.replace(/\/+$/, '') : '';
               <>
                 <tr class="summary-row" id={`image-${i + 1}`} data-detail={detailId}
                     data-c2pa={s.has_c2pa ? '1' : '0'}
-                    data-datamining={plusDataMining(s) ? '1' : '0'}>
+                    data-datamining={plusDataMining(s) ? '1' : '0'}
+                    data-dst={hasDst(s) ? '1' : '0'}>
                   <td class="num">
                     <button class="samples-toggle"
                             aria-controls={detailId}
@@ -426,10 +432,12 @@ const displayUrl = site.url ? site.url.replace(/\/+$/, '') : '';
         // Deep links from the C2PA and AI-preferences pages:
         //   #c2pa        → show only the sample rows whose image has a manifest
         //   #datamining  → show only rows whose image has PLUS:DataMining
+        //   #dst         → show only rows whose image declares a source type
         //   #image-N     → open row N's details and bring it into view
         var SAMPLE_FILTERS = {
           '#c2pa': { attr: 'data-c2pa', note: 'sample-filter' },
           '#datamining': { attr: 'data-datamining', note: 'sample-filter-datamining' },
+          '#dst': { attr: 'data-dst', note: 'sample-filter-dst' },
         };
         function applySampleHash() {
           var hash = window.location.hash;
@@ -605,6 +613,7 @@ const displayUrl = site.url ? site.url.replace(/\/+$/, '') : '';
             {dst.images_with_dst_c2pa} declared one inside a C2PA <code>c2pa.actions</code> assertion.{" "}
           </>
         )}
+        {samples.some(hasDst) && <><a href="#dst">Show {samples.filter(hasDst).length === 1 ? 'it' : 'them'} in this run's sample ↑</a>{" "}</>}
         See the <a href="/dst/">project-wide source-type page</a> for what the buckets mean.
       </p>
       <div class="grid-2">

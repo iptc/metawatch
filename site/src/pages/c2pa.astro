@@ -3,7 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import TimeSeriesChart from '../components/TimeSeriesChart.astro';
 import {
   getC2pa, getHistory, getSites, getSiteSamples, countryName,
-  c2paAiDisplay, c2paSourceTypes, C2PA_AI_DISPLAY_LABEL, C2PA_AI_DISPLAY_ORDER,
+  c2paAiDisplay, c2paSourceTypes, C2PA_AI_DISPLAY_LABEL, C2PA_AI_DISPLAY_ORDER, dstTerm,
 } from '../lib/data';
 
 const data = getC2pa();
@@ -16,7 +16,6 @@ const c2paImages = getSites()
   .flatMap(site => getSiteSamples(site.site_id).map((s, i) => ({ site, s, row: i + 1 })))
   .filter(({ s }) => s.has_c2pa)
   .sort((a, b) => a.site.site_name.localeCompare(b.site.site_name) || a.row - b.row);
-const dstTerm = (uri: string) => uri.replace(/\/+$/, '').split('/').pop() ?? uri;
 const aiLevelCounts = C2PA_AI_DISPLAY_ORDER
   .map(level => ({ level, images: c2paImages.filter(({ s }) => c2paAiDisplay(s) === level).length }))
   .filter(r => r.images > 0);

@@ -1,8 +1,36 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { getDst, countryName } from '../lib/data';
+import { getDst, countryName, getSites, getSiteSamples, c2paSourceTypes, hasDst, dstTerm } from '../lib/data';
 
 const data = getDst();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+// Every image declaring a source type, with its row number on the publisher
+// page so "View" opens that image's details (#image-N), as on the C2PA and
+// PLUS:DataMining pages.
+const dstImages = getSites()
+  .flatMap(site => getSiteSamples(site.site_id).map((s, i) => ({ site, s, row: i + 1 })))
+  .filter(({ s }) => hasDst(s))
+  .sort((a, b) => a.site.site_name.localeCompare(b.site.site_name) || a.row - b.row);
+const nXmp = dstImages.filter(({ s }) => s.dst_iptc).length;
+const nC2pa = dstImages.filter(({ s }) => c2paSourceTypes(s).length > 0).length;
+const nBoth = dstImages.filter(({ s }) => s.dst_iptc && c2paSourceTypes(s).length > 0).length;
+
+// Per publisher, linking to its sample filtered to these images (#dst).
+const dstSites = Object.values(
+  dstImages.reduce((acc, { site, s }) => {
+    const r = acc[site.site_id] ??= { site, xmp: 0, c2pa: 0, total: 0 };
+    r.total += 1;
+    if (s.dst_iptc) r.xmp += 1;
+    if (c2paSourceTypes(s).length > 0) r.c2pa += 1;
+    return acc;
+  }, {} as Record<string, { site: (typeof dstImages)[number]['site']; xmp: number; c2pa: number; total: number }>)
+).sort((a, b) => b.total - a.total || a.site.site_name.localeCompare(b.site.site_name));
+
+// Bucket for a URI, from the export's own URI → bucket tables.
+const bucketOf = new Map<string, string>(
+  [...data.by_uri_iptc, ...data.by_uri_c2pa].map(r => [r.uri, r.bucket] as [string, string])
+);
 const SPEC = 'https://iptc.org/std/photometadata/specification/IPTC-PhotoMetadata#digital-source-type';
 const NEWSCODES = 'http://cv.iptc.org/newscodes/digitalsourcetype/';
 
@@ -139,6 +167,85 @@ function pct(n: number, of: number): string {
     </>
   )}
 
+  {dstImages.length > 0 && (
+    <>
+      <h2 id="publishers">By publisher</h2>
+      <p>
+        Publishers with at least one sampled image declaring a source type. Click a count to
+        see those images on the publisher's page.
+      </p>
+      <table class="sortable">
+        <thead><tr><th>Publisher</th><th>Country</th><th class="num">In IPTC XMP</th><th class="num">In C2PA</th><th class="num">Images</th></tr></thead>
+        <tbody>
+          {dstSites.map(r => (
+            <tr>
+              <td><a href={`${base}/sites/${r.site.site_id}/`}>{r.site.site_name}</a></td>
+              <td>{countryName(r.site.country)} <span class="cc">({r.site.country})</span></td>
+              <td class="num">{r.xmp || '—'}</td>
+              <td class="num">{r.c2pa || '—'}</td>
+              <td class="num"><a href={`${base}/sites/${r.site.site_id}/#dst`} title={`Show these images on ${r.site.site_name}'s page`}>{r.total}</a></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+
+      <h2 id="images">Every image with a declared source type</h2>
+      <p>
+        All {dstImages.length} sampled image{dstImages.length === 1 ? '' : 's'} declaring a
+        Digital Source Type in this run, in IPTC XMP, in C2PA, or both. Click an image
+        (or <strong>View</strong>) to open it on its publisher page with the full metadata
+        details expanded. C2PA values cover the whole provenance tree where the crawl recorded
+        it, including the manifests of ingredients.
+      </p>
+      <div class="card-row">
+        <div class="stat"><span class="stat-label">Declared in IPTC XMP</span><span class="stat-value">{nXmp}</span></div>
+        <div class="stat"><span class="stat-label">Declared in C2PA</span><span class="stat-value">{nC2pa}</span></div>
+        <div class="stat"><span class="stat-label">Declared in both</span><span class="stat-value">{nBoth}</span></div>
+      </div>
+      <table class="sortable dst-images">
+        <thead><tr><th>Image</th><th>Site</th><th>Country</th><th>Article</th><th>IPTC XMP</th><th>C2PA</th></tr></thead>
+        <tbody>
+          {dstImages.map(({ site, s, row }) => (
+            <tr>
+              <td>
+                <a href={`${base}/sites/${site.site_id}/#image-${row}`} class="view-link"
+                   title={`View this image on ${site.site_name}'s page`}>
+                  {s.image_url && s.image_http_status === 200
+                    ? <img src={s.image_url} alt="" class="thumb" loading="lazy" decoding="async" />
+                    : null}
+                  <span>View&nbsp;→</span>
+                </a>
+              </td>
+              <td><a href={`${base}/sites/${site.site_id}/`}>{site.site_name}</a></td>
+              <td>{countryName(site.country)}</td>
+              <td class="article-cell">
+                <a href={s.article_url} target="_blank" rel="noopener">{s.title || s.article_url} ↗</a>
+              </td>
+              <td data-sort={s.dst_iptc ? dstTerm(s.dst_iptc) : ''}>
+                {s.dst_iptc
+                  ? <div>
+                      <a href={s.dst_iptc} target="_blank" rel="noopener"><code>{dstTerm(s.dst_iptc)}</code></a>
+                      {bucketOf.get(s.dst_iptc) && <div class="bucket">{bucketOf.get(s.dst_iptc)}</div>}
+                    </div>
+                  : <span class="none">—</span>}
+              </td>
+              <td data-sort={c2paSourceTypes(s).map(dstTerm).join(' ')}>
+                {c2paSourceTypes(s).length > 0
+                  ? [...new Set(c2paSourceTypes(s))].map(uri => (
+                      <div>
+                        <a href={uri} target="_blank" rel="noopener"><code>{dstTerm(uri)}</code></a>
+                        {bucketOf.get(uri) && <div class="bucket">{bucketOf.get(uri)}</div>}
+                      </div>
+                    ))
+                  : <span class="none">—</span>}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </>
+  )}
+
   <p style="color:var(--iptc-muted);font-size:0.9rem;margin-top:1.5rem">
     The bucket → label mapping is in
     <code>config/dst_vocab.yaml</code> and is applied at export time, not at
@@ -147,3 +254,28 @@ function pct(n: number, of: number): string {
     every historical run without re-crawling.
   </p>
 </Layout>
+
+<style>
+  .cc { color: var(--iptc-muted, #6b7280); }
+  .dst-images .thumb {
+    width: 96px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+    background: var(--iptc-bar-bg, #eaecef);
+  }
+  .dst-images .view-link {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    font-size: 0.85rem;
+  }
+  .dst-images .article-cell { max-width: 18rem; }
+  /* Long camelCase terms (compositeWithTrainedAlgorithmicMedia) would
+     otherwise push the table past the page width. */
+  .dst-images td code { overflow-wrap: anywhere; }
+  .dst-images td > div + div { margin-top: 0.35rem; }
+  .dst-images .bucket { font-size: 0.8rem; color: var(--iptc-muted, #6b7280); }
+  .dst-images .none { color: var(--iptc-muted, #6b7280); }
+</style>
