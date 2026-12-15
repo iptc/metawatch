@@ -100,6 +100,16 @@
       "num": 1,
       "denom": 735,
       "pct": 0.1
+    },
+    {
+      "key": "usage-ai-training",
+      "scope": "site",
+      "label": "robots.txt \u2014 __usage_ai-training",
+      "note": "Training preference group (IETF Internet-Draft, Nov 2026)",
+      "num": 21,
+      "denom": 735,
+      "pct": 2.9,
+      "checked_on": "2026-12-15"
     }
   ],
   "ai_bots": [
@@ -617,6 +627,13 @@
       "a_count": 4,
       "both": 2,
       "pct": 50.0
+    },
+    {
+      "a": "uses __usage_ai-training",
+      "b": "blocks \u22651 AI UA",
+      "a_count": 21,
+      "both": 21,
+      "pct": 100.0
     }
   ],
   "by_signal": {
@@ -10564,6 +10581,201 @@
         "ai_train": "no",
         "ai_input": null,
         "search": "yes"
+      }
+    ],
+    "usage-ai-training": [
+      {
+        "site_id": "corriere-della-sera",
+        "site_name": "Corriere della Sera",
+        "country": "IT",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "dawn",
+        "site_name": "Dawn",
+        "country": "PK",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "delfi",
+        "site_name": "Delfi",
+        "country": "EE",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "france-televisions",
+        "site_name": "France T\u00e9l\u00e9visions (franceinfo)",
+        "country": "FR",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "frankfurter-rundschau",
+        "site_name": "Frankfurter Rundschau",
+        "country": "DE",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "heise-online",
+        "site_name": "Heise Online",
+        "country": "DE",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "iltalehti",
+        "site_name": "Iltalehti",
+        "country": "FI",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "la-presse",
+        "site_name": "La Presse",
+        "country": "CA",
+        "verdict": "disallow",
+        "rules": [
+          "Allow: /xtra/",
+          "Allow: /robots.txt",
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "n-tv",
+        "site_name": "n-tv",
+        "country": "DE",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "national-post",
+        "site_name": "National Post",
+        "country": "CA",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "nederlands-dagblad",
+        "site_name": "Nederlands Dagblad",
+        "country": "NL",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "newsroom-nz",
+        "site_name": "Newsroom",
+        "country": "NZ",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "nrk",
+        "site_name": "NRK",
+        "country": "NO",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "otago-daily-times",
+        "site_name": "Otago Daily Times",
+        "country": "NZ",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "rtl-news",
+        "site_name": "RTL News",
+        "country": "DE",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "rte-news",
+        "site_name": "RT\u00c9 News",
+        "country": "IE",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "stern-de",
+        "site_name": "stern.de",
+        "country": "DE",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /",
+          "Allow: /kaufkosmos/",
+          "Allow: /ada/"
+        ]
+      },
+      {
+        "site_id": "svt-nyheter",
+        "site_name": "SVT Nyheter",
+        "country": "SE",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "the-post-nz",
+        "site_name": "The Post",
+        "country": "NZ",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "verslo-inios",
+        "site_name": "Verslo \u017einios",
+        "country": "LT",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
+      },
+      {
+        "site_id": "dnevnik-bg",
+        "site_name": "\u0414\u043d\u0435\u0432\u043d\u0438\u043a",
+        "country": "BG",
+        "verdict": "disallow",
+        "rules": [
+          "Disallow: /"
+        ]
       }
     ],
     "noai-meta": [

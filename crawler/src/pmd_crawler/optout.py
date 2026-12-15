@@ -1,11 +1,12 @@
 """AI opt-out signal probes.
 
-Phase 3 work. Collects machine-readable opt-out signals across the eight
+Phase 3 work. Collects machine-readable opt-out signals across the
 mechanisms tracked on the /ai-policy/ page:
 
   Site-wide  -- robots.txt AI-bot matrix, /.well-known/tdmrep.json, /ai.txt,
                 robots.txt RSL `License:` directive, /.well-known/trust.txt
-                (datatrainingallowed=).
+                (datatrainingallowed=), robots.txt `__usage_ai-training`
+                policy-token groups.
   Image-level - noai/noimageai in HTTP response headers or article <meta robots>,
                 CAWG Training and Data Mining Assertion in C2PA manifests, and
                 the IPTC PLUS:DataMining XMP field (already extracted upstream).
@@ -68,6 +69,11 @@ _CONTENT_SIGNAL_LINE_RE = re.compile(
 # on a line is preserved but doesn't get its own dashboard column.
 _CONTENT_SIGNAL_KNOWN = ("search", "ai-input", "ai-train")
 
+# Policy token for AI-training preferences, written as an ordinary User-agent
+# group. Spec: draft-kelley-aipref-training-preference-signal (individual
+# Internet-Draft, -01 of 2026-11-16).
+USAGE_AI_TRAINING_TOKEN = "__usage_ai-training"
+
 
 @dataclass
 class AiBotVerdict:
@@ -86,6 +92,12 @@ class RobotsAiAnalysis:
     # (e.g. "ai-train"); values are the literal directive value as-written
     # (e.g. "no" / "yes"), lower-cased and stripped.
     content_signals: dict[str, str] = field(default_factory=dict)
+    # __usage_ai-training preference at the site root: "disallow" (against AI
+    # training), "allow" (in favour), or None when no group names the token.
+    usage_ai_training: str | None = None
+    # The Allow/Disallow lines of those groups, in file order. Preferences are
+    # per path, so the root verdict alone can hide exceptions.
+    usage_ai_training_rules: list[str] = field(default_factory=list)
 
     @property
     def blocked_count(self) -> int:
@@ -130,7 +142,48 @@ def analyse_robots_for_ai(robots_text: str, site_url: str) -> RobotsAiAnalysis:
 
     out.rsl_license_urls = [m.group(1).strip() for m in _RSL_LINE_RE.finditer(robots_text)]
     out.content_signals = _parse_content_signals(robots_text)
+    out.usage_ai_training, out.usage_ai_training_rules = parse_usage_ai_training(
+        robots_text, site_url,
+    )
     return out
+
+
+def parse_usage_ai_training(robots_text: str, site_url: str) -> tuple[str | None, list[str]]:
+    """Return (root verdict, rules) for the ``__usage_ai-training`` token.
+
+    We can't simply ask Protego about the token: it falls back to the
+    ``User-agent: *`` group and matches product tokens by substring, whereas
+    the draft (sections 4.1, 4.2) requires an exact, case-insensitive match
+    and says wildcard groups MUST NOT count. So collect the rules of the
+    groups that name the token, then let Protego evaluate just those.
+
+    A group that doesn't disallow the root expresses a preference *in favour*
+    of training there, even if its only rule is ``Disallow: /premium/``.
+    """
+    rules: list[str] = []
+    found = False
+    in_group = False       # current group names the token
+    reading_agents = False  # still in the run of User-agent lines opening a group
+    for raw in robots_text.lstrip("\ufeff").splitlines():
+        name, sep, value = raw.split("#", 1)[0].partition(":")
+        if not sep:
+            continue
+        name, value = name.strip().lower(), value.strip()
+        if name == "user-agent":
+            if not reading_agents:
+                in_group, reading_agents = False, True
+            if value.lower() == USAGE_AI_TRAINING_TOKEN:
+                in_group = found = True
+        elif name in ("allow", "disallow"):
+            reading_agents = False
+            if in_group:
+                rules.append(f"{name.capitalize()}: {value}".rstrip())
+        # Other lines (Sitemap, Crawl-delay, ...) neither open nor close a group.
+    if not found:
+        return None, []
+    group = "\n".join([f"User-agent: {USAGE_AI_TRAINING_TOKEN}", *rules])
+    allowed = Protego.parse(group).can_fetch(site_root(site_url), USAGE_AI_TRAINING_TOKEN)
+    return ("allow" if allowed else "disallow"), rules
 
 
 def _parse_content_signals(robots_text: str) -> dict[str, str]:

@@ -48,6 +48,7 @@ uas:
   - { ua: Meta-ExternalAgent,           operator: Meta }
   - { ua: Meta-ExternalFetcher,         operator: Meta }
   - { ua: bingbot,                      operator: Microsoft }
+  - { ua: MistralAI-Training,           operator: Mistral }
   - { ua: MistralAI-User,               operator: Mistral }
   - { ua: MyCentralAIScraperBot,        operator: MyCentral }
   - { ua: NewsNow,                      operator: NewsNow }

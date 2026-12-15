@@ -45,6 +45,7 @@ All run from the repo root after `pip install -e './crawler[dev]'`.
 |---|---|
 | `pmd-crawler smoke-test --site-id X` | Quick end-to-end check of one site's discovery + article fetch + image metadata. |
 | `pmd-crawler run --site-id ...` | Full crawl; writes Parquet to `--output`. |
+| `pmd-crawler robots-scan --output data/robots/YYYY-MM-DD.parquet` | Fetches only robots.txt for every site (about a minute) to refresh `__usage_ai-training` adoption between monthly crawls. Run the export afterwards. |
 | `crawler/scripts/probe_publishers.py --country XX` | Checks every publisher's homepage/RSS/sitemap URLs resolve and parse. Does NOT fetch articles. Writes JSON to `--out`. |
 | `crawler/scripts/suggest_feeds.py --probe <file>` | For every `rss_dead` site in a probe JSON: scans homepage `<link rel=alternate>` and common sitemap paths (incl. `robots.txt`) for replacements. |
 | `crawler/scripts/export_for_site.py` | Exports the latest run to JSON for the Astro site. |

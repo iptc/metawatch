@@ -319,6 +319,8 @@ One Parquet file per logical table per run, written to `data/runs/{YYYY-MM-DD}/`
 | content_signal_ai_train | string | Phase 3 — `yes`/`no`/null |
 | content_signal_ai_input | string | Phase 3 — `yes`/`no`/null |
 | content_signal_search | string | Phase 3 — `yes`/`no`/null |
+| usage_ai_training | string | Phase 3 — robots.txt `__usage_ai-training` group: `disallow`/`allow` at the site root, null if no group names the token |
+| usage_ai_training_rules | list<string> | Phase 3 — the Allow/Disallow lines of that group |
 | has_tdmrep | bool | Phase 3 |
 | has_trust_txt | bool | Phase 3 |
 | has_ai_txt | bool | Phase 3 |
@@ -405,6 +407,23 @@ Long format. Lets us answer "which specific fields are most/least populated."
 | user_agent | string | from a fixed list of ~50 well-known UAs |
 | status | string | `allowed` \| `disallowed` \| `partial` |
 | disallowed_paths | list<string> | when `partial` |
+
+### `data/robots/{date}.parquet` (robots.txt-only scans, 1 row per site)
+
+Written by `pmd-crawler robots-scan` to refresh robots.txt signals between
+monthly crawls. The exporter uses the newest scan dated on or after the run it
+exports (and before the next run) for `__usage_ai-training`. `robots_text` is
+kept so signals proposed later can be read from past scans.
+
+| field | type | notes |
+|---|---|---|
+| site_id | string | from YAML |
+| robots_url | string | always at the host root |
+| fetched_at | timestamp | |
+| http_status | int | 0 when the request failed |
+| usage_ai_training | string | as in `sites.parquet` |
+| usage_ai_training_rules | list<string> | as in `sites.parquet` |
+| robots_text | string | body of a 200 response |
 
 ## 8. Tracked AI/scraper UAs (Phase 3)
 
