@@ -9,6 +9,7 @@ See [SPEC.md](SPEC.md) for the full specification.
 ```
 crawler/             Python crawler (CLI: pmd-crawler)
 config/publishers/   Per-country YAML publisher lists ({cc}.yaml)
+data/robots/         robots.txt-only scans made between monthly runs (Parquet)
 data/runs/           Crawl results, one directory per monthly run (Parquet)
 site/                Astro static site (deployed to GitHub Pages)
 .github/             CI + scheduled crawl workflows

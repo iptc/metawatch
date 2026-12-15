@@ -240,3 +240,77 @@ def test_site_root_strips_query_and_fragment():
 
 def test_site_root_preserves_port():
     assert site_root("https://example.com:8443/x/") == "https://example.com:8443/"
+
+
+# ──────────────────────────────────────────────────────────────────────────────
+# __usage_ai-training policy token (draft-kelley-aipref-training-preference-signal)
+# ──────────────────────────────────────────────────────────────────────────────
+
+def _usage(robots: str, url: str = "https://example.com"):
+    out = analyse_robots_for_ai(robots, url)
+    return out.usage_ai_training, out.usage_ai_training_rules
+
+
+def test_usage_ai_training_draft_example():
+    robots = "User-Agent: __usage_ai-training\nDisallow: /\nAllow: /press-kit/\n"
+    assert _usage(robots) == ("disallow", ["Disallow: /", "Allow: /press-kit/"])
+
+
+def test_usage_ai_training_wildcard_group_does_not_count():
+    assert _usage("User-agent: *\nDisallow: /\n") == (None, [])
+
+
+def test_usage_ai_training_needs_exact_token():
+    # Protego alone would match "ai-training" as a substring of the token.
+    for ua in ("ai-training", "__usage_ai-training-images", "__usage"):
+        assert _usage(f"User-agent: {ua}\nDisallow: /\n") == (None, [])
+
+
+def test_usage_ai_training_case_comment_and_bom():
+    robots = "﻿user-agent: __Usage_AI-Training # no training\r\ndisallow: / # all\r\n"
+    assert _usage(robots) == ("disallow", ["Disallow: /"])
+
+
+def test_usage_ai_training_shared_group_and_group_boundaries():
+    robots = """\
+User-agent: GPTBot
+User-agent: __usage_ai-training
+
+Crawl-delay: 5
+User-agent: CCBot
+Disallow: /
+
+User-agent: Googlebot
+Disallow: /search
+"""
+    assert _usage(robots) == ("disallow", ["Disallow: /"])
+
+
+def test_usage_ai_training_repeated_groups_are_combined():
+    robots = """\
+User-agent: __usage_ai-training
+Allow: /press/
+User-agent: *
+Disallow: /admin
+User-agent: __usage_ai-training
+Disallow: /
+"""
+    assert _usage(robots) == ("disallow", ["Allow: /press/", "Disallow: /"])
+
+
+def test_usage_ai_training_in_favour_at_root():
+    assert _usage("User-agent: __usage_ai-training\nAllow: /\n")[0] == "allow"
+    assert _usage("User-agent: __usage_ai-training\nDisallow:\n") == ("allow", ["Disallow:"])
+    # Only a section is refused, so the root is (per the draft) in favour.
+    assert _usage("User-agent: __usage_ai-training\nDisallow: /premium/\n") == (
+        "allow", ["Disallow: /premium/"])
+
+
+def test_usage_ai_training_judged_at_host_root_not_site_path():
+    robots = "User-agent: __usage_ai-training\nDisallow: /news\n"
+    assert _usage(robots, "https://example.com/news/")[0] == "allow"
+
+
+def test_usage_ai_training_group_leaves_bot_matrix_alone():
+    out = analyse_robots_for_ai("User-agent: __usage_ai-training\nDisallow: /\n", "https://example.com")
+    assert out.blocked_count == 0

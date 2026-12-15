@@ -110,6 +110,17 @@ def read(path: Path) -> list[dict]:
     return pq.read_table(path).to_pylist()
 
 
+def robots_scan_for_run(run_dir: Path, all_runs: list[Path], robots_dir: Path) -> Path | None:
+    """Newest robots.txt-only scan made between this run and the next one.
+
+    Scans (``pmd-crawler robots-scan``) refresh robots.txt signals between
+    monthly crawls; once the next crawl lands it supersedes them.
+    """
+    next_run = min((r.name for r in all_runs if r.name > run_dir.name), default="9999")
+    scans = [p for p in robots_dir.glob("*.parquet") if run_dir.name <= p.stem < next_run]
+    return max(scans, key=lambda p: p.stem, default=None)
+
+
 def fmt_dt(v) -> str | None:
     if v is None:
         return None
@@ -637,6 +648,18 @@ def export_run(run_dir: Path, out_dir: Path, all_runs: list[Path]) -> None:
     ok_imgs = [i for i in images if i["http_status"] == 200]
     n_imgs = len(ok_imgs)
 
+    # __usage_ai-training preferences: from a robots.txt-only scan newer than
+    # the crawl if there is one, else from the crawl itself. Either way over
+    # probed_sites, so the percentage is comparable with the other signals.
+    scan_path = robots_scan_for_run(run_dir, all_runs, run_dir.parent.parent / "robots")
+    usage_rows = {r["site_id"]: r for r in (read(scan_path) if scan_path else probed_sites)}
+    # Runs from before the draft have no such column: not measured, not 0%.
+    usage_measured = any("usage_ai_training" in r for r in usage_rows.values())
+    usage_by_site = {
+        s["site_id"]: usage_rows[s["site_id"]] for s in probed_sites
+        if usage_rows.get(s["site_id"], {}).get("usage_ai_training")
+    }
+
     def _pct(num: int, den: int) -> float:
         return round(100.0 * num / den, 1) if den else 0.0
 
@@ -790,6 +813,17 @@ def export_run(run_dir: Path, out_dir: Path, all_runs: list[Path]) -> None:
         },
     ]
 
+    if usage_measured:
+        signals_out.append({
+            "key": "usage-ai-training", "scope": "site",
+            "label": "robots.txt — __usage_ai-training",
+            "note": "Training preference group (IETF Internet-Draft, Nov 2026)",
+            "num": len(usage_by_site), "denom": n_probed,
+            "pct": _pct(len(usage_by_site), n_probed),
+            # Set when the figure is newer than the rest of the page's data.
+            "checked_on": scan_path.stem if scan_path else None,
+        })
+
     # Per-UA block-rate matrix. Group rows by user_agent; count "disallowed".
     ua_groups: dict[str, dict] = {}
     sites_in_matrix: set[str] = set()
@@ -863,6 +897,9 @@ def export_run(run_dir: Path, out_dir: Path, all_runs: list[Path]) -> None:
          "has tdmrep.json",  lambda s: s["has_tdmrep"]),
         ("has RSL License", lambda s: s["has_rsl"],
          "blocks ≥1 AI UA", lambda s: s["ai_bots_blocked_count"] > 0),
+        *([("uses __usage_ai-training", lambda s: s["site_id"] in usage_by_site,
+            "blocks ≥1 AI UA", lambda s: s["ai_bots_blocked_count"] > 0)]
+          if usage_measured else []),
     ]:
         both, denom, pct = _frac(a_pred, b_pred)
         convergence_out.append({
@@ -933,6 +970,16 @@ def export_run(run_dir: Path, out_dir: Path, all_runs: list[Path]) -> None:
         ],
         key=_cs_sort_key,
     )
+    # __usage_ai-training: preferences against training first.
+    usage_sites = sorted(
+        [
+            {**_site_basic(sid),
+             "verdict": r["usage_ai_training"],
+             "rules": list(r["usage_ai_training_rules"] or [])}
+            for sid, r in usage_by_site.items()
+        ],
+        key=lambda x: (x["verdict"] != "disallow", x["site_name"].lower()),
+    )
     # robots-ai: sites that block ≥1 UA, sorted by block count desc.
     robots_ai_sites = sorted(
         [
@@ -988,6 +1035,7 @@ def export_run(run_dir: Path, out_dir: Path, all_runs: list[Path]) -> None:
         "ai-txt": ai_txt_sites,
         "trust-txt-dta": trust_dta_sites,
         "content-signals": content_signals_sites,
+        "usage-ai-training": usage_sites,
         "noai-meta": noai_sites,
         "noarchive-meta": noarchive_sites,
         "iptc-datamining": datamining_sites,

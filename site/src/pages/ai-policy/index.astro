@@ -52,7 +52,7 @@ function bar(pct: number, max = 100) {
         <div class="scope-pill">{s.scope === 'site' ? 'per site' : 'per image'}</div>
         <div class="pct">{s.pct.toFixed(1)}%</div>
         <div class="label">{s.label}</div>
-        <div class="note">{s.note}</div>
+        <div class="note">{s.note}{s.checked_on && `; checked ${s.checked_on}`}</div>
         <div class="frac">{s.num.toLocaleString()} of {s.denom.toLocaleString()} →</div>
       </a>
     ))}
@@ -196,6 +196,17 @@ function bar(pct: number, max = 100) {
       <code>&lt;signal&gt;</code> is one of <code>search</code>, <code>ai-input</code>,
       <code>ai-train</code>; merged across lines with last-wins. We record the
       presence flag plus each signal's value.</li>
+    <li><strong>__usage_ai-training</strong>: look in robots.txt for a group addressed to
+      <code>User-agent: __usage_ai-training</code>, the policy token defined in
+      <a href="https://datatracker.ietf.org/doc/draft-kelley-aipref-training-preference-signal/"
+      target="_blank" rel="noopener">draft-kelley-aipref-training-preference-signal</a>, an
+      individual Internet-Draft submitted to the IETF AI Preferences working group. As the draft
+      requires, the token must match exactly and <code>User-agent: *</code> groups do not count.
+      <code>Disallow</code> states a preference against generative-AI training and
+      <code>Allow</code> one in favour; we record the verdict at the site root plus the group's
+      rules. It is a statement about use, not a crawler block, so it is not part of the bot
+      matrix above. Because it needs only robots.txt, it can be re-checked between monthly
+      crawls; the card shows the date when it has been.</li>
     <li><strong>trust.txt</strong>: HTTP probe of <code>/.well-known/trust.txt</code> and
       <code>/trust.txt</code>; parse for the <code>datatrainingallowed=no</code> directive.
       Presence flag and the directive value are recorded.</li>

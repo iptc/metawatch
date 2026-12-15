@@ -23,7 +23,7 @@ from rich.progress import (
 from . import DEFAULT_HEADERS, __version__, config, discovery, webbotauth
 from .articles import fetch_article
 from .images import ExifPool, fetch_and_analyse
-from .optout import SiteOptoutSignals, probe_site_optouts
+from .optout import SiteOptoutSignals, probe_site_optouts, site_root
 from .output import (
     ArticleRow,
     ImageRow,
@@ -35,6 +35,7 @@ from .output import (
     merge_run,
     write_run,
 )
+from .robots_scan import scan_sites, write_scan
 from .scoring import stored_evidence_tags
 
 console = Console()
@@ -90,6 +91,35 @@ def run(
     console.print(f"Selected {len(sites)} sites, {mode} → {output_dir}")
 
     asyncio.run(_run_async(sites, output_dir, concurrency, merge=merge))
+
+
+@cli.command("robots-scan")
+@click.option("--output", "output_path", required=True, type=click.Path(path_type=Path),
+              help="Parquet file to write, e.g. data/robots/YYYY-MM-DD.parquet.")
+@click.option("--country", default=None, help="ISO alpha-2; restrict to one country.")
+@click.option("--publishers-dir", default=None, type=click.Path(path_type=Path))
+@click.option("--concurrency", default=16, show_default=True)
+def robots_scan(
+    output_path: Path, country: str | None, publishers_dir: Path | None, concurrency: int,
+) -> None:
+    """Fetch only robots.txt for every site (no articles or images)."""
+    publishers_path = publishers_dir or _default_publishers_dir()
+    optouts = config.load_optouts(publishers_path)
+    sites = [
+        s for s in config.load_sites(publishers_path, country=country)
+        if _domain_of(s.url) not in optouts
+    ]
+    if not sites:
+        console.print("[red]No sites selected.[/red]")
+        raise SystemExit(2)
+    rows = asyncio.run(scan_sites(sites, concurrency))
+    write_scan(output_path, rows)
+    read = sum(1 for r in rows if r.readable)
+    using = [r for r in rows if r.usage_ai_training]
+    console.print(f"{len(rows)} sites, robots.txt answered by {read}. Output: {output_path}")
+    console.print(f"__usage_ai-training used by {len(using)}")
+    for r in using:
+        console.print(f"  {r.site_id}: {r.usage_ai_training} at root  {r.usage_ai_training_rules}")
 
 
 @cli.command("smoke-test")
@@ -276,7 +306,8 @@ async def _crawl_site(
     domain_locks: dict[str, asyncio.Lock],
 ) -> dict:
     robots, sitemap_url, strategy, candidates, disc_err = await discovery.discover(client, site)
-    robots_url = f"{site.url.rstrip('/')}/robots.txt"
+    # Host-level, whatever path the site's URL has (cbc.ca/news → cbc.ca/robots.txt).
+    robots_url = site_root(site.url) + "robots.txt"
 
     # AI-opt-out probes (robots-AI matrix, RSL, tdmrep, ai.txt, trust.txt).
     # We run these for every site we could reach in any meaningful way,
@@ -341,6 +372,8 @@ async def _crawl_site(
             content_signal_ai_train=optout_signals.content_signals.get("ai-train"),
             content_signal_ai_input=optout_signals.content_signals.get("ai-input"),
             content_signal_search=optout_signals.content_signals.get("search"),
+            usage_ai_training=optout_signals.robots_ai.usage_ai_training,
+            usage_ai_training_rules=list(optout_signals.robots_ai.usage_ai_training_rules),
             block_vendor=block_vendor,
         )
 

@@ -210,6 +210,8 @@ export interface AiPolicySignal {
   num: number;
   denom: number;
   pct: number;
+  // Date of a robots.txt-only scan newer than the crawl, when one supplied the figure.
+  checked_on?: string | null;
 }
 
 export interface AiPolicyBot {
